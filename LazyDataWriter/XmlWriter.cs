@@ -1,6 +1,8 @@
 using System;
+using System.Collections.Concurrent;
 using System.Linq;
 using System.Text;
+using System.Threading;
 using System.Xml;
 using System.Xml.Serialization;
 using LazyDataWriter.Writers;
@@ -9,16 +11,22 @@ namespace LazyDataWriter;
 
 /// <summary>
 /// Serializes objects of type <typeparamref name="T"/> to XML strings.
+/// Instances are safe to use from multiple threads after construction.
 /// </summary>
 /// <typeparam name="T">The type of the objects to serialize.</typeparam>
 public class XmlWriter<T>
 {
     #region Private Fields
 
+    // XmlSerializer instances created with overrides or a root attribute are not cached by the runtime,
+    // every instance would emit a new dynamic assembly which is never unloaded. They are cached here instead.
+    private static readonly ConcurrentDictionary<SerializerKey, Lazy<XmlSerializer>> serializers = new();
+
     private readonly XmlSerializerNamespaces allNamespaces = new();
     private readonly Encoding? encoding;
     private readonly string? rootElement;
     private readonly string? rootNamespace;
+    private readonly Lock syncRoot = new();
 
     private string? defaultNamespace;
     private XmlSerializerNamespaces? namespaces;
@@ -109,10 +117,21 @@ public class XmlWriter<T>
     /// </summary>
     /// <param name="ns">The namespace. Empty values are ignored.</param>
     /// <param name="prefix">The prefix of the namespace. If omitted, the namespace is the default namespace.</param>
+    /// <exception cref="InvalidOperationException"><see cref="Write(T)"/> was already called.</exception>
     public void AddNamespace(string? ns, string? prefix = default)
     {
-        if (!string.IsNullOrWhiteSpace(ns))
+        if (string.IsNullOrWhiteSpace(ns))
         {
+            return;
+        }
+
+        lock (syncRoot)
+        {
+            if (serializer is not null)
+            {
+                throw new InvalidOperationException("Namespaces cannot be added after the first call of Write.");
+            }
+
             allNamespaces.Add(
                 prefix: prefix ?? string.Empty,
                 ns: ns);
@@ -141,28 +160,38 @@ public class XmlWriter<T>
 
     /// <summary>
     /// Creates the serializer on the first call, later calls do nothing.
+    /// The serializer is shared between writers with the same configuration.
     /// </summary>
     /// <typeparam name="TSerialize">The type to serialize.</typeparam>
     /// <param name="rootElement">The name of the root element.</param>
     /// <param name="rootNamespace">The namespace of the root element.</param>
     protected void CreateSerializer<TSerialize>(string? rootElement, string? rootNamespace)
     {
-        if (serializer is null)
+        lock (syncRoot)
         {
+            if (serializer is not null)
+            {
+                return;
+            }
+
             var root = GetRootAttribute(
                 rootElement: rootElement,
                 rootNamespace: rootNamespace);
 
-            SetRoot(root);
-
             SetNamespaces();
 
-            serializer = new XmlSerializer(
-                type: typeof(TSerialize),
-                overrides: Overrides,
-                extraTypes: null,
-                root: root,
-                defaultNamespace: defaultNamespace);
+            var key = new SerializerKey(
+                WriterType: GetType(),
+                SerializeType: typeof(TSerialize),
+                RootElement: root?.ElementName,
+                RootNamespace: root?.Namespace,
+                DefaultNamespace: defaultNamespace);
+
+            serializer = serializers.GetOrAdd(
+                key: key,
+                valueFactory: _ => new Lazy<XmlSerializer>(() => GetNewSerializer(
+                    type: typeof(TSerialize),
+                    root: root))).Value;
         }
     }
 
@@ -177,26 +206,30 @@ public class XmlWriter<T>
         var activeSerializer = serializer
             ?? throw new InvalidOperationException("The serializer was not created yet.");
 
+        // XmlSerializer is thread-safe, the namespaces are copied to be independent of concurrent calls
+        var activeNamespaces = namespaces is null
+            ? default
+            : new XmlSerializerNamespaces(namespaces);
+
         using var textWriter = new DefinedEncodingWriter(encoding);
 
         if (WithoutXmlHeader)
         {
-            using (var fragmentWriter = new XmlFragmentWriter(textWriter))
-            {
-                fragmentWriter.Formatting = Formatting.Indented;
+            using var fragmentWriter = new XmlFragmentWriter(textWriter);
 
-                activeSerializer.Serialize(
-                    o: content,
-                    xmlWriter: fragmentWriter,
-                    namespaces: namespaces);
-            }
+            fragmentWriter.Formatting = Formatting.Indented;
+
+            activeSerializer.Serialize(
+                o: content,
+                xmlWriter: fragmentWriter,
+                namespaces: activeNamespaces);
         }
         else
         {
             activeSerializer.Serialize(
                 o: content,
                 textWriter: textWriter,
-                namespaces: namespaces);
+                namespaces: activeNamespaces);
         }
 
         var result = textWriter.ToString();
@@ -205,7 +238,8 @@ public class XmlWriter<T>
     }
 
     /// <summary>
-    /// Applies the root attribute to the serializer overrides.
+    /// Applies the root attribute to the serializer overrides. Called only if no serializer
+    /// with the same configuration exists yet.
     /// </summary>
     /// <param name="root">The root attribute, <c>null</c> if the type defines the root element.</param>
     protected virtual void SetRoot(XmlRootAttribute? root)
@@ -226,6 +260,20 @@ public class XmlWriter<T>
     #endregion Protected Methods
 
     #region Private Methods
+
+    private XmlSerializer GetNewSerializer(Type type, XmlRootAttribute? root)
+    {
+        SetRoot(root);
+
+        var result = new XmlSerializer(
+            type: type,
+            overrides: Overrides,
+            extraTypes: null,
+            root: root,
+            defaultNamespace: defaultNamespace);
+
+        return result;
+    }
 
     private XmlRootAttribute? GetRootAttribute(string? rootElement, string? rootNamespace)
     {

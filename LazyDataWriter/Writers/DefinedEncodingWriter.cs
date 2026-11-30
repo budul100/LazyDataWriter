@@ -3,21 +3,13 @@ using System.Text;
 
 namespace LazyDataWriter.Writers;
 
-internal sealed class DefinedEncodingWriter
+internal sealed class DefinedEncodingWriter(Encoding? encoding = default)
     : StringWriter
 {
-    #region Public Constructors
-
-    public DefinedEncodingWriter(Encoding? encoding = default)
-    {
-        Encoding = encoding ?? Encoding.UTF8;
-    }
-
-    #endregion Public Constructors
 
     #region Public Properties
 
-    public override Encoding Encoding { get; }
+    public override Encoding Encoding { get; } = encoding ?? Encoding.UTF8;
 
     #endregion Public Properties
 }

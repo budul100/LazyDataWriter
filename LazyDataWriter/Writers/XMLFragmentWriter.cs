@@ -3,22 +3,14 @@ using System.Xml;
 
 namespace LazyDataWriter.Writers;
 
-internal sealed class XmlFragmentWriter
-    : XmlTextWriter
+internal sealed class XmlFragmentWriter(TextWriter writer)
+    : XmlTextWriter(writer)
 {
     #region Private Fields
 
     private bool skip;
 
     #endregion Private Fields
-
-    #region Public Constructors
-
-    public XmlFragmentWriter(TextWriter writer)
-        : base(writer)
-    { }
-
-    #endregion Public Constructors
 
     #region Public Methods
 

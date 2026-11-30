@@ -1,6 +1,7 @@
 using System;
 using System.Linq;
 using System.Text;
+using System.Threading.Tasks;
 using System.Xml.Linq;
 using IVUTrafficNetworkImportService;
 using LazyDataWriter;
@@ -14,6 +15,15 @@ public class XmlWriterTests
     : Base
 {
     #region Public Methods
+
+    [Fact]
+    public void AddNamespace_AfterWrite_ThrowsInvalidOperationException()
+    {
+        var writer = new XmlWriter<TestClass>();
+        writer.Write(GetTestClass());
+
+        Assert.Throws<InvalidOperationException>(() => writer.AddNamespace("http://www.extra.de", "ex"));
+    }
 
     [Fact]
     public void AddNamespace_WithPrefix_DeclaresPrefixOnRoot()
@@ -40,6 +50,30 @@ public class XmlWriterTests
         var result = writer.Write(GetTestClass());
 
         Assert.Contains(encodingText, result, StringComparison.OrdinalIgnoreCase);
+    }
+
+    [Fact]
+    public void Write_NewInstancesWithSameConfiguration_ReturnIdenticalResults()
+    {
+        var test = GetTestClass();
+
+        var first = new XmlWriter<TestClass>("test", "http://www.subtest.de").Write(test);
+        var second = new XmlWriter<TestClass>("test", "http://www.subtest.de").Write(test);
+
+        Assert.Equal(first, second);
+    }
+
+    [Fact]
+    public void Write_ParallelFirstCalls_ReturnIdenticalResults()
+    {
+        var test = GetTestClass();
+        var writer = new XmlWriter<TestClass>("test", "http://www.subtest.de");
+
+        var results = new string[32];
+
+        Parallel.For(0, results.Length, i => results[i] = writer.Write(test));
+
+        Assert.Single(results.Distinct());
     }
 
     [Fact]

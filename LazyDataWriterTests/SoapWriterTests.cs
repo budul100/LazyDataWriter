@@ -34,6 +34,17 @@ public class SoapWriterTests
     }
 
     [Fact]
+    public void Write_NewInstances_ReturnIdenticalResults()
+    {
+        var test = GetTestClass();
+
+        var first = new SoapWriter<TestClass>().Write(test);
+        var second = new SoapWriter<TestClass>().Write(test);
+
+        Assert.Equal(first, second);
+    }
+
+    [Fact]
     public void Write_SimpleClass_ReturnsEnvelopeWithHeaderAndBody()
     {
         var writer = new SoapWriter<TestClass>();
