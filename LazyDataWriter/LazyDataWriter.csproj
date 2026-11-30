@@ -9,8 +9,6 @@
     <RepositoryUrl>https://github.com/budul100/LazyDataWriter</RepositoryUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <!-- Temporary: XML documentation is added in the second step of the net10 migration -->
-    <NoWarn>$(NoWarn);CS1591</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
