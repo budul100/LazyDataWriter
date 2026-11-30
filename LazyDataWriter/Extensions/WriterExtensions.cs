@@ -1,8 +1,8 @@
-﻿using LazyDataWriter.Soap;
 using System;
 using System.Linq;
 using System.Reflection;
 using System.Xml.Serialization;
+using LazyDataWriter.Soap;
 
 namespace LazyDataWriter.Extensions
 {
@@ -33,8 +33,8 @@ namespace LazyDataWriter.Extensions
         public static XmlAttributes GetAttributes(this PropertyInfo property)
         {
             var elementAttribute = Attribute.GetCustomAttributes(
-                element: property,
-                type: typeof(XmlElementAttribute))
+                property,
+                typeof(XmlElementAttribute))
                 .FirstOrDefault() as XmlElementAttribute;
 
             var result = new XmlAttributes

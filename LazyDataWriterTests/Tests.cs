@@ -1,9 +1,9 @@
+using System;
+using System.Text;
 using IVUTrafficNetworkImportService;
 using LazyDataWriter;
 using LazyDataWriterTests.Models;
-using NUnit.Framework;
-using System;
-using System.Text;
+using Xunit;
 
 namespace LazyDataWriterTests
 {
@@ -11,7 +11,7 @@ namespace LazyDataWriterTests
     {
         #region Public Methods
 
-        [Test]
+        [Fact]
         public void ChangeEncoding()
         {
             var test = GetTestClass();
@@ -22,10 +22,10 @@ namespace LazyDataWriterTests
             var writer = new XmlWriter<TestClass>(encoding: encoding);
             var result = writer.Write(test);
 
-            Assert.IsTrue(result.ToLower().Contains(encodingText.ToLower()));
+            Assert.Contains(encodingText, result, StringComparison.OrdinalIgnoreCase);
         }
 
-        [Test]
+        [Fact]
         public void SoapComplex()
         {
             var test = new TrafficNetworkImportRequest
@@ -39,10 +39,10 @@ namespace LazyDataWriterTests
             var writer = new SoapWriter<TrafficNetworkImportRequest>();
             var result = writer.Write(test);
 
-            Assert.IsFalse(string.IsNullOrWhiteSpace(result));
+            Assert.False(string.IsNullOrWhiteSpace(result));
         }
 
-        [Test]
+        [Fact]
         public void SoapSimple()
         {
             var test = GetTestClass();
@@ -50,10 +50,10 @@ namespace LazyDataWriterTests
             var writer = new SoapWriter<TestClass>();
             var result = writer.Write(test);
 
-            Assert.IsFalse(string.IsNullOrWhiteSpace(result));
+            Assert.False(string.IsNullOrWhiteSpace(result));
         }
 
-        [Test]
+        [Fact]
         public void SoapWithNamespace()
         {
             var test = GetTestClass();
@@ -62,10 +62,10 @@ namespace LazyDataWriterTests
             writer.AddNamespace("http://www.subtest.de", "test");
             var result = writer.Write(test);
 
-            Assert.IsFalse(string.IsNullOrWhiteSpace(result));
+            Assert.False(string.IsNullOrWhiteSpace(result));
         }
 
-        [Test]
+        [Fact]
         public void XmlComplexTrafficNetwork()
         {
             var test = new TrafficNetworkImportRequest
@@ -79,10 +79,10 @@ namespace LazyDataWriterTests
             var writer = new XmlWriter<TrafficNetworkImportRequest>(rootNamespace: "http://intf.mb.ivu.de/network/standardimport/remote");
             var result = writer.Write(test);
 
-            Assert.IsFalse(string.IsNullOrWhiteSpace(result));
+            Assert.False(string.IsNullOrWhiteSpace(result));
         }
 
-        [Test]
+        [Fact]
         public void XmlComplexTrans402()
         {
             var test = new TRANS
@@ -107,10 +107,10 @@ namespace LazyDataWriterTests
             var writer = new XmlWriter<TRANS>();
             var result = writer.Write(test);
 
-            Assert.IsFalse(string.IsNullOrWhiteSpace(result));
+            Assert.False(string.IsNullOrWhiteSpace(result));
         }
 
-        [Test]
+        [Fact]
         public void XmlSimple()
         {
             var test = GetTestClass();
@@ -118,10 +118,10 @@ namespace LazyDataWriterTests
             var writer = new XmlWriter<TestClass>();
             var result = writer.Write(test);
 
-            Assert.IsFalse(string.IsNullOrWhiteSpace(result));
+            Assert.False(string.IsNullOrWhiteSpace(result));
         }
 
-        [Test]
+        [Fact]
         public void XmlSimpleWithoutHeader()
         {
             var test = GetTestClass();
@@ -129,10 +129,10 @@ namespace LazyDataWriterTests
             var writer = new XmlWriter<TestClass>(withoutXmlHeader: true);
             var result = writer.Write(test);
 
-            Assert.IsFalse(string.IsNullOrWhiteSpace(result));
+            Assert.False(string.IsNullOrWhiteSpace(result));
         }
 
-        [Test]
+        [Fact]
         public void XmlWithNamespace()
         {
             var test = GetTestClass();
@@ -140,7 +140,7 @@ namespace LazyDataWriterTests
             var writer = new XmlWriter<TestClass>("test", "http://www.subtest.de");
             var result = writer.Write(test);
 
-            Assert.IsFalse(string.IsNullOrWhiteSpace(result));
+            Assert.False(string.IsNullOrWhiteSpace(result));
         }
 
         #endregion Public Methods

@@ -1,7 +1,7 @@
-﻿using LazyDataWriter.Extensions;
-using LazyDataWriter.Soap;
-using System.Linq;
+﻿using System.Linq;
 using System.Xml.Serialization;
+using LazyDataWriter.Extensions;
+using LazyDataWriter.Soap;
 
 namespace LazyDataWriter
 {

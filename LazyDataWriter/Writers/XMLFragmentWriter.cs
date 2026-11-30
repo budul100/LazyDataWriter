@@ -39,7 +39,6 @@ namespace LazyDataWriter.Writers
         {
             // STEP 1 - Omits XSD and XSI declarations.
             // From Kzu - http://weblogs.asp.net/cazzu/archive/2004/01/23/62141.aspx
-
             if (prefix == "xmlns" && (localName == "xsd" || localName == "xsi"))
             {
                 skip = true;

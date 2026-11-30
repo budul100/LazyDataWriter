@@ -7,14 +7,11 @@
 //     der Code erneut generiert wird.
 // </auto-generated>
 //------------------------------------------------------------------------------
-
 using System.Xml.Serialization;
 
-// 
+//
 // Dieser Quellcode wurde automatisch generiert von xsd, Version=4.7.3081.0.
-// 
-
-
+//
 /// <remarks/>
 [System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
 [System.SerializableAttribute()]
@@ -23,21 +20,16 @@ using System.Xml.Serialization;
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class TRANS {
-    
-    private HEADER hEADERField;
-    
+    #region Private Fields
+
     private DATA dATAField;
-    
-    /// <remarks/>
-    public HEADER HEADER {
-        get {
-            return this.hEADERField;
-        }
-        set {
-            this.hEADERField = value;
-        }
-    }
-    
+
+    private HEADER hEADERField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     public DATA DATA {
         get {
@@ -47,6 +39,18 @@ public partial class TRANS {
             this.dATAField = value;
         }
     }
+
+    /// <remarks/>
+    public HEADER HEADER {
+        get {
+            return this.hEADERField;
+        }
+        set {
+            this.hEADERField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -57,13 +61,18 @@ public partial class TRANS {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class HEADER {
-    
+    #region Private Fields
+
     private ORIGIN oRIGINField;
-    
-    private VERSION vERSIONField;
-    
+
     private TRANSFER tRANSFERField;
-    
+
+    private VERSION vERSIONField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     public ORIGIN ORIGIN {
         get {
@@ -73,17 +82,7 @@ public partial class HEADER {
             this.oRIGINField = value;
         }
     }
-    
-    /// <remarks/>
-    public VERSION VERSION {
-        get {
-            return this.vERSIONField;
-        }
-        set {
-            this.vERSIONField = value;
-        }
-    }
-    
+
     /// <remarks/>
     public TRANSFER TRANSFER {
         get {
@@ -93,6 +92,18 @@ public partial class HEADER {
             this.tRANSFERField = value;
         }
     }
+
+    /// <remarks/>
+    public VERSION VERSION {
+        get {
+            return this.vERSIONField;
+        }
+        set {
+            this.vERSIONField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -103,13 +114,18 @@ public partial class HEADER {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class ORIGIN {
-    
+    #region Private Fields
+
     private string cREATORField;
-    
+
     private string dATEField;
-    
+
     private string sOURCEField;
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string CREATOR {
@@ -120,7 +136,7 @@ public partial class ORIGIN {
             this.cREATORField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string DATE {
@@ -131,7 +147,7 @@ public partial class ORIGIN {
             this.dATEField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string SOURCE {
@@ -142,6 +158,8 @@ public partial class ORIGIN {
             this.sOURCEField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -152,22 +170,16 @@ public partial class ORIGIN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class VERSION {
-    
-    private string tRANSField;
-    
+    #region Private Fields
+
     private string dATAField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TRANS {
-        get {
-            return this.tRANSField;
-        }
-        set {
-            this.tRANSField = value;
-        }
-    }
-    
+
+    private string tRANSField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string DATA {
@@ -178,6 +190,19 @@ public partial class VERSION {
             this.dATAField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TRANS {
+        get {
+            return this.tRANSField;
+        }
+        set {
+            this.tRANSField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -188,13 +213,22 @@ public partial class VERSION {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class TRANSFER {
-    
+    #region Private Fields
+
     private TRANSFERQUANTITY qUANTITYField;
-    
+
+    #endregion Private Fields
+
+    #region Public Constructors
+
     public TRANSFER() {
         this.qUANTITYField = TRANSFERQUANTITY.PARTIAL;
     }
-    
+
+    #endregion Public Constructors
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     [System.ComponentModel.DefaultValueAttribute(TRANSFERQUANTITY.PARTIAL)]
@@ -206,6 +240,8 @@ public partial class TRANSFER {
             this.qUANTITYField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -213,10 +249,10 @@ public partial class TRANSFER {
 [System.SerializableAttribute()]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 public enum TRANSFERQUANTITY {
-    
+
     /// <remarks/>
     PARTIAL,
-    
+
     /// <remarks/>
     COMPLETE,
 }
@@ -229,129 +265,34 @@ public enum TRANSFERQUANTITY {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class DATA {
-    
-    private VERSIONSDATEN vERSIONSDATENField;
-    
-    private GRUNDDATEN gRUNDDATENField;
-    
-    private NETZDATEN nETZDATENField;
-    
-    private ZIELDATEN zIELDATENField;
-    
-    private LINIENDATEN lINIENDATENField;
-    
-    private LSA_DATEN lSA_DATENField;
-    
-    private FAHR_UND_DIENSTPLANDATEN fAHR_UND_DIENSTPLANDATENField;
-    
-    private TARIFDATEN tARIFDATENField;
-    
-    private GISDATEN gISDATENField;
-    
-    private ZUGBETRIEBSDATEN zUGBETRIEBSDATENField;
-    
+    #region Private Fields
+
     private FAHRZEUGDATEN fAHRZEUGDATENField;
-    
-    /// <remarks/>
-    public VERSIONSDATEN VERSIONSDATEN {
-        get {
-            return this.vERSIONSDATENField;
-        }
-        set {
-            this.vERSIONSDATENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public GRUNDDATEN GRUNDDATEN {
-        get {
-            return this.gRUNDDATENField;
-        }
-        set {
-            this.gRUNDDATENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public NETZDATEN NETZDATEN {
-        get {
-            return this.nETZDATENField;
-        }
-        set {
-            this.nETZDATENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public ZIELDATEN ZIELDATEN {
-        get {
-            return this.zIELDATENField;
-        }
-        set {
-            this.zIELDATENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public LINIENDATEN LINIENDATEN {
-        get {
-            return this.lINIENDATENField;
-        }
-        set {
-            this.lINIENDATENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public LSA_DATEN LSA_DATEN {
-        get {
-            return this.lSA_DATENField;
-        }
-        set {
-            this.lSA_DATENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public FAHR_UND_DIENSTPLANDATEN FAHR_UND_DIENSTPLANDATEN {
-        get {
-            return this.fAHR_UND_DIENSTPLANDATENField;
-        }
-        set {
-            this.fAHR_UND_DIENSTPLANDATENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public TARIFDATEN TARIFDATEN {
-        get {
-            return this.tARIFDATENField;
-        }
-        set {
-            this.tARIFDATENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public GISDATEN GISDATEN {
-        get {
-            return this.gISDATENField;
-        }
-        set {
-            this.gISDATENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public ZUGBETRIEBSDATEN ZUGBETRIEBSDATEN {
-        get {
-            return this.zUGBETRIEBSDATENField;
-        }
-        set {
-            this.zUGBETRIEBSDATENField = value;
-        }
-    }
-    
+
+    private FAHR_UND_DIENSTPLANDATEN fAHR_UND_DIENSTPLANDATENField;
+
+    private GISDATEN gISDATENField;
+
+    private GRUNDDATEN gRUNDDATENField;
+
+    private LINIENDATEN lINIENDATENField;
+
+    private LSA_DATEN lSA_DATENField;
+
+    private NETZDATEN nETZDATENField;
+
+    private TARIFDATEN tARIFDATENField;
+
+    private VERSIONSDATEN vERSIONSDATENField;
+
+    private ZIELDATEN zIELDATENField;
+
+    private ZUGBETRIEBSDATEN zUGBETRIEBSDATENField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     public FAHRZEUGDATEN FAHRZEUGDATEN {
         get {
@@ -361,6 +302,108 @@ public partial class DATA {
             this.fAHRZEUGDATENField = value;
         }
     }
+
+    /// <remarks/>
+    public FAHR_UND_DIENSTPLANDATEN FAHR_UND_DIENSTPLANDATEN {
+        get {
+            return this.fAHR_UND_DIENSTPLANDATENField;
+        }
+        set {
+            this.fAHR_UND_DIENSTPLANDATENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public GISDATEN GISDATEN {
+        get {
+            return this.gISDATENField;
+        }
+        set {
+            this.gISDATENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public GRUNDDATEN GRUNDDATEN {
+        get {
+            return this.gRUNDDATENField;
+        }
+        set {
+            this.gRUNDDATENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public LINIENDATEN LINIENDATEN {
+        get {
+            return this.lINIENDATENField;
+        }
+        set {
+            this.lINIENDATENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public LSA_DATEN LSA_DATEN {
+        get {
+            return this.lSA_DATENField;
+        }
+        set {
+            this.lSA_DATENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public NETZDATEN NETZDATEN {
+        get {
+            return this.nETZDATENField;
+        }
+        set {
+            this.nETZDATENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public TARIFDATEN TARIFDATEN {
+        get {
+            return this.tARIFDATENField;
+        }
+        set {
+            this.tARIFDATENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public VERSIONSDATEN VERSIONSDATEN {
+        get {
+            return this.vERSIONSDATENField;
+        }
+        set {
+            this.vERSIONSDATENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public ZIELDATEN ZIELDATEN {
+        get {
+            return this.zIELDATENField;
+        }
+        set {
+            this.zIELDATENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public ZUGBETRIEBSDATEN ZUGBETRIEBSDATEN {
+        get {
+            return this.zUGBETRIEBSDATENField;
+        }
+        set {
+            this.zUGBETRIEBSDATENField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -371,9 +414,14 @@ public partial class DATA {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class VERSIONSDATEN {
-    
+    #region Private Fields
+
     private DATENVERSION dATENVERSIONField;
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     public DATENVERSION DATENVERSION {
         get {
@@ -383,6 +431,8 @@ public partial class VERSIONSDATEN {
             this.dATENVERSIONField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -393,11 +443,27 @@ public partial class VERSIONSDATEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class DATENVERSION {
-    
-    private VERS[] vERSField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private VERS[] vERSField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("VERS")]
     public VERS[] VERS {
@@ -408,17 +474,8 @@ public partial class DATENVERSION {
             this.vERSField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -429,22 +486,16 @@ public partial class DATENVERSION {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class VERS {
-    
-    private string vERSIONField;
-    
+    #region Private Fields
+
     private string gUELTIG_ABField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VERSION {
-        get {
-            return this.vERSIONField;
-        }
-        set {
-            this.vERSIONField = value;
-        }
-    }
-    
+
+    private string vERSIONField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string GUELTIG_AB {
@@ -455,6 +506,19 @@ public partial class VERS {
             this.gUELTIG_ABField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VERSION {
+        get {
+            return this.vERSIONField;
+        }
+        set {
+            this.vERSIONField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -465,37 +529,32 @@ public partial class VERS {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class GRUNDDATEN {
-    
-    private BETRIEBSBEREICHE bETRIEBSBEREICHEField;
-    
+    #region Private Fields
+
     private ARBEITSBEREICHE aRBEITSBEREICHEField;
-    
-    private FAHRZEUGTYPEN fAHRZEUGTYPENField;
-    
-    private FAHRZEITGRUPPEN fAHRZEITGRUPPENField;
-    
-    private PERSONEN pERSONENField;
-    
-    private KONZESSIONEN kONZESSIONENField;
-    
-    private GEBIETSKOERPERSCHAFTEN gEBIETSKOERPERSCHAFTENField;
-    
-    private EXTERNE_MODALITAETEN eXTERNE_MODALITAETENField;
-    
+
+    private BETRIEBSBEREICHE bETRIEBSBEREICHEField;
+
     private EXTERNE_LINIEN eXTERNE_LINIENField;
-    
+
+    private EXTERNE_MODALITAETEN eXTERNE_MODALITAETENField;
+
+    private FAHRZEITGRUPPEN fAHRZEITGRUPPENField;
+
+    private FAHRZEUGTYPEN fAHRZEUGTYPENField;
+
+    private GEBIETSKOERPERSCHAFTEN gEBIETSKOERPERSCHAFTENField;
+
+    private KONZESSIONEN kONZESSIONENField;
+
     private LEITSTELLEN lEITSTELLENField;
-    
-    /// <remarks/>
-    public BETRIEBSBEREICHE BETRIEBSBEREICHE {
-        get {
-            return this.bETRIEBSBEREICHEField;
-        }
-        set {
-            this.bETRIEBSBEREICHEField = value;
-        }
-    }
-    
+
+    private PERSONEN pERSONENField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     public ARBEITSBEREICHE ARBEITSBEREICHE {
         get {
@@ -505,67 +564,17 @@ public partial class GRUNDDATEN {
             this.aRBEITSBEREICHEField = value;
         }
     }
-    
+
     /// <remarks/>
-    public FAHRZEUGTYPEN FAHRZEUGTYPEN {
+    public BETRIEBSBEREICHE BETRIEBSBEREICHE {
         get {
-            return this.fAHRZEUGTYPENField;
+            return this.bETRIEBSBEREICHEField;
         }
         set {
-            this.fAHRZEUGTYPENField = value;
+            this.bETRIEBSBEREICHEField = value;
         }
     }
-    
-    /// <remarks/>
-    public FAHRZEITGRUPPEN FAHRZEITGRUPPEN {
-        get {
-            return this.fAHRZEITGRUPPENField;
-        }
-        set {
-            this.fAHRZEITGRUPPENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public PERSONEN PERSONEN {
-        get {
-            return this.pERSONENField;
-        }
-        set {
-            this.pERSONENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public KONZESSIONEN KONZESSIONEN {
-        get {
-            return this.kONZESSIONENField;
-        }
-        set {
-            this.kONZESSIONENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public GEBIETSKOERPERSCHAFTEN GEBIETSKOERPERSCHAFTEN {
-        get {
-            return this.gEBIETSKOERPERSCHAFTENField;
-        }
-        set {
-            this.gEBIETSKOERPERSCHAFTENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public EXTERNE_MODALITAETEN EXTERNE_MODALITAETEN {
-        get {
-            return this.eXTERNE_MODALITAETENField;
-        }
-        set {
-            this.eXTERNE_MODALITAETENField = value;
-        }
-    }
-    
+
     /// <remarks/>
     public EXTERNE_LINIEN EXTERNE_LINIEN {
         get {
@@ -575,7 +584,57 @@ public partial class GRUNDDATEN {
             this.eXTERNE_LINIENField = value;
         }
     }
-    
+
+    /// <remarks/>
+    public EXTERNE_MODALITAETEN EXTERNE_MODALITAETEN {
+        get {
+            return this.eXTERNE_MODALITAETENField;
+        }
+        set {
+            this.eXTERNE_MODALITAETENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public FAHRZEITGRUPPEN FAHRZEITGRUPPEN {
+        get {
+            return this.fAHRZEITGRUPPENField;
+        }
+        set {
+            this.fAHRZEITGRUPPENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public FAHRZEUGTYPEN FAHRZEUGTYPEN {
+        get {
+            return this.fAHRZEUGTYPENField;
+        }
+        set {
+            this.fAHRZEUGTYPENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public GEBIETSKOERPERSCHAFTEN GEBIETSKOERPERSCHAFTEN {
+        get {
+            return this.gEBIETSKOERPERSCHAFTENField;
+        }
+        set {
+            this.gEBIETSKOERPERSCHAFTENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public KONZESSIONEN KONZESSIONEN {
+        get {
+            return this.kONZESSIONENField;
+        }
+        set {
+            this.kONZESSIONENField = value;
+        }
+    }
+
     /// <remarks/>
     public LEITSTELLEN LEITSTELLEN {
         get {
@@ -585,6 +644,18 @@ public partial class GRUNDDATEN {
             this.lEITSTELLENField = value;
         }
     }
+
+    /// <remarks/>
+    public PERSONEN PERSONEN {
+        get {
+            return this.pERSONENField;
+        }
+        set {
+            this.pERSONENField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -595,11 +666,16 @@ public partial class GRUNDDATEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class BETRIEBSBEREICHE {
-    
+    #region Private Fields
+
     private BTB[] bTBField;
-    
+
     private string cOUNTField;
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("BTB")]
     public BTB[] BTB {
@@ -610,7 +686,7 @@ public partial class BETRIEBSBEREICHE {
             this.bTBField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string COUNT {
@@ -621,6 +697,8 @@ public partial class BETRIEBSBEREICHE {
             this.cOUNTField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -631,26 +709,20 @@ public partial class BETRIEBSBEREICHE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class BTB {
-    
-    private string nrField;
-    
+    #region Private Fields
+
     private string kBEZField;
-    
+
     private string lBEZField;
-    
+
+    private string nrField;
+
     private string sCHIENEField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string KBEZ {
@@ -661,7 +733,7 @@ public partial class BTB {
             this.kBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string LBEZ {
@@ -672,7 +744,18 @@ public partial class BTB {
             this.lBEZField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string SCHIENE {
@@ -683,6 +766,8 @@ public partial class BTB {
             this.sCHIENEField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -693,11 +778,16 @@ public partial class BTB {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class ARBEITSBEREICHE {
-    
+    #region Private Fields
+
     private ATB[] aTBField;
-    
+
     private string cOUNTField;
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("ATB")]
     public ATB[] ATB {
@@ -708,7 +798,7 @@ public partial class ARBEITSBEREICHE {
             this.aTBField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string COUNT {
@@ -719,6 +809,8 @@ public partial class ARBEITSBEREICHE {
             this.cOUNTField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -729,24 +821,18 @@ public partial class ARBEITSBEREICHE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class ATB {
-    
-    private string nrField;
-    
+    #region Private Fields
+
     private string kBEZField;
-    
+
     private string lBEZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
+
+    private string nrField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string KBEZ {
@@ -757,7 +843,7 @@ public partial class ATB {
             this.kBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string LBEZ {
@@ -768,6 +854,19 @@ public partial class ATB {
             this.lBEZField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -778,11 +877,27 @@ public partial class ATB {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FAHRZEUGTYPEN {
-    
-    private FZGT[] fZGTField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private FZGT[] fZGTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("FZGT")]
     public FZGT[] FZGT {
@@ -793,17 +908,8 @@ public partial class FAHRZEUGTYPEN {
             this.fZGTField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -814,56 +920,28 @@ public partial class FAHRZEUGTYPEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FZGT {
-    
-    private string nrField;
-    
-    private string kBEZField;
-    
-    private string lBEZField;
-    
+    #region Private Fields
+
     private string bTBField;
-    
+
+    private string kBEZField;
+
     private string lAENGEField;
-    
+
+    private string lBEZField;
+
+    private string nrField;
+
     private string sITZField;
-    
-    private string sTEHField;
-    
+
     private string sONDERField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-    
+
+    private string sTEHField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string BTB {
@@ -874,7 +952,18 @@ public partial class FZGT {
             this.bTBField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KBEZ {
+        get {
+            return this.kBEZField;
+        }
+        set {
+            this.kBEZField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string LAENGE {
@@ -885,7 +974,29 @@ public partial class FZGT {
             this.lAENGEField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LBEZ {
+        get {
+            return this.lBEZField;
+        }
+        set {
+            this.lBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string SITZ {
@@ -896,18 +1007,7 @@ public partial class FZGT {
             this.sITZField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string STEH {
-        get {
-            return this.sTEHField;
-        }
-        set {
-            this.sTEHField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string SONDER {
@@ -918,6 +1018,19 @@ public partial class FZGT {
             this.sONDERField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string STEH {
+        get {
+            return this.sTEHField;
+        }
+        set {
+            this.sTEHField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -928,11 +1041,27 @@ public partial class FZGT {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FAHRZEITGRUPPEN {
-    
-    private FGR[] fGRField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private FGR[] fGRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("FGR")]
     public FGR[] FGR {
@@ -943,17 +1072,8 @@ public partial class FAHRZEITGRUPPEN {
             this.fGRField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -964,24 +1084,18 @@ public partial class FAHRZEITGRUPPEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FGR {
-    
-    private string nrField;
-    
+    #region Private Fields
+
     private string kBEZField;
-    
+
     private string lBEZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
+
+    private string nrField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string KBEZ {
@@ -992,7 +1106,7 @@ public partial class FGR {
             this.kBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string LBEZ {
@@ -1003,6 +1117,19 @@ public partial class FGR {
             this.lBEZField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -1013,11 +1140,27 @@ public partial class FGR {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class PERSONEN {
-    
-    private PERSONAL[] pERSONALField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private PERSONAL[] pERSONALField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("PERSONAL")]
     public PERSONAL[] PERSONAL {
@@ -1028,17 +1171,8 @@ public partial class PERSONEN {
             this.pERSONALField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -1049,139 +1183,34 @@ public partial class PERSONEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class PERSONAL {
-    
-    private string nrField;
-    
-    private string vORNAMEField;
-    
-    private string tITELField;
-    
-    private string nACHNAMEField;
-    
-    private string sTRASSEField;
-    
-    private string pLZField;
-    
-    private string sTADTField;
-    
-    private string tEL1Field;
-    
-    private string tEL2Field;
-    
-    private string gESCHLECHTField;
-    
+    #region Private Fields
+
     private string dEPOTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VORNAME {
-        get {
-            return this.vORNAMEField;
-        }
-        set {
-            this.vORNAMEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TITEL {
-        get {
-            return this.tITELField;
-        }
-        set {
-            this.tITELField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NACHNAME {
-        get {
-            return this.nACHNAMEField;
-        }
-        set {
-            this.nACHNAMEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string STRASSE {
-        get {
-            return this.sTRASSEField;
-        }
-        set {
-            this.sTRASSEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string PLZ {
-        get {
-            return this.pLZField;
-        }
-        set {
-            this.pLZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string STADT {
-        get {
-            return this.sTADTField;
-        }
-        set {
-            this.sTADTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TEL1 {
-        get {
-            return this.tEL1Field;
-        }
-        set {
-            this.tEL1Field = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TEL2 {
-        get {
-            return this.tEL2Field;
-        }
-        set {
-            this.tEL2Field = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GESCHLECHT {
-        get {
-            return this.gESCHLECHTField;
-        }
-        set {
-            this.gESCHLECHTField = value;
-        }
-    }
-    
+
+    private string gESCHLECHTField;
+
+    private string nACHNAMEField;
+
+    private string nrField;
+
+    private string pLZField;
+
+    private string sTADTField;
+
+    private string sTRASSEField;
+
+    private string tEL1Field;
+
+    private string tEL2Field;
+
+    private string tITELField;
+
+    private string vORNAMEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string DEPOT {
@@ -1192,59 +1221,29 @@ public partial class PERSONAL {
             this.dEPOTField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class KONZESSIONEN {
-    
-    private KONZESSION[] kONZESSIONField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("KONZESSION")]
-    public KONZESSION[] KONZESSION {
-        get {
-            return this.kONZESSIONField;
-        }
-        set {
-            this.kONZESSIONField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
+    public string GESCHLECHT {
         get {
-            return this.cOUNTField;
+            return this.gESCHLECHTField;
         }
         set {
-            this.cOUNTField = value;
+            this.gESCHLECHTField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class KONZESSION {
-    
-    private string nrField;
-    
-    private string kBEZField;
-    
-    private string lBEZField;
-    
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NACHNAME {
+        get {
+            return this.nACHNAMEField;
+        }
+        set {
+            this.nACHNAMEField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string NR {
@@ -1255,431 +1254,7 @@ public partial class KONZESSION {
             this.nrField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GEBIETSKOERPERSCHAFTEN {
-    
-    private GEBKOERPER[] gEBKOERPERField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("GEBKOERPER")]
-    public GEBKOERPER[] GEBKOERPER {
-        get {
-            return this.gEBKOERPERField;
-        }
-        set {
-            this.gEBKOERPERField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GEBKOERPER {
-    
-    private string nrField;
-    
-    private string kBEZField;
-    
-    private string lBEZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class EXTERNE_MODALITAETEN {
-    
-    private EXTERNE_MODALITAET[] eXTERNE_MODALITAETField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("EXTERNE_MODALITAET")]
-    public EXTERNE_MODALITAET[] EXTERNE_MODALITAET {
-        get {
-            return this.eXTERNE_MODALITAETField;
-        }
-        set {
-            this.eXTERNE_MODALITAETField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class EXTERNE_MODALITAET {
-    
-    private string nrField;
-    
-    private string kBEZField;
-    
-    private string lBEZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class EXTERNE_LINIEN {
-    
-    private EXTERNE_LINIE[] eXTERNE_LINIEField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("EXTERNE_LINIE")]
-    public EXTERNE_LINIE[] EXTERNE_LINIE {
-        get {
-            return this.eXTERNE_LINIEField;
-        }
-        set {
-            this.eXTERNE_LINIEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class EXTERNE_LINIE {
-    
-    private string lINIE_NRField;
-    
-    private string mODALITAETField;
-    
-    private string kBEZField;
-    
-    private string iBEZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE_NR {
-        get {
-            return this.lINIE_NRField;
-        }
-        set {
-            this.lINIE_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MODALITAET {
-        get {
-            return this.mODALITAETField;
-        }
-        set {
-            this.mODALITAETField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string IBEZ {
-        get {
-            return this.iBEZField;
-        }
-        set {
-            this.iBEZField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class LEITSTELLEN {
-    
-    private LEITSTELLE[] lEITSTELLEField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("LEITSTELLE")]
-    public LEITSTELLE[] LEITSTELLE {
-        get {
-            return this.lEITSTELLEField;
-        }
-        set {
-            this.lEITSTELLEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class LEITSTELLE {
-    
-    private string lEITSTELLENKENNUNGField;
-    
-    private string nAMEField;
-    
-    private string eMAIL_ADRESSEField;
-    
-    private string sUCHNAMEField;
-    
-    private string pOSTFACHField;
-    
-    private string sTRASSEField;
-    
-    private string pLZField;
-    
-    private string oRTField;
-    
-    private string lANDField;
-    
-    private string tELEFONField;
-    
-    private string fAXField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LEITSTELLENKENNUNG {
-        get {
-            return this.lEITSTELLENKENNUNGField;
-        }
-        set {
-            this.lEITSTELLENKENNUNGField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NAME {
-        get {
-            return this.nAMEField;
-        }
-        set {
-            this.nAMEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string EMAIL_ADRESSE {
-        get {
-            return this.eMAIL_ADRESSEField;
-        }
-        set {
-            this.eMAIL_ADRESSEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string SUCHNAME {
-        get {
-            return this.sUCHNAMEField;
-        }
-        set {
-            this.sUCHNAMEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string POSTFACH {
-        get {
-            return this.pOSTFACHField;
-        }
-        set {
-            this.pOSTFACHField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string STRASSE {
-        get {
-            return this.sTRASSEField;
-        }
-        set {
-            this.sTRASSEField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string PLZ {
@@ -1690,40 +1265,575 @@ public partial class LEITSTELLE {
             this.pLZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT {
+    public string STADT {
         get {
-            return this.oRTField;
+            return this.sTADTField;
         }
         set {
-            this.oRTField = value;
+            this.sTADTField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LAND {
+    public string STRASSE {
         get {
-            return this.lANDField;
+            return this.sTRASSEField;
         }
         set {
-            this.lANDField = value;
+            this.sTRASSEField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TELEFON {
+    public string TEL1 {
         get {
-            return this.tELEFONField;
+            return this.tEL1Field;
         }
         set {
-            this.tELEFONField = value;
+            this.tEL1Field = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TEL2 {
+        get {
+            return this.tEL2Field;
+        }
+        set {
+            this.tEL2Field = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TITEL {
+        get {
+            return this.tITELField;
+        }
+        set {
+            this.tITELField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VORNAME {
+        get {
+            return this.vORNAMEField;
+        }
+        set {
+            this.vORNAMEField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class KONZESSIONEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private KONZESSION[] kONZESSIONField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("KONZESSION")]
+    public KONZESSION[] KONZESSION {
+        get {
+            return this.kONZESSIONField;
+        }
+        set {
+            this.kONZESSIONField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class KONZESSION {
+    #region Private Fields
+
+    private string kBEZField;
+
+    private string lBEZField;
+
+    private string nrField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KBEZ {
+        get {
+            return this.kBEZField;
+        }
+        set {
+            this.kBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LBEZ {
+        get {
+            return this.lBEZField;
+        }
+        set {
+            this.lBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class GEBIETSKOERPERSCHAFTEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private GEBKOERPER[] gEBKOERPERField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("GEBKOERPER")]
+    public GEBKOERPER[] GEBKOERPER {
+        get {
+            return this.gEBKOERPERField;
+        }
+        set {
+            this.gEBKOERPERField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class GEBKOERPER {
+    #region Private Fields
+
+    private string kBEZField;
+
+    private string lBEZField;
+
+    private string nrField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KBEZ {
+        get {
+            return this.kBEZField;
+        }
+        set {
+            this.kBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LBEZ {
+        get {
+            return this.lBEZField;
+        }
+        set {
+            this.lBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class EXTERNE_MODALITAETEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private EXTERNE_MODALITAET[] eXTERNE_MODALITAETField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("EXTERNE_MODALITAET")]
+    public EXTERNE_MODALITAET[] EXTERNE_MODALITAET {
+        get {
+            return this.eXTERNE_MODALITAETField;
+        }
+        set {
+            this.eXTERNE_MODALITAETField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class EXTERNE_MODALITAET {
+    #region Private Fields
+
+    private string kBEZField;
+
+    private string lBEZField;
+
+    private string nrField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KBEZ {
+        get {
+            return this.kBEZField;
+        }
+        set {
+            this.kBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LBEZ {
+        get {
+            return this.lBEZField;
+        }
+        set {
+            this.lBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class EXTERNE_LINIEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private EXTERNE_LINIE[] eXTERNE_LINIEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("EXTERNE_LINIE")]
+    public EXTERNE_LINIE[] EXTERNE_LINIE {
+        get {
+            return this.eXTERNE_LINIEField;
+        }
+        set {
+            this.eXTERNE_LINIEField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class EXTERNE_LINIE {
+    #region Private Fields
+
+    private string iBEZField;
+
+    private string kBEZField;
+
+    private string lINIE_NRField;
+
+    private string mODALITAETField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string IBEZ {
+        get {
+            return this.iBEZField;
+        }
+        set {
+            this.iBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KBEZ {
+        get {
+            return this.kBEZField;
+        }
+        set {
+            this.kBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE_NR {
+        get {
+            return this.lINIE_NRField;
+        }
+        set {
+            this.lINIE_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string MODALITAET {
+        get {
+            return this.mODALITAETField;
+        }
+        set {
+            this.mODALITAETField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class LEITSTELLEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private LEITSTELLE[] lEITSTELLEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("LEITSTELLE")]
+    public LEITSTELLE[] LEITSTELLE {
+        get {
+            return this.lEITSTELLEField;
+        }
+        set {
+            this.lEITSTELLEField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class LEITSTELLE {
+    #region Private Fields
+
+    private string eMAIL_ADRESSEField;
+
+    private string fAXField;
+
+    private string lANDField;
+
+    private string lEITSTELLENKENNUNGField;
+
+    private string nAMEField;
+
+    private string oRTField;
+
+    private string pLZField;
+
+    private string pOSTFACHField;
+
+    private string sTRASSEField;
+
+    private string sUCHNAMEField;
+
+    private string tELEFONField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string EMAIL_ADRESSE {
+        get {
+            return this.eMAIL_ADRESSEField;
+        }
+        set {
+            this.eMAIL_ADRESSEField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string FAX {
@@ -1734,6 +1844,107 @@ public partial class LEITSTELLE {
             this.fAXField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LAND {
+        get {
+            return this.lANDField;
+        }
+        set {
+            this.lANDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LEITSTELLENKENNUNG {
+        get {
+            return this.lEITSTELLENKENNUNGField;
+        }
+        set {
+            this.lEITSTELLENKENNUNGField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NAME {
+        get {
+            return this.nAMEField;
+        }
+        set {
+            this.nAMEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT {
+        get {
+            return this.oRTField;
+        }
+        set {
+            this.oRTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string PLZ {
+        get {
+            return this.pLZField;
+        }
+        set {
+            this.pLZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string POSTFACH {
+        get {
+            return this.pOSTFACHField;
+        }
+        set {
+            this.pOSTFACHField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string STRASSE {
+        get {
+            return this.sTRASSEField;
+        }
+        set {
+            this.sTRASSEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string SUCHNAME {
+        get {
+            return this.sUCHNAMEField;
+        }
+        set {
+            this.sUCHNAMEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TELEFON {
+        get {
+            return this.tELEFONField;
+        }
+        set {
+            this.tELEFONField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -1744,81 +1955,46 @@ public partial class LEITSTELLE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class NETZDATEN {
-    
-    private ORTE oRTEField;
-    
-    private HALTESTELLEN hALTESTELLENField;
-    
-    private HALTEPUNKTE hALTEPUNKTEField;
-    
-    private VNP_ZUORDNUNGEN vNP_ZUORDNUNGENField;
-    
+    #region Private Fields
+
     private BETRIEBSHOEFE bETRIEBSHOEFEField;
-    
+
     private BETRIEBSHOFPUNKTE bETRIEBSHOFPUNKTEField;
-    
-    private ORTSMARKEN oRTSMARKENField;
-    
-    private STRECKENPUNKTE sTRECKENPUNKTEField;
-    
-    private VERBINDUNGEN vERBINDUNGENField;
-    
-    private FAHRZEITEN fAHRZEITENField;
-    
-    private GPS_STUETZPUNKTE gPS_STUETZPUNKTEField;
-    
-    private HALTEPUNKTHALTEZEITEN hALTEPUNKTHALTEZEITENField;
-    
-    private UMSTEIGEORTE uMSTEIGEORTEField;
-    
-    private UMSTEIGEMOEGLICHKEITEN uMSTEIGEMOEGLICHKEITENField;
-    
-    private UMSTEIGEORT_HP_ZUORDNUNGEN uMSTEIGEORT_HP_ZUORDNUNGENField;
-    
-    private UMSTEIGEORT_UMSTEIGEMOEGLEN uMSTEIGEORT_UMSTEIGEMOEGLENField;
-    
+
     private BLACKLIST_UMSTEIGEMOEGLEN bLACKLIST_UMSTEIGEMOEGLENField;
-    
-    /// <remarks/>
-    public ORTE ORTE {
-        get {
-            return this.oRTEField;
-        }
-        set {
-            this.oRTEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public HALTESTELLEN HALTESTELLEN {
-        get {
-            return this.hALTESTELLENField;
-        }
-        set {
-            this.hALTESTELLENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public HALTEPUNKTE HALTEPUNKTE {
-        get {
-            return this.hALTEPUNKTEField;
-        }
-        set {
-            this.hALTEPUNKTEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public VNP_ZUORDNUNGEN VNP_ZUORDNUNGEN {
-        get {
-            return this.vNP_ZUORDNUNGENField;
-        }
-        set {
-            this.vNP_ZUORDNUNGENField = value;
-        }
-    }
-    
+
+    private FAHRZEITEN fAHRZEITENField;
+
+    private GPS_STUETZPUNKTE gPS_STUETZPUNKTEField;
+
+    private HALTEPUNKTE hALTEPUNKTEField;
+
+    private HALTEPUNKTHALTEZEITEN hALTEPUNKTHALTEZEITENField;
+
+    private HALTESTELLEN hALTESTELLENField;
+
+    private ORTE oRTEField;
+
+    private ORTSMARKEN oRTSMARKENField;
+
+    private STRECKENPUNKTE sTRECKENPUNKTEField;
+
+    private UMSTEIGEMOEGLICHKEITEN uMSTEIGEMOEGLICHKEITENField;
+
+    private UMSTEIGEORTE uMSTEIGEORTEField;
+
+    private UMSTEIGEORT_HP_ZUORDNUNGEN uMSTEIGEORT_HP_ZUORDNUNGENField;
+
+    private UMSTEIGEORT_UMSTEIGEMOEGLEN uMSTEIGEORT_UMSTEIGEMOEGLENField;
+
+    private VERBINDUNGEN vERBINDUNGENField;
+
+    private VNP_ZUORDNUNGEN vNP_ZUORDNUNGENField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     public BETRIEBSHOEFE BETRIEBSHOEFE {
         get {
@@ -1828,7 +2004,7 @@ public partial class NETZDATEN {
             this.bETRIEBSHOEFEField = value;
         }
     }
-    
+
     /// <remarks/>
     public BETRIEBSHOFPUNKTE BETRIEBSHOFPUNKTE {
         get {
@@ -1838,107 +2014,7 @@ public partial class NETZDATEN {
             this.bETRIEBSHOFPUNKTEField = value;
         }
     }
-    
-    /// <remarks/>
-    public ORTSMARKEN ORTSMARKEN {
-        get {
-            return this.oRTSMARKENField;
-        }
-        set {
-            this.oRTSMARKENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public STRECKENPUNKTE STRECKENPUNKTE {
-        get {
-            return this.sTRECKENPUNKTEField;
-        }
-        set {
-            this.sTRECKENPUNKTEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public VERBINDUNGEN VERBINDUNGEN {
-        get {
-            return this.vERBINDUNGENField;
-        }
-        set {
-            this.vERBINDUNGENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public FAHRZEITEN FAHRZEITEN {
-        get {
-            return this.fAHRZEITENField;
-        }
-        set {
-            this.fAHRZEITENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public GPS_STUETZPUNKTE GPS_STUETZPUNKTE {
-        get {
-            return this.gPS_STUETZPUNKTEField;
-        }
-        set {
-            this.gPS_STUETZPUNKTEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public HALTEPUNKTHALTEZEITEN HALTEPUNKTHALTEZEITEN {
-        get {
-            return this.hALTEPUNKTHALTEZEITENField;
-        }
-        set {
-            this.hALTEPUNKTHALTEZEITENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public UMSTEIGEORTE UMSTEIGEORTE {
-        get {
-            return this.uMSTEIGEORTEField;
-        }
-        set {
-            this.uMSTEIGEORTEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public UMSTEIGEMOEGLICHKEITEN UMSTEIGEMOEGLICHKEITEN {
-        get {
-            return this.uMSTEIGEMOEGLICHKEITENField;
-        }
-        set {
-            this.uMSTEIGEMOEGLICHKEITENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public UMSTEIGEORT_HP_ZUORDNUNGEN UMSTEIGEORT_HP_ZUORDNUNGEN {
-        get {
-            return this.uMSTEIGEORT_HP_ZUORDNUNGENField;
-        }
-        set {
-            this.uMSTEIGEORT_HP_ZUORDNUNGENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public UMSTEIGEORT_UMSTEIGEMOEGLEN UMSTEIGEORT_UMSTEIGEMOEGLEN {
-        get {
-            return this.uMSTEIGEORT_UMSTEIGEMOEGLENField;
-        }
-        set {
-            this.uMSTEIGEORT_UMSTEIGEMOEGLENField = value;
-        }
-    }
-    
+
     /// <remarks/>
     public BLACKLIST_UMSTEIGEMOEGLEN BLACKLIST_UMSTEIGEMOEGLEN {
         get {
@@ -1948,6 +2024,148 @@ public partial class NETZDATEN {
             this.bLACKLIST_UMSTEIGEMOEGLENField = value;
         }
     }
+
+    /// <remarks/>
+    public FAHRZEITEN FAHRZEITEN {
+        get {
+            return this.fAHRZEITENField;
+        }
+        set {
+            this.fAHRZEITENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public GPS_STUETZPUNKTE GPS_STUETZPUNKTE {
+        get {
+            return this.gPS_STUETZPUNKTEField;
+        }
+        set {
+            this.gPS_STUETZPUNKTEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public HALTEPUNKTE HALTEPUNKTE {
+        get {
+            return this.hALTEPUNKTEField;
+        }
+        set {
+            this.hALTEPUNKTEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public HALTEPUNKTHALTEZEITEN HALTEPUNKTHALTEZEITEN {
+        get {
+            return this.hALTEPUNKTHALTEZEITENField;
+        }
+        set {
+            this.hALTEPUNKTHALTEZEITENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public HALTESTELLEN HALTESTELLEN {
+        get {
+            return this.hALTESTELLENField;
+        }
+        set {
+            this.hALTESTELLENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public ORTE ORTE {
+        get {
+            return this.oRTEField;
+        }
+        set {
+            this.oRTEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public ORTSMARKEN ORTSMARKEN {
+        get {
+            return this.oRTSMARKENField;
+        }
+        set {
+            this.oRTSMARKENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public STRECKENPUNKTE STRECKENPUNKTE {
+        get {
+            return this.sTRECKENPUNKTEField;
+        }
+        set {
+            this.sTRECKENPUNKTEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public UMSTEIGEMOEGLICHKEITEN UMSTEIGEMOEGLICHKEITEN {
+        get {
+            return this.uMSTEIGEMOEGLICHKEITENField;
+        }
+        set {
+            this.uMSTEIGEMOEGLICHKEITENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public UMSTEIGEORTE UMSTEIGEORTE {
+        get {
+            return this.uMSTEIGEORTEField;
+        }
+        set {
+            this.uMSTEIGEORTEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public UMSTEIGEORT_HP_ZUORDNUNGEN UMSTEIGEORT_HP_ZUORDNUNGEN {
+        get {
+            return this.uMSTEIGEORT_HP_ZUORDNUNGENField;
+        }
+        set {
+            this.uMSTEIGEORT_HP_ZUORDNUNGENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public UMSTEIGEORT_UMSTEIGEMOEGLEN UMSTEIGEORT_UMSTEIGEMOEGLEN {
+        get {
+            return this.uMSTEIGEORT_UMSTEIGEMOEGLENField;
+        }
+        set {
+            this.uMSTEIGEORT_UMSTEIGEMOEGLENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public VERBINDUNGEN VERBINDUNGEN {
+        get {
+            return this.vERBINDUNGENField;
+        }
+        set {
+            this.vERBINDUNGENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public VNP_ZUORDNUNGEN VNP_ZUORDNUNGEN {
+        get {
+            return this.vNP_ZUORDNUNGENField;
+        }
+        set {
+            this.vNP_ZUORDNUNGENField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -1958,11 +2176,27 @@ public partial class NETZDATEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class ORTE {
-    
-    private ORT[] oRTField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private ORT[] oRTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("ORT")]
     public ORT[] ORT {
@@ -1973,17 +2207,8 @@ public partial class ORTE {
             this.oRTField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -1994,74 +2219,24 @@ public partial class ORTE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class ORT {
-    
-    private string nrField;
-    
-    private string tYPField;
-    
-    private string kBEZField;
-    
-    private string lBEZField;
-    
-    private string gPS_LAENGEField;
-    
+    #region Private Fields
+
     private string gPS_BREITEField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TYP {
-        get {
-            return this.tYPField;
-        }
-        set {
-            this.tYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GPS_LAENGE {
-        get {
-            return this.gPS_LAENGEField;
-        }
-        set {
-            this.gPS_LAENGEField = value;
-        }
-    }
-    
+
+    private string gPS_LAENGEField;
+
+    private string kBEZField;
+
+    private string lBEZField;
+
+    private string nrField;
+
+    private string tYPField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string GPS_BREITE {
@@ -2072,6 +2247,63 @@ public partial class ORT {
             this.gPS_BREITEField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GPS_LAENGE {
+        get {
+            return this.gPS_LAENGEField;
+        }
+        set {
+            this.gPS_LAENGEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KBEZ {
+        get {
+            return this.kBEZField;
+        }
+        set {
+            this.kBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LBEZ {
+        get {
+            return this.lBEZField;
+        }
+        set {
+            this.lBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TYP {
+        get {
+            return this.tYPField;
+        }
+        set {
+            this.tYPField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -2082,11 +2314,27 @@ public partial class ORT {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class HALTESTELLEN {
-    
-    private HST[] hSTField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private HST[] hSTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("HST")]
     public HST[] HST {
@@ -2097,17 +2345,8 @@ public partial class HALTESTELLEN {
             this.hSTField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -2118,56 +2357,28 @@ public partial class HALTESTELLEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class HST {
-    
-    private string nrField;
-    
-    private string kBEZField;
-    
-    private string lBEZField;
-    
+    #region Private Fields
+
     private string fBEZField;
-    
-    private string iNFO_NRField;
-    
-    private string vIA_BEZField;
-    
-    private string iNFOPOOL_NRField;
-    
+
     private string gLOBAL_IDField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-    
+
+    private string iNFOPOOL_NRField;
+
+    private string iNFO_NRField;
+
+    private string kBEZField;
+
+    private string lBEZField;
+
+    private string nrField;
+
+    private string vIA_BEZField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string FBEZ {
@@ -2178,29 +2389,18 @@ public partial class HST {
             this.fBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string INFO_NR {
+    public string GLOBAL_ID {
         get {
-            return this.iNFO_NRField;
+            return this.gLOBAL_IDField;
         }
         set {
-            this.iNFO_NRField = value;
+            this.gLOBAL_IDField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VIA_BEZ {
-        get {
-            return this.vIA_BEZField;
-        }
-        set {
-            this.vIA_BEZField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string INFOPOOL_NR {
@@ -2211,17 +2411,63 @@ public partial class HST {
             this.iNFOPOOL_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GLOBAL_ID {
+    public string INFO_NR {
         get {
-            return this.gLOBAL_IDField;
+            return this.iNFO_NRField;
         }
         set {
-            this.gLOBAL_IDField = value;
+            this.iNFO_NRField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KBEZ {
+        get {
+            return this.kBEZField;
+        }
+        set {
+            this.kBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LBEZ {
+        get {
+            return this.lBEZField;
+        }
+        set {
+            this.lBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VIA_BEZ {
+        get {
+            return this.vIA_BEZField;
+        }
+        set {
+            this.vIA_BEZField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -2232,11 +2478,27 @@ public partial class HST {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class HALTEPUNKTE {
-    
-    private HP[] hpField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private HP[] hpField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("HP")]
     public HP[] HP {
@@ -2247,17 +2509,8 @@ public partial class HALTEPUNKTE {
             this.hpField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -2268,76 +2521,52 @@ public partial class HALTEPUNKTE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class HP {
-    
-    private string oRT_NRField;
-    
-    private string oRT_TYPField;
-    
-    private string hSTField;
-    
+    #region Private Fields
+
     private string aNSAGEField;
-    
-    private string eNTWERTERZONEField;
-    
-    private string sTANDORTMELDUNGField;
-    
-    private string gENAUField;
-    
-    private string fANG_VORField;
-    
-    private string fANG_NACHField;
-    
-    private string gLEISField;
-    
+
     private string aUSSTIEGField;
-    
+
     private string aUSSTIEGSSEITE_RICHTUNGField;
-    
+
     private string bAHNINFOField;
-    
+
+    private string eNTWERTERZONEField;
+
+    private string fANG_NACHField;
+
+    private string fANG_VORField;
+
+    private string gENAUField;
+
+    private string gLEISField;
+
     private string gLOBAL_IDField;
-    
-    private string wLANField;
-    
+
+    private string hSTField;
+
+    private string oRT_NRField;
+
+    private string oRT_TYPField;
+
+    private string sTANDORTMELDUNGField;
+
     private string wARNBLINKENField;
-    
+
+    private string wLANField;
+
+    #endregion Private Fields
+
+    #region Public Constructors
+
     public HP() {
         this.oRT_TYPField = "1";
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR {
-        get {
-            return this.oRT_NRField;
-        }
-        set {
-            this.oRT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_TYP {
-        get {
-            return this.oRT_TYPField;
-        }
-        set {
-            this.oRT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string HST {
-        get {
-            return this.hSTField;
-        }
-        set {
-            this.hSTField = value;
-        }
-    }
-    
+
+    #endregion Public Constructors
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string ANSAGE {
@@ -2348,73 +2577,7 @@ public partial class HP {
             this.aNSAGEField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ENTWERTERZONE {
-        get {
-            return this.eNTWERTERZONEField;
-        }
-        set {
-            this.eNTWERTERZONEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string STANDORTMELDUNG {
-        get {
-            return this.sTANDORTMELDUNGField;
-        }
-        set {
-            this.sTANDORTMELDUNGField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GENAU {
-        get {
-            return this.gENAUField;
-        }
-        set {
-            this.gENAUField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FANG_VOR {
-        get {
-            return this.fANG_VORField;
-        }
-        set {
-            this.fANG_VORField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FANG_NACH {
-        get {
-            return this.fANG_NACHField;
-        }
-        set {
-            this.fANG_NACHField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GLEIS {
-        get {
-            return this.gLEISField;
-        }
-        set {
-            this.gLEISField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string AUSSTIEG {
@@ -2425,7 +2588,7 @@ public partial class HP {
             this.aUSSTIEGField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string AUSSTIEGSSEITE_RICHTUNG {
@@ -2436,7 +2599,7 @@ public partial class HP {
             this.aUSSTIEGSSEITE_RICHTUNGField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string BAHNINFO {
@@ -2447,7 +2610,62 @@ public partial class HP {
             this.bAHNINFOField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ENTWERTERZONE {
+        get {
+            return this.eNTWERTERZONEField;
+        }
+        set {
+            this.eNTWERTERZONEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FANG_NACH {
+        get {
+            return this.fANG_NACHField;
+        }
+        set {
+            this.fANG_NACHField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FANG_VOR {
+        get {
+            return this.fANG_VORField;
+        }
+        set {
+            this.fANG_VORField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GENAU {
+        get {
+            return this.gENAUField;
+        }
+        set {
+            this.gENAUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GLEIS {
+        get {
+            return this.gLEISField;
+        }
+        set {
+            this.gLEISField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string GLOBAL_ID {
@@ -2458,18 +2676,51 @@ public partial class HP {
             this.gLOBAL_IDField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string WLAN {
+    public string HST {
         get {
-            return this.wLANField;
+            return this.hSTField;
         }
         set {
-            this.wLANField = value;
+            this.hSTField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR {
+        get {
+            return this.oRT_NRField;
+        }
+        set {
+            this.oRT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_TYP {
+        get {
+            return this.oRT_TYPField;
+        }
+        set {
+            this.oRT_TYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string STANDORTMELDUNG {
+        get {
+            return this.sTANDORTMELDUNGField;
+        }
+        set {
+            this.sTANDORTMELDUNGField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string WARNBLINKEN {
@@ -2480,6 +2731,19 @@ public partial class HP {
             this.wARNBLINKENField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string WLAN {
+        get {
+            return this.wLANField;
+        }
+        set {
+            this.wLANField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -2490,11 +2754,27 @@ public partial class HP {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class VNP_ZUORDNUNGEN {
-    
-    private VNP_ZU_HP[] vNP_ZU_HPField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private VNP_ZU_HP[] vNP_ZU_HPField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("VNP_ZU_HP")]
     public VNP_ZU_HP[] VNP_ZU_HP {
@@ -2505,17 +2785,8 @@ public partial class VNP_ZUORDNUNGEN {
             this.vNP_ZU_HPField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -2526,11 +2797,16 @@ public partial class VNP_ZUORDNUNGEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class VNP_ZU_HP {
-    
+    #region Private Fields
+
     private string oRT_NRField;
-    
+
     private string vNP_NRField;
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string ORT_NR {
@@ -2541,7 +2817,7 @@ public partial class VNP_ZU_HP {
             this.oRT_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string VNP_NR {
@@ -2552,6 +2828,8 @@ public partial class VNP_ZU_HP {
             this.vNP_NRField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -2562,11 +2840,16 @@ public partial class VNP_ZU_HP {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class BETRIEBSHOEFE {
-    
+    #region Private Fields
+
     private BHOF[] bHOFField;
-    
+
     private string cOUNTField;
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("BHOF")]
     public BHOF[] BHOF {
@@ -2577,7 +2860,7 @@ public partial class BETRIEBSHOEFE {
             this.bHOFField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string COUNT {
@@ -2588,6 +2871,8 @@ public partial class BETRIEBSHOEFE {
             this.cOUNTField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -2598,61 +2883,22 @@ public partial class BETRIEBSHOEFE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class BHOF {
-    
-    private string nrField;
-    
-    private string kBEZField;
-    
-    private string lBEZField;
-    
-    private string kAPAZITAETField;
-    
+    #region Private Fields
+
     private string aBSTELLPLATZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KAPAZITAET {
-        get {
-            return this.kAPAZITAETField;
-        }
-        set {
-            this.kAPAZITAETField = value;
-        }
-    }
-    
+
+    private string kAPAZITAETField;
+
+    private string kBEZField;
+
+    private string lBEZField;
+
+    private string nrField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string ABSTELLPLATZ {
@@ -2663,861 +2909,18 @@ public partial class BHOF {
             this.aBSTELLPLATZField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class BETRIEBSHOFPUNKTE {
-    
-    private BHF[] bHFField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("BHF")]
-    public BHF[] BHF {
-        get {
-            return this.bHFField;
-        }
-        set {
-            this.bHFField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
+    public string KAPAZITAET {
         get {
-            return this.cOUNTField;
+            return this.kAPAZITAETField;
         }
         set {
-            this.cOUNTField = value;
+            this.kAPAZITAETField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class BHF {
-    
-    private string oRT_NRField;
-    
-    private string oRT_TYPField;
-    
-    private string bHOF_NRField;
-    
-    private string tYPField;
-    
-    public BHF() {
-        this.oRT_TYPField = "2";
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR {
-        get {
-            return this.oRT_NRField;
-        }
-        set {
-            this.oRT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_TYP {
-        get {
-            return this.oRT_TYPField;
-        }
-        set {
-            this.oRT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BHOF_NR {
-        get {
-            return this.bHOF_NRField;
-        }
-        set {
-            this.bHOF_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TYP {
-        get {
-            return this.tYPField;
-        }
-        set {
-            this.tYPField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ORTSMARKEN {
-    
-    private OM[] omField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("OM")]
-    public OM[] OM {
-        get {
-            return this.omField;
-        }
-        set {
-            this.omField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class OM {
-    
-    private string oRT_NRField;
-    
-    private string oRT_TYPField;
-    
-    private string tYPField;
-    
-    private string cODEField;
-    
-    public OM() {
-        this.oRT_TYPField = "3";
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR {
-        get {
-            return this.oRT_NRField;
-        }
-        set {
-            this.oRT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_TYP {
-        get {
-            return this.oRT_TYPField;
-        }
-        set {
-            this.oRT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TYP {
-        get {
-            return this.tYPField;
-        }
-        set {
-            this.tYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string CODE {
-        get {
-            return this.cODEField;
-        }
-        set {
-            this.cODEField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class STRECKENPUNKTE {
-    
-    private ZP[] zpField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("ZP")]
-    public ZP[] ZP {
-        get {
-            return this.zpField;
-        }
-        set {
-            this.zpField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZP {
-    
-    private string oRT_NRField;
-    
-    private string oRT_TYPField;
-    
-    private string vERWENDUNGField;
-    
-    public ZP() {
-        this.oRT_TYPField = "4";
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR {
-        get {
-            return this.oRT_NRField;
-        }
-        set {
-            this.oRT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_TYP {
-        get {
-            return this.oRT_TYPField;
-        }
-        set {
-            this.oRT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VERWENDUNG {
-        get {
-            return this.vERWENDUNGField;
-        }
-        set {
-            this.vERWENDUNGField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class VERBINDUNGEN {
-    
-    private VBD[] vBDField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("VBD")]
-    public VBD[] VBD {
-        get {
-            return this.vBDField;
-        }
-        set {
-            this.vBDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class VBD {
-    
-    private string vON_ORT_NRField;
-    
-    private string vON_ORT_TYPField;
-    
-    private string nACH_ORT_NRField;
-    
-    private string nACH_ORT_TYPField;
-    
-    private string lAENGEField;
-    
-    private string gEBKOERPERField;
-    
-    private string mAXVField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VON_ORT_NR {
-        get {
-            return this.vON_ORT_NRField;
-        }
-        set {
-            this.vON_ORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VON_ORT_TYP {
-        get {
-            return this.vON_ORT_TYPField;
-        }
-        set {
-            this.vON_ORT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NACH_ORT_NR {
-        get {
-            return this.nACH_ORT_NRField;
-        }
-        set {
-            this.nACH_ORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NACH_ORT_TYP {
-        get {
-            return this.nACH_ORT_TYPField;
-        }
-        set {
-            this.nACH_ORT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LAENGE {
-        get {
-            return this.lAENGEField;
-        }
-        set {
-            this.lAENGEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GEBKOERPER {
-        get {
-            return this.gEBKOERPERField;
-        }
-        set {
-            this.gEBKOERPERField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MAXV {
-        get {
-            return this.mAXVField;
-        }
-        set {
-            this.mAXVField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FAHRZEITEN {
-    
-    private FZT[] fZTField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("FZT")]
-    public FZT[] FZT {
-        get {
-            return this.fZTField;
-        }
-        set {
-            this.fZTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FZT {
-    
-    private string vON_ORT_NRField;
-    
-    private string vON_ORT_TYPField;
-    
-    private string nACH_ORT_NRField;
-    
-    private string nACH_ORT_TYPField;
-    
-    private string fGRField;
-    
-    private string dAUERField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VON_ORT_NR {
-        get {
-            return this.vON_ORT_NRField;
-        }
-        set {
-            this.vON_ORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VON_ORT_TYP {
-        get {
-            return this.vON_ORT_TYPField;
-        }
-        set {
-            this.vON_ORT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NACH_ORT_NR {
-        get {
-            return this.nACH_ORT_NRField;
-        }
-        set {
-            this.nACH_ORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NACH_ORT_TYP {
-        get {
-            return this.nACH_ORT_TYPField;
-        }
-        set {
-            this.nACH_ORT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FGR {
-        get {
-            return this.fGRField;
-        }
-        set {
-            this.fGRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DAUER {
-        get {
-            return this.dAUERField;
-        }
-        set {
-            this.dAUERField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GPS_STUETZPUNKTE {
-    
-    private GPS_PKT[] gPS_PKTField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("GPS_PKT")]
-    public GPS_PKT[] GPS_PKT {
-        get {
-            return this.gPS_PKTField;
-        }
-        set {
-            this.gPS_PKTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GPS_PKT {
-    
-    private string vON_ORT_NRField;
-    
-    private string vON_ORT_TYPField;
-    
-    private string nACH_ORT_NRField;
-    
-    private string nACH_ORT_TYPField;
-    
-    private string lFD_NRField;
-    
-    private string eNTF_STARTField;
-    
-    private string gPS_LAENGEField;
-    
-    private string gPS_BREITEField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VON_ORT_NR {
-        get {
-            return this.vON_ORT_NRField;
-        }
-        set {
-            this.vON_ORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VON_ORT_TYP {
-        get {
-            return this.vON_ORT_TYPField;
-        }
-        set {
-            this.vON_ORT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NACH_ORT_NR {
-        get {
-            return this.nACH_ORT_NRField;
-        }
-        set {
-            this.nACH_ORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NACH_ORT_TYP {
-        get {
-            return this.nACH_ORT_TYPField;
-        }
-        set {
-            this.nACH_ORT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LFD_NR {
-        get {
-            return this.lFD_NRField;
-        }
-        set {
-            this.lFD_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ENTF_START {
-        get {
-            return this.eNTF_STARTField;
-        }
-        set {
-            this.eNTF_STARTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GPS_LAENGE {
-        get {
-            return this.gPS_LAENGEField;
-        }
-        set {
-            this.gPS_LAENGEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GPS_BREITE {
-        get {
-            return this.gPS_BREITEField;
-        }
-        set {
-            this.gPS_BREITEField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class HALTEPUNKTHALTEZEITEN {
-    
-    private OHZT[] oHZTField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("OHZT")]
-    public OHZT[] OHZT {
-        get {
-            return this.oHZTField;
-        }
-        set {
-            this.oHZTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class OHZT {
-    
-    private string oRT_NRField;
-    
-    private string fGRField;
-    
-    private string dAUERField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR {
-        get {
-            return this.oRT_NRField;
-        }
-        set {
-            this.oRT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FGR {
-        get {
-            return this.fGRField;
-        }
-        set {
-            this.fGRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DAUER {
-        get {
-            return this.dAUERField;
-        }
-        set {
-            this.dAUERField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class UMSTEIGEORTE {
-    
-    private UMSTEIGEORT[] uMSTEIGEORTField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("UMSTEIGEORT")]
-    public UMSTEIGEORT[] UMSTEIGEORT {
-        get {
-            return this.uMSTEIGEORTField;
-        }
-        set {
-            this.uMSTEIGEORTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class UMSTEIGEORT {
-    
-    private string uMSTEIGEORT_NRField;
-    
-    private string kBEZField;
-    
-    private string lBEZField;
-    
-    private string vORSCHAUZEITField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string UMSTEIGEORT_NR {
-        get {
-            return this.uMSTEIGEORT_NRField;
-        }
-        set {
-            this.uMSTEIGEORT_NRField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string KBEZ {
@@ -3528,7 +2931,7 @@ public partial class UMSTEIGEORT {
             this.kBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string LBEZ {
@@ -3539,633 +2942,7 @@ public partial class UMSTEIGEORT {
             this.lBEZField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VORSCHAUZEIT {
-        get {
-            return this.vORSCHAUZEITField;
-        }
-        set {
-            this.vORSCHAUZEITField = value;
-        }
-    }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class UMSTEIGEMOEGLICHKEITEN {
-    
-    private UMSTEIGEMOEGLICHKEIT[] uMSTEIGEMOEGLICHKEITField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("UMSTEIGEMOEGLICHKEIT")]
-    public UMSTEIGEMOEGLICHKEIT[] UMSTEIGEMOEGLICHKEIT {
-        get {
-            return this.uMSTEIGEMOEGLICHKEITField;
-        }
-        set {
-            this.uMSTEIGEMOEGLICHKEITField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class UMSTEIGEMOEGLICHKEIT {
-    
-    private string lINIEN_IDField;
-    
-    private string mODALITAETField;
-    
-    private string iNTERNALField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIEN_ID {
-        get {
-            return this.lINIEN_IDField;
-        }
-        set {
-            this.lINIEN_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MODALITAET {
-        get {
-            return this.mODALITAETField;
-        }
-        set {
-            this.mODALITAETField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string INTERNAL {
-        get {
-            return this.iNTERNALField;
-        }
-        set {
-            this.iNTERNALField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class UMSTEIGEORT_HP_ZUORDNUNGEN {
-    
-    private UMSTEIGEORT_HP_ZUORDNUNG[] uMSTEIGEORT_HP_ZUORDNUNGField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("UMSTEIGEORT_HP_ZUORDNUNG")]
-    public UMSTEIGEORT_HP_ZUORDNUNG[] UMSTEIGEORT_HP_ZUORDNUNG {
-        get {
-            return this.uMSTEIGEORT_HP_ZUORDNUNGField;
-        }
-        set {
-            this.uMSTEIGEORT_HP_ZUORDNUNGField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class UMSTEIGEORT_HP_ZUORDNUNG {
-    
-    private string uMSTEIGEORT_NRField;
-    
-    private string hP_NRField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string UMSTEIGEORT_NR {
-        get {
-            return this.uMSTEIGEORT_NRField;
-        }
-        set {
-            this.uMSTEIGEORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string HP_NR {
-        get {
-            return this.hP_NRField;
-        }
-        set {
-            this.hP_NRField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class UMSTEIGEORT_UMSTEIGEMOEGLEN {
-    
-    private UMSTEIGEORT_UMSTEIGEMOEGL[] uMSTEIGEORT_UMSTEIGEMOEGLField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("UMSTEIGEORT_UMSTEIGEMOEGL")]
-    public UMSTEIGEORT_UMSTEIGEMOEGL[] UMSTEIGEORT_UMSTEIGEMOEGL {
-        get {
-            return this.uMSTEIGEORT_UMSTEIGEMOEGLField;
-        }
-        set {
-            this.uMSTEIGEORT_UMSTEIGEMOEGLField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class UMSTEIGEORT_UMSTEIGEMOEGL {
-    
-    private string uMSTEIGEORT_NRField;
-    
-    private string lINIEN_IDField;
-    
-    private string mODALITAETField;
-    
-    private string iNTERNALField;
-    
-    private string sTARTZEITField;
-    
-    private string eNDZEITField;
-    
-    private string moField;
-    
-    private string diField;
-    
-    private string miField;
-    
-    private string doField;
-    
-    private string frField;
-    
-    private string saField;
-    
-    private string soField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string UMSTEIGEORT_NR {
-        get {
-            return this.uMSTEIGEORT_NRField;
-        }
-        set {
-            this.uMSTEIGEORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIEN_ID {
-        get {
-            return this.lINIEN_IDField;
-        }
-        set {
-            this.lINIEN_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MODALITAET {
-        get {
-            return this.mODALITAETField;
-        }
-        set {
-            this.mODALITAETField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string INTERNAL {
-        get {
-            return this.iNTERNALField;
-        }
-        set {
-            this.iNTERNALField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string STARTZEIT {
-        get {
-            return this.sTARTZEITField;
-        }
-        set {
-            this.sTARTZEITField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ENDZEIT {
-        get {
-            return this.eNDZEITField;
-        }
-        set {
-            this.eNDZEITField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MO {
-        get {
-            return this.moField;
-        }
-        set {
-            this.moField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DI {
-        get {
-            return this.diField;
-        }
-        set {
-            this.diField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MI {
-        get {
-            return this.miField;
-        }
-        set {
-            this.miField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DO {
-        get {
-            return this.doField;
-        }
-        set {
-            this.doField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FR {
-        get {
-            return this.frField;
-        }
-        set {
-            this.frField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string SA {
-        get {
-            return this.saField;
-        }
-        set {
-            this.saField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string SO {
-        get {
-            return this.soField;
-        }
-        set {
-            this.soField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class BLACKLIST_UMSTEIGEMOEGLEN {
-    
-    private BLACKLIST_UMSTEIGEMOEGL[] bLACKLIST_UMSTEIGEMOEGLField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("BLACKLIST_UMSTEIGEMOEGL")]
-    public BLACKLIST_UMSTEIGEMOEGL[] BLACKLIST_UMSTEIGEMOEGL {
-        get {
-            return this.bLACKLIST_UMSTEIGEMOEGLField;
-        }
-        set {
-            this.bLACKLIST_UMSTEIGEMOEGLField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class BLACKLIST_UMSTEIGEMOEGL {
-    
-    private string uMSTEIGEORT_NRField;
-    
-    private string lINIE_NR_ZUField;
-    
-    private string mODALITAET_NR_ZUField;
-    
-    private string rICHTUNG_ZUField;
-    
-    private string lINIE_NR_ABField;
-    
-    private string mODALITAET_NR_ABField;
-    
-    private string rICHTUNG_ABField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string UMSTEIGEORT_NR {
-        get {
-            return this.uMSTEIGEORT_NRField;
-        }
-        set {
-            this.uMSTEIGEORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE_NR_ZU {
-        get {
-            return this.lINIE_NR_ZUField;
-        }
-        set {
-            this.lINIE_NR_ZUField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MODALITAET_NR_ZU {
-        get {
-            return this.mODALITAET_NR_ZUField;
-        }
-        set {
-            this.mODALITAET_NR_ZUField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string RICHTUNG_ZU {
-        get {
-            return this.rICHTUNG_ZUField;
-        }
-        set {
-            this.rICHTUNG_ZUField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE_NR_AB {
-        get {
-            return this.lINIE_NR_ABField;
-        }
-        set {
-            this.lINIE_NR_ABField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MODALITAET_NR_AB {
-        get {
-            return this.mODALITAET_NR_ABField;
-        }
-        set {
-            this.mODALITAET_NR_ABField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string RICHTUNG_AB {
-        get {
-            return this.rICHTUNG_ABField;
-        }
-        set {
-            this.rICHTUNG_ABField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZIELDATEN {
-    
-    private ZIELE zIELEField;
-    
-    private ZIELTEXTE zIELTEXTEField;
-    
-    private ROUTENZIELE rOUTENZIELEField;
-    
-    /// <remarks/>
-    public ZIELE ZIELE {
-        get {
-            return this.zIELEField;
-        }
-        set {
-            this.zIELEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public ZIELTEXTE ZIELTEXTE {
-        get {
-            return this.zIELTEXTEField;
-        }
-        set {
-            this.zIELTEXTEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public ROUTENZIELE ROUTENZIELE {
-        get {
-            return this.rOUTENZIELEField;
-        }
-        set {
-            this.rOUTENZIELEField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZIELE {
-    
-    private ZIEL[] zIELField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("ZIEL")]
-    public ZIEL[] ZIEL {
-        get {
-            return this.zIELField;
-        }
-        set {
-            this.zIELField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZIEL {
-    
-    private string nrField;
-    
-    private string fAHRER_KBEZField;
-    
-    private string tAKTFREQUENZField;
-    
-    private string sONDERZEICHENField;
-    
-    private string rOLLBANDNRField;
-    
-    private string aNZEIGE_TEXTCODEField;
-    
-    private string sONDERZIELField;
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string NR {
@@ -4176,72 +2953,8 @@ public partial class ZIEL {
             this.nrField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FAHRER_KBEZ {
-        get {
-            return this.fAHRER_KBEZField;
-        }
-        set {
-            this.fAHRER_KBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TAKTFREQUENZ {
-        get {
-            return this.tAKTFREQUENZField;
-        }
-        set {
-            this.tAKTFREQUENZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string SONDERZEICHEN {
-        get {
-            return this.sONDERZEICHENField;
-        }
-        set {
-            this.sONDERZEICHENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ROLLBANDNR {
-        get {
-            return this.rOLLBANDNRField;
-        }
-        set {
-            this.rOLLBANDNRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ANZEIGE_TEXTCODE {
-        get {
-            return this.aNZEIGE_TEXTCODEField;
-        }
-        set {
-            this.aNZEIGE_TEXTCODEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string SONDERZIEL {
-        get {
-            return this.sONDERZIELField;
-        }
-        set {
-            this.sONDERZIELField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -4251,23 +2964,28 @@ public partial class ZIEL {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZIELTEXTE {
-    
-    private ZTXT[] zTXTField;
-    
+public partial class BETRIEBSHOFPUNKTE {
+    #region Private Fields
+
+    private BHF[] bHFField;
+
     private string cOUNTField;
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("ZTXT")]
-    public ZTXT[] ZTXT {
+    [System.Xml.Serialization.XmlElementAttribute("BHF")]
+    public BHF[] BHF {
         get {
-            return this.zTXTField;
+            return this.bHFField;
         }
         set {
-            this.zTXTField = value;
+            this.bHFField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string COUNT {
@@ -4278,6 +2996,8 @@ public partial class ZIELTEXTE {
             this.cOUNTField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -4287,57 +3007,62 @@ public partial class ZIELTEXTE {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZTXT {
-    
-    private string zIEL_NRField;
-    
-    private string bLOCK_NRField;
-    
-    private string zEILE_NRField;
-    
+public partial class BHF {
+    #region Private Fields
+
+    private string bHOF_NRField;
+
+    private string oRT_NRField;
+
+    private string oRT_TYPField;
+
     private string tYPField;
-    
-    private string lBEZField;
-    
-    private string gRUNDSTELLUNGField;
-    
-    private ZTXTAUSRICHTUNG aUSRICHTUNGField;
-    
-    private bool aUSRICHTUNGFieldSpecified;
-    
+
+    #endregion Private Fields
+
+    #region Public Constructors
+
+    public BHF() {
+        this.oRT_TYPField = "2";
+    }
+
+    #endregion Public Constructors
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZIEL_NR {
+    public string BHOF_NR {
         get {
-            return this.zIEL_NRField;
+            return this.bHOF_NRField;
         }
         set {
-            this.zIEL_NRField = value;
+            this.bHOF_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BLOCK_NR {
+    public string ORT_NR {
         get {
-            return this.bLOCK_NRField;
+            return this.oRT_NRField;
         }
         set {
-            this.bLOCK_NRField = value;
+            this.oRT_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZEILE_NR {
+    public string ORT_TYP {
         get {
-            return this.zEILE_NRField;
+            return this.oRT_TYPField;
         }
         set {
-            this.zEILE_NRField = value;
+            this.oRT_TYPField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string TYP {
@@ -4348,7 +3073,865 @@ public partial class ZTXT {
             this.tYPField = value;
         }
     }
-    
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ORTSMARKEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private OM[] omField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("OM")]
+    public OM[] OM {
+        get {
+            return this.omField;
+        }
+        set {
+            this.omField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class OM {
+    #region Private Fields
+
+    private string cODEField;
+
+    private string oRT_NRField;
+
+    private string oRT_TYPField;
+
+    private string tYPField;
+
+    #endregion Private Fields
+
+    #region Public Constructors
+
+    public OM() {
+        this.oRT_TYPField = "3";
+    }
+
+    #endregion Public Constructors
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string CODE {
+        get {
+            return this.cODEField;
+        }
+        set {
+            this.cODEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR {
+        get {
+            return this.oRT_NRField;
+        }
+        set {
+            this.oRT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_TYP {
+        get {
+            return this.oRT_TYPField;
+        }
+        set {
+            this.oRT_TYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TYP {
+        get {
+            return this.tYPField;
+        }
+        set {
+            this.tYPField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class STRECKENPUNKTE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private ZP[] zpField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("ZP")]
+    public ZP[] ZP {
+        get {
+            return this.zpField;
+        }
+        set {
+            this.zpField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZP {
+    #region Private Fields
+
+    private string oRT_NRField;
+
+    private string oRT_TYPField;
+
+    private string vERWENDUNGField;
+
+    #endregion Private Fields
+
+    #region Public Constructors
+
+    public ZP() {
+        this.oRT_TYPField = "4";
+    }
+
+    #endregion Public Constructors
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR {
+        get {
+            return this.oRT_NRField;
+        }
+        set {
+            this.oRT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_TYP {
+        get {
+            return this.oRT_TYPField;
+        }
+        set {
+            this.oRT_TYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VERWENDUNG {
+        get {
+            return this.vERWENDUNGField;
+        }
+        set {
+            this.vERWENDUNGField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class VERBINDUNGEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private VBD[] vBDField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("VBD")]
+    public VBD[] VBD {
+        get {
+            return this.vBDField;
+        }
+        set {
+            this.vBDField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class VBD {
+    #region Private Fields
+
+    private string gEBKOERPERField;
+
+    private string lAENGEField;
+
+    private string mAXVField;
+
+    private string nACH_ORT_NRField;
+
+    private string nACH_ORT_TYPField;
+
+    private string vON_ORT_NRField;
+
+    private string vON_ORT_TYPField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GEBKOERPER {
+        get {
+            return this.gEBKOERPERField;
+        }
+        set {
+            this.gEBKOERPERField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LAENGE {
+        get {
+            return this.lAENGEField;
+        }
+        set {
+            this.lAENGEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string MAXV {
+        get {
+            return this.mAXVField;
+        }
+        set {
+            this.mAXVField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NACH_ORT_NR {
+        get {
+            return this.nACH_ORT_NRField;
+        }
+        set {
+            this.nACH_ORT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NACH_ORT_TYP {
+        get {
+            return this.nACH_ORT_TYPField;
+        }
+        set {
+            this.nACH_ORT_TYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VON_ORT_NR {
+        get {
+            return this.vON_ORT_NRField;
+        }
+        set {
+            this.vON_ORT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VON_ORT_TYP {
+        get {
+            return this.vON_ORT_TYPField;
+        }
+        set {
+            this.vON_ORT_TYPField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FAHRZEITEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private FZT[] fZTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("FZT")]
+    public FZT[] FZT {
+        get {
+            return this.fZTField;
+        }
+        set {
+            this.fZTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FZT {
+    #region Private Fields
+
+    private string dAUERField;
+
+    private string fGRField;
+
+    private string nACH_ORT_NRField;
+
+    private string nACH_ORT_TYPField;
+
+    private string vON_ORT_NRField;
+
+    private string vON_ORT_TYPField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string DAUER {
+        get {
+            return this.dAUERField;
+        }
+        set {
+            this.dAUERField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FGR {
+        get {
+            return this.fGRField;
+        }
+        set {
+            this.fGRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NACH_ORT_NR {
+        get {
+            return this.nACH_ORT_NRField;
+        }
+        set {
+            this.nACH_ORT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NACH_ORT_TYP {
+        get {
+            return this.nACH_ORT_TYPField;
+        }
+        set {
+            this.nACH_ORT_TYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VON_ORT_NR {
+        get {
+            return this.vON_ORT_NRField;
+        }
+        set {
+            this.vON_ORT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VON_ORT_TYP {
+        get {
+            return this.vON_ORT_TYPField;
+        }
+        set {
+            this.vON_ORT_TYPField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class GPS_STUETZPUNKTE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private GPS_PKT[] gPS_PKTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("GPS_PKT")]
+    public GPS_PKT[] GPS_PKT {
+        get {
+            return this.gPS_PKTField;
+        }
+        set {
+            this.gPS_PKTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class GPS_PKT {
+    #region Private Fields
+
+    private string eNTF_STARTField;
+
+    private string gPS_BREITEField;
+
+    private string gPS_LAENGEField;
+
+    private string lFD_NRField;
+
+    private string nACH_ORT_NRField;
+
+    private string nACH_ORT_TYPField;
+
+    private string vON_ORT_NRField;
+
+    private string vON_ORT_TYPField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ENTF_START {
+        get {
+            return this.eNTF_STARTField;
+        }
+        set {
+            this.eNTF_STARTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GPS_BREITE {
+        get {
+            return this.gPS_BREITEField;
+        }
+        set {
+            this.gPS_BREITEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GPS_LAENGE {
+        get {
+            return this.gPS_LAENGEField;
+        }
+        set {
+            this.gPS_LAENGEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LFD_NR {
+        get {
+            return this.lFD_NRField;
+        }
+        set {
+            this.lFD_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NACH_ORT_NR {
+        get {
+            return this.nACH_ORT_NRField;
+        }
+        set {
+            this.nACH_ORT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NACH_ORT_TYP {
+        get {
+            return this.nACH_ORT_TYPField;
+        }
+        set {
+            this.nACH_ORT_TYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VON_ORT_NR {
+        get {
+            return this.vON_ORT_NRField;
+        }
+        set {
+            this.vON_ORT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VON_ORT_TYP {
+        get {
+            return this.vON_ORT_TYPField;
+        }
+        set {
+            this.vON_ORT_TYPField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class HALTEPUNKTHALTEZEITEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private OHZT[] oHZTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("OHZT")]
+    public OHZT[] OHZT {
+        get {
+            return this.oHZTField;
+        }
+        set {
+            this.oHZTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class OHZT {
+    #region Private Fields
+
+    private string dAUERField;
+
+    private string fGRField;
+
+    private string oRT_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string DAUER {
+        get {
+            return this.dAUERField;
+        }
+        set {
+            this.dAUERField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FGR {
+        get {
+            return this.fGRField;
+        }
+        set {
+            this.fGRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR {
+        get {
+            return this.oRT_NRField;
+        }
+        set {
+            this.oRT_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class UMSTEIGEORTE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private UMSTEIGEORT[] uMSTEIGEORTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("UMSTEIGEORT")]
+    public UMSTEIGEORT[] UMSTEIGEORT {
+        get {
+            return this.uMSTEIGEORTField;
+        }
+        set {
+            this.uMSTEIGEORTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class UMSTEIGEORT {
+    #region Private Fields
+
+    private string kBEZField;
+
+    private string lBEZField;
+
+    private string uMSTEIGEORT_NRField;
+
+    private string vORSCHAUZEITField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KBEZ {
+        get {
+            return this.kBEZField;
+        }
+        set {
+            this.kBEZField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string LBEZ {
@@ -4359,18 +3942,874 @@ public partial class ZTXT {
             this.lBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GRUNDSTELLUNG {
+    public string UMSTEIGEORT_NR {
         get {
-            return this.gRUNDSTELLUNGField;
+            return this.uMSTEIGEORT_NRField;
         }
         set {
-            this.gRUNDSTELLUNGField = value;
+            this.uMSTEIGEORT_NRField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VORSCHAUZEIT {
+        get {
+            return this.vORSCHAUZEITField;
+        }
+        set {
+            this.vORSCHAUZEITField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class UMSTEIGEMOEGLICHKEITEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private UMSTEIGEMOEGLICHKEIT[] uMSTEIGEMOEGLICHKEITField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("UMSTEIGEMOEGLICHKEIT")]
+    public UMSTEIGEMOEGLICHKEIT[] UMSTEIGEMOEGLICHKEIT {
+        get {
+            return this.uMSTEIGEMOEGLICHKEITField;
+        }
+        set {
+            this.uMSTEIGEMOEGLICHKEITField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class UMSTEIGEMOEGLICHKEIT {
+    #region Private Fields
+
+    private string iNTERNALField;
+
+    private string lINIEN_IDField;
+
+    private string mODALITAETField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string INTERNAL {
+        get {
+            return this.iNTERNALField;
+        }
+        set {
+            this.iNTERNALField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIEN_ID {
+        get {
+            return this.lINIEN_IDField;
+        }
+        set {
+            this.lINIEN_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string MODALITAET {
+        get {
+            return this.mODALITAETField;
+        }
+        set {
+            this.mODALITAETField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class UMSTEIGEORT_HP_ZUORDNUNGEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private UMSTEIGEORT_HP_ZUORDNUNG[] uMSTEIGEORT_HP_ZUORDNUNGField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("UMSTEIGEORT_HP_ZUORDNUNG")]
+    public UMSTEIGEORT_HP_ZUORDNUNG[] UMSTEIGEORT_HP_ZUORDNUNG {
+        get {
+            return this.uMSTEIGEORT_HP_ZUORDNUNGField;
+        }
+        set {
+            this.uMSTEIGEORT_HP_ZUORDNUNGField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class UMSTEIGEORT_HP_ZUORDNUNG {
+    #region Private Fields
+
+    private string hP_NRField;
+
+    private string uMSTEIGEORT_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string HP_NR {
+        get {
+            return this.hP_NRField;
+        }
+        set {
+            this.hP_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string UMSTEIGEORT_NR {
+        get {
+            return this.uMSTEIGEORT_NRField;
+        }
+        set {
+            this.uMSTEIGEORT_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class UMSTEIGEORT_UMSTEIGEMOEGLEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private UMSTEIGEORT_UMSTEIGEMOEGL[] uMSTEIGEORT_UMSTEIGEMOEGLField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("UMSTEIGEORT_UMSTEIGEMOEGL")]
+    public UMSTEIGEORT_UMSTEIGEMOEGL[] UMSTEIGEORT_UMSTEIGEMOEGL {
+        get {
+            return this.uMSTEIGEORT_UMSTEIGEMOEGLField;
+        }
+        set {
+            this.uMSTEIGEORT_UMSTEIGEMOEGLField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class UMSTEIGEORT_UMSTEIGEMOEGL {
+    #region Private Fields
+
+    private string diField;
+
+    private string doField;
+
+    private string eNDZEITField;
+
+    private string frField;
+
+    private string iNTERNALField;
+
+    private string lINIEN_IDField;
+
+    private string miField;
+
+    private string mODALITAETField;
+
+    private string moField;
+
+    private string saField;
+
+    private string soField;
+
+    private string sTARTZEITField;
+
+    private string uMSTEIGEORT_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string DI {
+        get {
+            return this.diField;
+        }
+        set {
+            this.diField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string DO {
+        get {
+            return this.doField;
+        }
+        set {
+            this.doField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ENDZEIT {
+        get {
+            return this.eNDZEITField;
+        }
+        set {
+            this.eNDZEITField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FR {
+        get {
+            return this.frField;
+        }
+        set {
+            this.frField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string INTERNAL {
+        get {
+            return this.iNTERNALField;
+        }
+        set {
+            this.iNTERNALField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIEN_ID {
+        get {
+            return this.lINIEN_IDField;
+        }
+        set {
+            this.lINIEN_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string MI {
+        get {
+            return this.miField;
+        }
+        set {
+            this.miField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string MO {
+        get {
+            return this.moField;
+        }
+        set {
+            this.moField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string MODALITAET {
+        get {
+            return this.mODALITAETField;
+        }
+        set {
+            this.mODALITAETField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string SA {
+        get {
+            return this.saField;
+        }
+        set {
+            this.saField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string SO {
+        get {
+            return this.soField;
+        }
+        set {
+            this.soField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string STARTZEIT {
+        get {
+            return this.sTARTZEITField;
+        }
+        set {
+            this.sTARTZEITField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string UMSTEIGEORT_NR {
+        get {
+            return this.uMSTEIGEORT_NRField;
+        }
+        set {
+            this.uMSTEIGEORT_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class BLACKLIST_UMSTEIGEMOEGLEN {
+    #region Private Fields
+
+    private BLACKLIST_UMSTEIGEMOEGL[] bLACKLIST_UMSTEIGEMOEGLField;
+
+    private string cOUNTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("BLACKLIST_UMSTEIGEMOEGL")]
+    public BLACKLIST_UMSTEIGEMOEGL[] BLACKLIST_UMSTEIGEMOEGL {
+        get {
+            return this.bLACKLIST_UMSTEIGEMOEGLField;
+        }
+        set {
+            this.bLACKLIST_UMSTEIGEMOEGLField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class BLACKLIST_UMSTEIGEMOEGL {
+    #region Private Fields
+
+    private string lINIE_NR_ABField;
+
+    private string lINIE_NR_ZUField;
+
+    private string mODALITAET_NR_ABField;
+
+    private string mODALITAET_NR_ZUField;
+
+    private string rICHTUNG_ABField;
+
+    private string rICHTUNG_ZUField;
+
+    private string uMSTEIGEORT_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE_NR_AB {
+        get {
+            return this.lINIE_NR_ABField;
+        }
+        set {
+            this.lINIE_NR_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE_NR_ZU {
+        get {
+            return this.lINIE_NR_ZUField;
+        }
+        set {
+            this.lINIE_NR_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string MODALITAET_NR_AB {
+        get {
+            return this.mODALITAET_NR_ABField;
+        }
+        set {
+            this.mODALITAET_NR_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string MODALITAET_NR_ZU {
+        get {
+            return this.mODALITAET_NR_ZUField;
+        }
+        set {
+            this.mODALITAET_NR_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string RICHTUNG_AB {
+        get {
+            return this.rICHTUNG_ABField;
+        }
+        set {
+            this.rICHTUNG_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string RICHTUNG_ZU {
+        get {
+            return this.rICHTUNG_ZUField;
+        }
+        set {
+            this.rICHTUNG_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string UMSTEIGEORT_NR {
+        get {
+            return this.uMSTEIGEORT_NRField;
+        }
+        set {
+            this.uMSTEIGEORT_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZIELDATEN {
+    #region Private Fields
+
+    private ROUTENZIELE rOUTENZIELEField;
+
+    private ZIELE zIELEField;
+
+    private ZIELTEXTE zIELTEXTEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    public ROUTENZIELE ROUTENZIELE {
+        get {
+            return this.rOUTENZIELEField;
+        }
+        set {
+            this.rOUTENZIELEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public ZIELE ZIELE {
+        get {
+            return this.zIELEField;
+        }
+        set {
+            this.zIELEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public ZIELTEXTE ZIELTEXTE {
+        get {
+            return this.zIELTEXTEField;
+        }
+        set {
+            this.zIELTEXTEField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZIELE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private ZIEL[] zIELField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("ZIEL")]
+    public ZIEL[] ZIEL {
+        get {
+            return this.zIELField;
+        }
+        set {
+            this.zIELField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZIEL {
+    #region Private Fields
+
+    private string aNZEIGE_TEXTCODEField;
+
+    private string fAHRER_KBEZField;
+
+    private string nrField;
+
+    private string rOLLBANDNRField;
+
+    private string sONDERZEICHENField;
+
+    private string sONDERZIELField;
+
+    private string tAKTFREQUENZField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ANZEIGE_TEXTCODE {
+        get {
+            return this.aNZEIGE_TEXTCODEField;
+        }
+        set {
+            this.aNZEIGE_TEXTCODEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FAHRER_KBEZ {
+        get {
+            return this.fAHRER_KBEZField;
+        }
+        set {
+            this.fAHRER_KBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ROLLBANDNR {
+        get {
+            return this.rOLLBANDNRField;
+        }
+        set {
+            this.rOLLBANDNRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string SONDERZEICHEN {
+        get {
+            return this.sONDERZEICHENField;
+        }
+        set {
+            this.sONDERZEICHENField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string SONDERZIEL {
+        get {
+            return this.sONDERZIELField;
+        }
+        set {
+            this.sONDERZIELField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TAKTFREQUENZ {
+        get {
+            return this.tAKTFREQUENZField;
+        }
+        set {
+            this.tAKTFREQUENZField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZIELTEXTE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private ZTXT[] zTXTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("ZTXT")]
+    public ZTXT[] ZTXT {
+        get {
+            return this.zTXTField;
+        }
+        set {
+            this.zTXTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZTXT {
+    #region Private Fields
+
+    private ZTXTAUSRICHTUNG aUSRICHTUNGField;
+
+    private bool aUSRICHTUNGFieldSpecified;
+
+    private string bLOCK_NRField;
+
+    private string gRUNDSTELLUNGField;
+
+    private string lBEZField;
+
+    private string tYPField;
+
+    private string zEILE_NRField;
+
+    private string zIEL_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public ZTXTAUSRICHTUNG AUSRICHTUNG {
@@ -4381,7 +4820,7 @@ public partial class ZTXT {
             this.aUSRICHTUNGField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlIgnoreAttribute()]
     public bool AUSRICHTUNGSpecified {
@@ -4392,6 +4831,74 @@ public partial class ZTXT {
             this.aUSRICHTUNGFieldSpecified = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string BLOCK_NR {
+        get {
+            return this.bLOCK_NRField;
+        }
+        set {
+            this.bLOCK_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GRUNDSTELLUNG {
+        get {
+            return this.gRUNDSTELLUNGField;
+        }
+        set {
+            this.gRUNDSTELLUNGField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LBEZ {
+        get {
+            return this.lBEZField;
+        }
+        set {
+            this.lBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TYP {
+        get {
+            return this.tYPField;
+        }
+        set {
+            this.tYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZEILE_NR {
+        get {
+            return this.zEILE_NRField;
+        }
+        set {
+            this.zEILE_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZIEL_NR {
+        get {
+            return this.zIEL_NRField;
+        }
+        set {
+            this.zIEL_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -4399,13 +4906,13 @@ public partial class ZTXT {
 [System.SerializableAttribute()]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 public enum ZTXTAUSRICHTUNG {
-    
+
     /// <remarks/>
     LINKS,
-    
+
     /// <remarks/>
     MITTE,
-    
+
     /// <remarks/>
     RECHTS,
 }
@@ -4418,11 +4925,27 @@ public enum ZTXTAUSRICHTUNG {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class ROUTENZIELE {
-    
-    private RZIEL[] rZIELField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private RZIEL[] rZIELField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("RZIEL")]
     public RZIEL[] RZIEL {
@@ -4433,17 +4956,8 @@ public partial class ROUTENZIELE {
             this.rZIELField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -4454,11 +4968,16 @@ public partial class ROUTENZIELE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class RZIEL {
-    
+    #region Private Fields
+
     private string nrField;
-    
+
     private string tEXTField;
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string NR {
@@ -4469,7 +4988,7 @@ public partial class RZIEL {
             this.nrField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string TEXT {
@@ -4480,6 +4999,8 @@ public partial class RZIEL {
             this.tEXTField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -4490,25 +5011,20 @@ public partial class RZIEL {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class LINIENDATEN {
-    
-    private LINIEN lINIENField;
-    
+    #region Private Fields
+
     private FAHRWEGE fAHRWEGEField;
-    
+
     private FAHRWEGVERLAEUFE fAHRWEGVERLAEUFEField;
-    
+
     private FWG_KURZSTRECKE_HST fWG_KURZSTRECKE_HSTField;
-    
-    /// <remarks/>
-    public LINIEN LINIEN {
-        get {
-            return this.lINIENField;
-        }
-        set {
-            this.lINIENField = value;
-        }
-    }
-    
+
+    private LINIEN lINIENField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     public FAHRWEGE FAHRWEGE {
         get {
@@ -4518,7 +5034,7 @@ public partial class LINIENDATEN {
             this.fAHRWEGEField = value;
         }
     }
-    
+
     /// <remarks/>
     public FAHRWEGVERLAEUFE FAHRWEGVERLAEUFE {
         get {
@@ -4528,7 +5044,7 @@ public partial class LINIENDATEN {
             this.fAHRWEGVERLAEUFEField = value;
         }
     }
-    
+
     /// <remarks/>
     public FWG_KURZSTRECKE_HST FWG_KURZSTRECKE_HST {
         get {
@@ -4538,6 +5054,18 @@ public partial class LINIENDATEN {
             this.fWG_KURZSTRECKE_HSTField = value;
         }
     }
+
+    /// <remarks/>
+    public LINIEN LINIEN {
+        get {
+            return this.lINIENField;
+        }
+        set {
+            this.lINIENField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -4548,11 +5076,27 @@ public partial class LINIENDATEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class LINIEN {
-    
-    private LINIE[] lINIEField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private LINIE[] lINIEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("LINIE")]
     public LINIE[] LINIE {
@@ -4563,17 +5107,8 @@ public partial class LINIEN {
             this.lINIEField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -4584,87 +5119,26 @@ public partial class LINIEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class LINIE {
-    
-    private string nrField;
-    
-    private string bTBField;
-    
-    private string kBEZField;
-    
-    private string lBEZField;
-    
-    private string iBEZField;
-    
-    private string eXT_NRField;
-    
+    #region Private Fields
+
     private string aTBField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BTB {
-        get {
-            return this.bTBField;
-        }
-        set {
-            this.bTBField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string IBEZ {
-        get {
-            return this.iBEZField;
-        }
-        set {
-            this.iBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string EXT_NR {
-        get {
-            return this.eXT_NRField;
-        }
-        set {
-            this.eXT_NRField = value;
-        }
-    }
-    
+
+    private string bTBField;
+
+    private string eXT_NRField;
+
+    private string iBEZField;
+
+    private string kBEZField;
+
+    private string lBEZField;
+
+    private string nrField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string ATB {
@@ -4675,115 +5149,18 @@ public partial class LINIE {
             this.aTBField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FAHRWEGE {
-    
-    private FWG[] fWGField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("FWG")]
-    public FWG[] FWG {
-        get {
-            return this.fWGField;
-        }
-        set {
-            this.fWGField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
+    public string BTB {
         get {
-            return this.cOUNTField;
+            return this.bTBField;
         }
         set {
-            this.cOUNTField = value;
+            this.bTBField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FWG {
-    
-    private string lINIEField;
-    
-    private string nrField;
-    
-    private string rICHTUNGField;
-    
-    private string lBEZField;
-    
-    private string eXT_NRField;
-    
-    private string tYPField;
-    
-    private string zIELField;
-    
-    private string rOUTEN_ZNRField;
-    
-    private string lINIEN_KBEZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE {
-        get {
-            return this.lINIEField;
-        }
-        set {
-            this.lINIEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string RICHTUNG {
-        get {
-            return this.rICHTUNGField;
-        }
-        set {
-            this.rICHTUNGField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string EXT_NR {
@@ -4794,50 +5171,52 @@ public partial class FWG {
             this.eXT_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TYP {
+    public string IBEZ {
         get {
-            return this.tYPField;
+            return this.iBEZField;
         }
         set {
-            this.tYPField = value;
+            this.iBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZIEL {
+    public string KBEZ {
         get {
-            return this.zIELField;
+            return this.kBEZField;
         }
         set {
-            this.zIELField = value;
+            this.kBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ROUTEN_ZNR {
+    public string LBEZ {
         get {
-            return this.rOUTEN_ZNRField;
+            return this.lBEZField;
         }
         set {
-            this.rOUTEN_ZNRField = value;
+            this.lBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIEN_KBEZ {
+    public string NR {
         get {
-            return this.lINIEN_KBEZField;
+            return this.nrField;
         }
         set {
-            this.lINIEN_KBEZField = value;
+            this.nrField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -4847,23 +5226,17 @@ public partial class FWG {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FAHRWEGVERLAEUFE {
-    
-    private VL[] vlField;
-    
+public partial class FAHRWEGE {
+    #region Private Fields
+
     private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("VL")]
-    public VL[] VL {
-        get {
-            return this.vlField;
-        }
-        set {
-            this.vlField = value;
-        }
-    }
-    
+
+    private FWG[] fWGField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string COUNT {
@@ -4874,6 +5247,19 @@ public partial class FAHRWEGVERLAEUFE {
             this.cOUNTField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("FWG")]
+    public FWG[] FWG {
+        get {
+            return this.fWGField;
+        }
+        set {
+            this.fWGField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -4883,50 +5269,53 @@ public partial class FAHRWEGVERLAEUFE {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class VL {
-    
+public partial class FWG {
+    #region Private Fields
+
+    private string eXT_NRField;
+
+    private string lBEZField;
+
     private string lINIEField;
-    
-    private string fWGField;
-    
-    private string lFD_NRField;
-    
-    private string oRT_NRField;
-    
-    private string oRT_TYPField;
-    
-    private string vERLAUF_ZIELField;
-    
-    private string eND_ZIELField;
-    
-    private string eNTWERTERField;
-    
-    private string kONZESSIONField;
-    
-    private string aNSAGEField;
-    
-    private string vIA_HST_1Field;
-    
-    private string vIA_HST_2Field;
-    
-    private string sONDERANZEIGEField;
-    
-    private VLHALTETYP hALTETYPField;
-    
-    private string aNZ_HP_KURZField;
-    
-    private string uMSTIEG_MODALITAETENField;
-    
-    private string sONDERANSAGEField;
-    
+
+    private string lINIEN_KBEZField;
+
+    private string nrField;
+
+    private string rICHTUNGField;
+
     private string rOUTEN_ZNRField;
-    
-    private string wARNBLINKENField;
-    
-    public VL() {
-        this.hALTETYPField = VLHALTETYP.H;
+
+    private string tYPField;
+
+    private string zIELField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string EXT_NR {
+        get {
+            return this.eXT_NRField;
+        }
+        set {
+            this.eXT_NRField = value;
+        }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LBEZ {
+        get {
+            return this.lBEZField;
+        }
+        set {
+            this.lBEZField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string LINIE {
@@ -4937,95 +5326,179 @@ public partial class VL {
             this.lINIEField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG {
+    public string LINIEN_KBEZ {
         get {
-            return this.fWGField;
+            return this.lINIEN_KBEZField;
         }
         set {
-            this.fWGField = value;
+            this.lINIEN_KBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LFD_NR {
+    public string NR {
         get {
-            return this.lFD_NRField;
+            return this.nrField;
         }
         set {
-            this.lFD_NRField = value;
+            this.nrField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR {
+    public string RICHTUNG {
         get {
-            return this.oRT_NRField;
+            return this.rICHTUNGField;
         }
         set {
-            this.oRT_NRField = value;
+            this.rICHTUNGField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_TYP {
+    public string ROUTEN_ZNR {
         get {
-            return this.oRT_TYPField;
+            return this.rOUTEN_ZNRField;
         }
         set {
-            this.oRT_TYPField = value;
+            this.rOUTEN_ZNRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VERLAUF_ZIEL {
+    public string TYP {
         get {
-            return this.vERLAUF_ZIELField;
+            return this.tYPField;
         }
         set {
-            this.vERLAUF_ZIELField = value;
+            this.tYPField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string END_ZIEL {
+    public string ZIEL {
         get {
-            return this.eND_ZIELField;
+            return this.zIELField;
         }
         set {
-            this.eND_ZIELField = value;
+            this.zIELField = value;
         }
     }
-    
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FAHRWEGVERLAEUFE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private VL[] vlField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ENTWERTER {
+    public string COUNT {
         get {
-            return this.eNTWERTERField;
+            return this.cOUNTField;
         }
         set {
-            this.eNTWERTERField = value;
+            this.cOUNTField = value;
         }
     }
-    
+
     /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KONZESSION {
+    [System.Xml.Serialization.XmlElementAttribute("VL")]
+    public VL[] VL {
         get {
-            return this.kONZESSIONField;
+            return this.vlField;
         }
         set {
-            this.kONZESSIONField = value;
+            this.vlField = value;
         }
     }
-    
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class VL {
+    #region Private Fields
+
+    private string aNSAGEField;
+
+    private string aNZ_HP_KURZField;
+
+    private string eND_ZIELField;
+
+    private string eNTWERTERField;
+
+    private string fWGField;
+
+    private VLHALTETYP hALTETYPField;
+
+    private string kONZESSIONField;
+
+    private string lFD_NRField;
+
+    private string lINIEField;
+
+    private string oRT_NRField;
+
+    private string oRT_TYPField;
+
+    private string rOUTEN_ZNRField;
+
+    private string sONDERANSAGEField;
+
+    private string sONDERANZEIGEField;
+
+    private string uMSTIEG_MODALITAETENField;
+
+    private string vERLAUF_ZIELField;
+
+    private string vIA_HST_1Field;
+
+    private string vIA_HST_2Field;
+
+    private string wARNBLINKENField;
+
+    #endregion Private Fields
+
+    #region Public Constructors
+
+    public VL() {
+        this.hALTETYPField = VLHALTETYP.H;
+    }
+
+    #endregion Public Constructors
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string ANSAGE {
@@ -5036,40 +5509,51 @@ public partial class VL {
             this.aNSAGEField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VIA_HST_1 {
+    public string ANZ_HP_KURZ {
         get {
-            return this.vIA_HST_1Field;
+            return this.aNZ_HP_KURZField;
         }
         set {
-            this.vIA_HST_1Field = value;
+            this.aNZ_HP_KURZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VIA_HST_2 {
+    public string END_ZIEL {
         get {
-            return this.vIA_HST_2Field;
+            return this.eND_ZIELField;
         }
         set {
-            this.vIA_HST_2Field = value;
+            this.eND_ZIELField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string SONDERANZEIGE {
+    public string ENTWERTER {
         get {
-            return this.sONDERANZEIGEField;
+            return this.eNTWERTERField;
         }
         set {
-            this.sONDERANZEIGEField = value;
+            this.eNTWERTERField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG {
+        get {
+            return this.fWGField;
+        }
+        set {
+            this.fWGField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     [System.ComponentModel.DefaultValueAttribute(VLHALTETYP.H)]
@@ -5081,40 +5565,62 @@ public partial class VL {
             this.hALTETYPField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ANZ_HP_KURZ {
+    public string KONZESSION {
         get {
-            return this.aNZ_HP_KURZField;
+            return this.kONZESSIONField;
         }
         set {
-            this.aNZ_HP_KURZField = value;
+            this.kONZESSIONField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string UMSTIEG_MODALITAETEN {
+    public string LFD_NR {
         get {
-            return this.uMSTIEG_MODALITAETENField;
+            return this.lFD_NRField;
         }
         set {
-            this.uMSTIEG_MODALITAETENField = value;
+            this.lFD_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string SONDERANSAGE {
+    public string LINIE {
         get {
-            return this.sONDERANSAGEField;
+            return this.lINIEField;
         }
         set {
-            this.sONDERANSAGEField = value;
+            this.lINIEField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR {
+        get {
+            return this.oRT_NRField;
+        }
+        set {
+            this.oRT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_TYP {
+        get {
+            return this.oRT_TYPField;
+        }
+        set {
+            this.oRT_TYPField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string ROUTEN_ZNR {
@@ -5125,7 +5631,73 @@ public partial class VL {
             this.rOUTEN_ZNRField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string SONDERANSAGE {
+        get {
+            return this.sONDERANSAGEField;
+        }
+        set {
+            this.sONDERANSAGEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string SONDERANZEIGE {
+        get {
+            return this.sONDERANZEIGEField;
+        }
+        set {
+            this.sONDERANZEIGEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string UMSTIEG_MODALITAETEN {
+        get {
+            return this.uMSTIEG_MODALITAETENField;
+        }
+        set {
+            this.uMSTIEG_MODALITAETENField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VERLAUF_ZIEL {
+        get {
+            return this.vERLAUF_ZIELField;
+        }
+        set {
+            this.vERLAUF_ZIELField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VIA_HST_1 {
+        get {
+            return this.vIA_HST_1Field;
+        }
+        set {
+            this.vIA_HST_1Field = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VIA_HST_2 {
+        get {
+            return this.vIA_HST_2Field;
+        }
+        set {
+            this.vIA_HST_2Field = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string WARNBLINKEN {
@@ -5136,6 +5708,8 @@ public partial class VL {
             this.wARNBLINKENField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -5143,16 +5717,16 @@ public partial class VL {
 [System.SerializableAttribute()]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 public enum VLHALTETYP {
-    
+
     /// <remarks/>
     H,
-    
+
     /// <remarks/>
     D,
-    
+
     /// <remarks/>
     B,
-    
+
     /// <remarks/>
     V,
 }
@@ -5165,11 +5739,27 @@ public enum VLHALTETYP {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FWG_KURZSTRECKE_HST {
-    
-    private FAHRWEG_KURZSTRECKE_HST[] fAHRWEG_KURZSTRECKE_HSTField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private FAHRWEG_KURZSTRECKE_HST[] fAHRWEG_KURZSTRECKE_HSTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("FAHRWEG_KURZSTRECKE_HST")]
     public FAHRWEG_KURZSTRECKE_HST[] FAHRWEG_KURZSTRECKE_HST {
@@ -5180,17 +5770,8 @@ public partial class FWG_KURZSTRECKE_HST {
             this.fAHRWEG_KURZSTRECKE_HSTField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -5201,26 +5782,20 @@ public partial class FWG_KURZSTRECKE_HST {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FAHRWEG_KURZSTRECKE_HST {
-    
-    private string lINIEField;
-    
+    #region Private Fields
+
     private string fWGField;
-    
-    private string lFD_NRField;
-    
+
     private string hST_NRField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE {
-        get {
-            return this.lINIEField;
-        }
-        set {
-            this.lINIEField = value;
-        }
-    }
-    
+
+    private string lFD_NRField;
+
+    private string lINIEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string FWG {
@@ -5231,18 +5806,7 @@ public partial class FAHRWEG_KURZSTRECKE_HST {
             this.fWGField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LFD_NR {
-        get {
-            return this.lFD_NRField;
-        }
-        set {
-            this.lFD_NRField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string HST_NR {
@@ -5253,1104 +5817,7 @@ public partial class FAHRWEG_KURZSTRECKE_HST {
             this.hST_NRField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class LSA_DATEN {
-    
-    private LICHTSIGNALANLAGEN lICHTSIGNALANLAGENField;
-    
-    private LSA_MELDEPUNKTE lSA_MELDEPUNKTEField;
-    
-    /// <remarks/>
-    public LICHTSIGNALANLAGEN LICHTSIGNALANLAGEN {
-        get {
-            return this.lICHTSIGNALANLAGENField;
-        }
-        set {
-            this.lICHTSIGNALANLAGENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public LSA_MELDEPUNKTE LSA_MELDEPUNKTE {
-        get {
-            return this.lSA_MELDEPUNKTEField;
-        }
-        set {
-            this.lSA_MELDEPUNKTEField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class LICHTSIGNALANLAGEN {
-    
-    private LSA[] lSAField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("LSA")]
-    public LSA[] LSA {
-        get {
-            return this.lSAField;
-        }
-        set {
-            this.lSAField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class LSA {
-    
-    private string nrField;
-    
-    private string kNOTEN_NRField;
-    
-    private string oRT_NRField;
-    
-    private string oRT_TYPField;
-    
-    private string kiField;
-    
-    private string koField;
-    
-    private string eNTFField;
-    
-    private string nF_ORT_NRField;
-    
-    private string nF_ORT_TYPField;
-    
-    private string pRIOField;
-    
-    private string rICHTUNG_HAField;
-    
-    private string lINIEField;
-    
-    private string tELE_TYPField;
-    
-    private string dF_KANALField;
-    
-    private string vERSPAETUNGField;
-    
-    private string rUFNUMMERField;
-    
-    private string lBEZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KNOTEN_NR {
-        get {
-            return this.kNOTEN_NRField;
-        }
-        set {
-            this.kNOTEN_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR {
-        get {
-            return this.oRT_NRField;
-        }
-        set {
-            this.oRT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_TYP {
-        get {
-            return this.oRT_TYPField;
-        }
-        set {
-            this.oRT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KI {
-        get {
-            return this.kiField;
-        }
-        set {
-            this.kiField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KO {
-        get {
-            return this.koField;
-        }
-        set {
-            this.koField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ENTF {
-        get {
-            return this.eNTFField;
-        }
-        set {
-            this.eNTFField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NF_ORT_NR {
-        get {
-            return this.nF_ORT_NRField;
-        }
-        set {
-            this.nF_ORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NF_ORT_TYP {
-        get {
-            return this.nF_ORT_TYPField;
-        }
-        set {
-            this.nF_ORT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string PRIO {
-        get {
-            return this.pRIOField;
-        }
-        set {
-            this.pRIOField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string RICHTUNG_HA {
-        get {
-            return this.rICHTUNG_HAField;
-        }
-        set {
-            this.rICHTUNG_HAField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE {
-        get {
-            return this.lINIEField;
-        }
-        set {
-            this.lINIEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TELE_TYP {
-        get {
-            return this.tELE_TYPField;
-        }
-        set {
-            this.tELE_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DF_KANAL {
-        get {
-            return this.dF_KANALField;
-        }
-        set {
-            this.dF_KANALField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VERSPAETUNG {
-        get {
-            return this.vERSPAETUNGField;
-        }
-        set {
-            this.vERSPAETUNGField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string RUFNUMMER {
-        get {
-            return this.rUFNUMMERField;
-        }
-        set {
-            this.rUFNUMMERField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class LSA_MELDEPUNKTE {
-    
-    private LSA_MP[] lSA_MPField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("LSA_MP")]
-    public LSA_MP[] LSA_MP {
-        get {
-            return this.lSA_MPField;
-        }
-        set {
-            this.lSA_MPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class LSA_MP {
-    
-    private string lSA_NRField;
-    
-    private string mP_TYPField;
-    
-    private string mP_NRField;
-    
-    private string eNTFField;
-    
-    private string aNF_ARTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LSA_NR {
-        get {
-            return this.lSA_NRField;
-        }
-        set {
-            this.lSA_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MP_TYP {
-        get {
-            return this.mP_TYPField;
-        }
-        set {
-            this.mP_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MP_NR {
-        get {
-            return this.mP_NRField;
-        }
-        set {
-            this.mP_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ENTF {
-        get {
-            return this.eNTFField;
-        }
-        set {
-            this.eNTFField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ANF_ART {
-        get {
-            return this.aNF_ARTField;
-        }
-        set {
-            this.aNF_ARTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FAHR_UND_DIENSTPLANDATEN {
-    
-    private FAHRPLAENE fAHRPLAENEField;
-    
-    private DIENSTPLAENE dIENSTPLAENEField;
-    
-    private FIRMENKALENDER fIRMENKALENDERField;
-    
-    private WAGENUMLAEUFE wAGENUMLAEUFEField;
-    
-    private FAHRTEN fAHRTENField;
-    
-    private FAHRTHALTEZEITEN fAHRTHALTEZEITENField;
-    
-    private FAHRTVERLAUFSATTRIBUTE fAHRTVERLAUFSATTRIBUTEField;
-    
-    private LEISTUNGSARTEN lEISTUNGSARTENField;
-    
-    private FAHRTZULEISTUNGSART fAHRTZULEISTUNGSARTField;
-    
-    private EINZELANSCHLUESSE eINZELANSCHLUESSEField;
-    
-    private ANSCHLUSSDEFINITIONEN aNSCHLUSSDEFINITIONENField;
-    
-    private DIENSTE dIENSTEField;
-    
-    private DIENSTSTUECKE dIENSTSTUECKEField;
-    
-    /// <remarks/>
-    public FAHRPLAENE FAHRPLAENE {
-        get {
-            return this.fAHRPLAENEField;
-        }
-        set {
-            this.fAHRPLAENEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public DIENSTPLAENE DIENSTPLAENE {
-        get {
-            return this.dIENSTPLAENEField;
-        }
-        set {
-            this.dIENSTPLAENEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public FIRMENKALENDER FIRMENKALENDER {
-        get {
-            return this.fIRMENKALENDERField;
-        }
-        set {
-            this.fIRMENKALENDERField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public WAGENUMLAEUFE WAGENUMLAEUFE {
-        get {
-            return this.wAGENUMLAEUFEField;
-        }
-        set {
-            this.wAGENUMLAEUFEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public FAHRTEN FAHRTEN {
-        get {
-            return this.fAHRTENField;
-        }
-        set {
-            this.fAHRTENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public FAHRTHALTEZEITEN FAHRTHALTEZEITEN {
-        get {
-            return this.fAHRTHALTEZEITENField;
-        }
-        set {
-            this.fAHRTHALTEZEITENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public FAHRTVERLAUFSATTRIBUTE FAHRTVERLAUFSATTRIBUTE {
-        get {
-            return this.fAHRTVERLAUFSATTRIBUTEField;
-        }
-        set {
-            this.fAHRTVERLAUFSATTRIBUTEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public LEISTUNGSARTEN LEISTUNGSARTEN {
-        get {
-            return this.lEISTUNGSARTENField;
-        }
-        set {
-            this.lEISTUNGSARTENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public FAHRTZULEISTUNGSART FAHRTZULEISTUNGSART {
-        get {
-            return this.fAHRTZULEISTUNGSARTField;
-        }
-        set {
-            this.fAHRTZULEISTUNGSARTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public EINZELANSCHLUESSE EINZELANSCHLUESSE {
-        get {
-            return this.eINZELANSCHLUESSEField;
-        }
-        set {
-            this.eINZELANSCHLUESSEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public ANSCHLUSSDEFINITIONEN ANSCHLUSSDEFINITIONEN {
-        get {
-            return this.aNSCHLUSSDEFINITIONENField;
-        }
-        set {
-            this.aNSCHLUSSDEFINITIONENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public DIENSTE DIENSTE {
-        get {
-            return this.dIENSTEField;
-        }
-        set {
-            this.dIENSTEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public DIENSTSTUECKE DIENSTSTUECKE {
-        get {
-            return this.dIENSTSTUECKEField;
-        }
-        set {
-            this.dIENSTSTUECKEField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FAHRPLAENE {
-    
-    private FPL[] fPLField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("FPL")]
-    public FPL[] FPL {
-        get {
-            return this.fPLField;
-        }
-        set {
-            this.fPLField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FPL {
-    
-    private string idField;
-    
-    private string kBEZField;
-    
-    private string lBEZField;
-    
-    private string zBEZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ID {
-        get {
-            return this.idField;
-        }
-        set {
-            this.idField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZBEZ {
-        get {
-            return this.zBEZField;
-        }
-        set {
-            this.zBEZField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class DIENSTPLAENE {
-    
-    private DPL[] dPLField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("DPL")]
-    public DPL[] DPL {
-        get {
-            return this.dPLField;
-        }
-        set {
-            this.dPLField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class DPL {
-    
-    private string idField;
-    
-    private string fPL_IDField;
-    
-    private string kBEZField;
-    
-    private string lBEZField;
-    
-    private string zBEZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ID {
-        get {
-            return this.idField;
-        }
-        set {
-            this.idField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FPL_ID {
-        get {
-            return this.fPL_IDField;
-        }
-        set {
-            this.fPL_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZBEZ {
-        get {
-            return this.zBEZField;
-        }
-        set {
-            this.zBEZField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FIRMENKALENDER {
-    
-    private FKAL[] fKALField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("FKAL")]
-    public FKAL[] FKAL {
-        get {
-            return this.fKALField;
-        }
-        set {
-            this.fKALField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FKAL {
-    
-    private string dATUMField;
-    
-    private string fPL_IDField;
-    
-    private string dPL_IDField;
-    
-    private string lBEZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DATUM {
-        get {
-            return this.dATUMField;
-        }
-        set {
-            this.dATUMField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FPL_ID {
-        get {
-            return this.fPL_IDField;
-        }
-        set {
-            this.fPL_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DPL_ID {
-        get {
-            return this.dPL_IDField;
-        }
-        set {
-            this.dPL_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class WAGENUMLAEUFE {
-    
-    private WUL[] wULField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("WUL")]
-    public WUL[] WUL {
-        get {
-            return this.wULField;
-        }
-        set {
-            this.wULField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class WUL {
-    
-    private string nrField;
-    
-    private string fPL_IDField;
-    
-    private string kBEZField;
-    
-    private string fZGT_NRField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FPL_ID {
-        get {
-            return this.fPL_IDField;
-        }
-        set {
-            this.fPL_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
-        get {
-            return this.kBEZField;
-        }
-        set {
-            this.kBEZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FZGT_NR {
-        get {
-            return this.fZGT_NRField;
-        }
-        set {
-            this.fZGT_NRField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FAHRTEN {
-    
-    private FRT[] fRTField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("FRT")]
-    public FRT[] FRT {
-        get {
-            return this.fRTField;
-        }
-        set {
-            this.fRTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FRT {
-    
-    private string fPL_IDField;
-    
-    private string wUL_NRField;
-    
-    private string lFD_NRField;
-    
-    private string nrField;
-    
-    private string lINIEField;
-    
-    private string kURS_NRField;
-    
-    private string fWGField;
-    
-    private string fGRField;
-    
-    private string zIELField;
-    
-    private string tYPField;
-    
-    private string vON_ORT_NRField;
-    
-    private string vON_ORT_TYPField;
-    
-    private string vON_VLField;
-    
-    private string bIS_ORT_NRField;
-    
-    private string bIS_ORT_TYPField;
-    
-    private string bIS_VLField;
-    
-    private string bEGINNField;
-    
-    private string dAUERField;
-    
-    private string vORG_FZNRField;
-    
-    private string fZGT_NRField;
-    
-    private string aUSSTIEG_ENDEField;
-    
-    private string eXT_IDField;
-    
-    private string mERKMALEField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FPL_ID {
-        get {
-            return this.fPL_IDField;
-        }
-        set {
-            this.fPL_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string WUL_NR {
-        get {
-            return this.wUL_NRField;
-        }
-        set {
-            this.wUL_NRField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string LFD_NR {
@@ -6361,18 +5828,7 @@ public partial class FRT {
             this.lFD_NRField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string LINIE {
@@ -6383,204 +5839,8 @@ public partial class FRT {
             this.lINIEField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KURS_NR {
-        get {
-            return this.kURS_NRField;
-        }
-        set {
-            this.kURS_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG {
-        get {
-            return this.fWGField;
-        }
-        set {
-            this.fWGField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FGR {
-        get {
-            return this.fGRField;
-        }
-        set {
-            this.fGRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZIEL {
-        get {
-            return this.zIELField;
-        }
-        set {
-            this.zIELField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TYP {
-        get {
-            return this.tYPField;
-        }
-        set {
-            this.tYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VON_ORT_NR {
-        get {
-            return this.vON_ORT_NRField;
-        }
-        set {
-            this.vON_ORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VON_ORT_TYP {
-        get {
-            return this.vON_ORT_TYPField;
-        }
-        set {
-            this.vON_ORT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VON_VL {
-        get {
-            return this.vON_VLField;
-        }
-        set {
-            this.vON_VLField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BIS_ORT_NR {
-        get {
-            return this.bIS_ORT_NRField;
-        }
-        set {
-            this.bIS_ORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BIS_ORT_TYP {
-        get {
-            return this.bIS_ORT_TYPField;
-        }
-        set {
-            this.bIS_ORT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BIS_VL {
-        get {
-            return this.bIS_VLField;
-        }
-        set {
-            this.bIS_VLField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BEGINN {
-        get {
-            return this.bEGINNField;
-        }
-        set {
-            this.bEGINNField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DAUER {
-        get {
-            return this.dAUERField;
-        }
-        set {
-            this.dAUERField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VORG_FZNR {
-        get {
-            return this.vORG_FZNRField;
-        }
-        set {
-            this.vORG_FZNRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FZGT_NR {
-        get {
-            return this.fZGT_NRField;
-        }
-        set {
-            this.fZGT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string AUSSTIEG_ENDE {
-        get {
-            return this.aUSSTIEG_ENDEField;
-        }
-        set {
-            this.aUSSTIEG_ENDEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string EXT_ID {
-        get {
-            return this.eXT_IDField;
-        }
-        set {
-            this.eXT_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MERKMALE {
-        get {
-            return this.mERKMALEField;
-        }
-        set {
-            this.mERKMALEField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -6590,23 +5850,58 @@ public partial class FRT {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FAHRTHALTEZEITEN {
-    
-    private FHZT[] fHZTField;
-    
-    private string cOUNTField;
-    
+public partial class LSA_DATEN {
+    #region Private Fields
+
+    private LICHTSIGNALANLAGEN lICHTSIGNALANLAGENField;
+
+    private LSA_MELDEPUNKTE lSA_MELDEPUNKTEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("FHZT")]
-    public FHZT[] FHZT {
+    public LICHTSIGNALANLAGEN LICHTSIGNALANLAGEN {
         get {
-            return this.fHZTField;
+            return this.lICHTSIGNALANLAGENField;
         }
         set {
-            this.fHZTField = value;
+            this.lICHTSIGNALANLAGENField = value;
         }
     }
-    
+
+    /// <remarks/>
+    public LSA_MELDEPUNKTE LSA_MELDEPUNKTE {
+        get {
+            return this.lSA_MELDEPUNKTEField;
+        }
+        set {
+            this.lSA_MELDEPUNKTEField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class LICHTSIGNALANLAGEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private LSA[] lSAField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string COUNT {
@@ -6617,6 +5912,19 @@ public partial class FAHRTHALTEZEITEN {
             this.cOUNTField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("LSA")]
+    public LSA[] LSA {
+        get {
+            return this.lSAField;
+        }
+        set {
+            this.lSAField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -6626,366 +5934,102 @@ public partial class FAHRTHALTEZEITEN {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FHZT {
-    
-    private string fPL_IDField;
-    
-    private string wUL_NRField;
-    
-    private string fRT_LFD_NRField;
-    
-    private string lINIEField;
-    
-    private string fWGField;
-    
-    private string fWG_LFD_NRField;
-    
-    private string oRT_NRField;
-    
-    private string oRT_TYPField;
-    
-    private string dAUERField;
-    
-    public FHZT() {
-        this.oRT_TYPField = "1";
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FPL_ID {
-        get {
-            return this.fPL_IDField;
-        }
-        set {
-            this.fPL_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string WUL_NR {
-        get {
-            return this.wUL_NRField;
-        }
-        set {
-            this.wUL_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FRT_LFD_NR {
-        get {
-            return this.fRT_LFD_NRField;
-        }
-        set {
-            this.fRT_LFD_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE {
-        get {
-            return this.lINIEField;
-        }
-        set {
-            this.lINIEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG {
-        get {
-            return this.fWGField;
-        }
-        set {
-            this.fWGField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG_LFD_NR {
-        get {
-            return this.fWG_LFD_NRField;
-        }
-        set {
-            this.fWG_LFD_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR {
-        get {
-            return this.oRT_NRField;
-        }
-        set {
-            this.oRT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_TYP {
-        get {
-            return this.oRT_TYPField;
-        }
-        set {
-            this.oRT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DAUER {
-        get {
-            return this.dAUERField;
-        }
-        set {
-            this.dAUERField = value;
-        }
-    }
-}
+public partial class LSA {
+    #region Private Fields
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FAHRTVERLAUFSATTRIBUTE {
-    
-    private FRTVL_ATTR[] fRTVL_ATTRField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("FRTVL_ATTR")]
-    public FRTVL_ATTR[] FRTVL_ATTR {
-        get {
-            return this.fRTVL_ATTRField;
-        }
-        set {
-            this.fRTVL_ATTRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
+    private string dF_KANALField;
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FRTVL_ATTR {
-    
-    private string fPL_IDField;
-    
-    private string wUL_NRField;
-    
-    private string fRT_LFD_NRField;
-    
-    private string lINIEField;
-    
-    private string fWGField;
-    
-    private string vL_LFD_NRField;
-    
-    private string oRT_NRField;
-    
-    private string aNSAGEField;
-    
-    private string dURCHFAHRTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FPL_ID {
-        get {
-            return this.fPL_IDField;
-        }
-        set {
-            this.fPL_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string WUL_NR {
-        get {
-            return this.wUL_NRField;
-        }
-        set {
-            this.wUL_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FRT_LFD_NR {
-        get {
-            return this.fRT_LFD_NRField;
-        }
-        set {
-            this.fRT_LFD_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE {
-        get {
-            return this.lINIEField;
-        }
-        set {
-            this.lINIEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG {
-        get {
-            return this.fWGField;
-        }
-        set {
-            this.fWGField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VL_LFD_NR {
-        get {
-            return this.vL_LFD_NRField;
-        }
-        set {
-            this.vL_LFD_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR {
-        get {
-            return this.oRT_NRField;
-        }
-        set {
-            this.oRT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ANSAGE {
-        get {
-            return this.aNSAGEField;
-        }
-        set {
-            this.aNSAGEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DURCHFAHRT {
-        get {
-            return this.dURCHFAHRTField;
-        }
-        set {
-            this.dURCHFAHRTField = value;
-        }
-    }
-}
+    private string eNTFField;
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class LEISTUNGSARTEN {
-    
-    private LSTART[] lSTARTField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("LSTART")]
-    public LSTART[] LSTART {
-        get {
-            return this.lSTARTField;
-        }
-        set {
-            this.lSTARTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
+    private string kiField;
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class LSTART {
-    
-    private string nrField;
-    
-    private string kBEZField;
-    
+    private string kNOTEN_NRField;
+
+    private string koField;
+
     private string lBEZField;
-    
+
+    private string lINIEField;
+
+    private string nF_ORT_NRField;
+
+    private string nF_ORT_TYPField;
+
+    private string nrField;
+
+    private string oRT_NRField;
+
+    private string oRT_TYPField;
+
+    private string pRIOField;
+
+    private string rICHTUNG_HAField;
+
+    private string rUFNUMMERField;
+
+    private string tELE_TYPField;
+
+    private string vERSPAETUNGField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
+    public string DF_KANAL {
         get {
-            return this.nrField;
+            return this.dF_KANALField;
         }
         set {
-            this.nrField = value;
+            this.dF_KANALField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KBEZ {
+    public string ENTF {
         get {
-            return this.kBEZField;
+            return this.eNTFField;
         }
         set {
-            this.kBEZField = value;
+            this.eNTFField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KI {
+        get {
+            return this.kiField;
+        }
+        set {
+            this.kiField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KNOTEN_NR {
+        get {
+            return this.kNOTEN_NRField;
+        }
+        set {
+            this.kNOTEN_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KO {
+        get {
+            return this.koField;
+        }
+        set {
+            this.koField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string LBEZ {
@@ -6996,189 +6040,40 @@ public partial class LSTART {
             this.lBEZField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FAHRTZULEISTUNGSART {
-    
-    private FRT_ZU_LSTART[] fRT_ZU_LSTARTField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("FRT_ZU_LSTART")]
-    public FRT_ZU_LSTART[] FRT_ZU_LSTART {
-        get {
-            return this.fRT_ZU_LSTARTField;
-        }
-        set {
-            this.fRT_ZU_LSTARTField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
+    public string LINIE {
         get {
-            return this.cOUNTField;
+            return this.lINIEField;
         }
         set {
-            this.cOUNTField = value;
+            this.lINIEField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FRT_ZU_LSTART {
-    
-    private string lST_NRField;
-    
-    private string fPL_IDField;
-    
-    private string wUL_NRField;
-    
-    private string fRT_LFD_NRField;
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LST_NR {
+    public string NF_ORT_NR {
         get {
-            return this.lST_NRField;
+            return this.nF_ORT_NRField;
         }
         set {
-            this.lST_NRField = value;
+            this.nF_ORT_NRField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FPL_ID {
-        get {
-            return this.fPL_IDField;
-        }
-        set {
-            this.fPL_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string WUL_NR {
-        get {
-            return this.wUL_NRField;
-        }
-        set {
-            this.wUL_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FRT_LFD_NR {
-        get {
-            return this.fRT_LFD_NRField;
-        }
-        set {
-            this.fRT_LFD_NRField = value;
-        }
-    }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class EINZELANSCHLUESSE {
-    
-    private EANS[] eANSField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("EANS")]
-    public EANS[] EANS {
-        get {
-            return this.eANSField;
-        }
-        set {
-            this.eANSField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
+    public string NF_ORT_TYP {
         get {
-            return this.cOUNTField;
+            return this.nF_ORT_TYPField;
         }
         set {
-            this.cOUNTField = value;
+            this.nF_ORT_TYPField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class EANS {
-    
-    private string nrField;
-    
-    private string fPL_ID_ZUField;
-    
-    private string wUL_NR_ZUField;
-    
-    private string fRT_LFD_NR_ZUField;
-    
-    private string lINIE_ZUField;
-    
-    private string fWG_ZUField;
-    
-    private string fWG_LFD_NR_ZUField;
-    
-    private string zEIT_ZUField;
-    
-    private string fPL_ID_ABField;
-    
-    private string wUL_NR_ABField;
-    
-    private string fRT_LFD_NR_ABField;
-    
-    private string lINIE_ABField;
-    
-    private string fWG_ABField;
-    
-    private string fWG_LFD_NR_ABField;
-    
-    private string zEIT_ABField;
-    
-    private string kURS_ABField;
-    
-    private string uMS_MINField;
-    
-    private string wARTE_DAUERField;
-    
-    private string tYPField;
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string NR {
@@ -7189,194 +6084,1125 @@ public partial class EANS {
             this.nrField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FPL_ID_ZU {
+    public string ORT_NR {
         get {
-            return this.fPL_ID_ZUField;
+            return this.oRT_NRField;
         }
         set {
-            this.fPL_ID_ZUField = value;
+            this.oRT_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string WUL_NR_ZU {
+    public string ORT_TYP {
         get {
-            return this.wUL_NR_ZUField;
+            return this.oRT_TYPField;
         }
         set {
-            this.wUL_NR_ZUField = value;
+            this.oRT_TYPField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FRT_LFD_NR_ZU {
+    public string PRIO {
         get {
-            return this.fRT_LFD_NR_ZUField;
+            return this.pRIOField;
         }
         set {
-            this.fRT_LFD_NR_ZUField = value;
+            this.pRIOField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE_ZU {
+    public string RICHTUNG_HA {
         get {
-            return this.lINIE_ZUField;
+            return this.rICHTUNG_HAField;
         }
         set {
-            this.lINIE_ZUField = value;
+            this.rICHTUNG_HAField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG_ZU {
+    public string RUFNUMMER {
         get {
-            return this.fWG_ZUField;
+            return this.rUFNUMMERField;
         }
         set {
-            this.fWG_ZUField = value;
+            this.rUFNUMMERField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG_LFD_NR_ZU {
+    public string TELE_TYP {
         get {
-            return this.fWG_LFD_NR_ZUField;
+            return this.tELE_TYPField;
         }
         set {
-            this.fWG_LFD_NR_ZUField = value;
+            this.tELE_TYPField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZEIT_ZU {
+    public string VERSPAETUNG {
         get {
-            return this.zEIT_ZUField;
+            return this.vERSPAETUNGField;
         }
         set {
-            this.zEIT_ZUField = value;
+            this.vERSPAETUNGField = value;
         }
     }
-    
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class LSA_MELDEPUNKTE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private LSA_MP[] lSA_MPField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FPL_ID_AB {
+    public string COUNT {
         get {
-            return this.fPL_ID_ABField;
+            return this.cOUNTField;
         }
         set {
-            this.fPL_ID_ABField = value;
+            this.cOUNTField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("LSA_MP")]
+    public LSA_MP[] LSA_MP {
+        get {
+            return this.lSA_MPField;
+        }
+        set {
+            this.lSA_MPField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class LSA_MP {
+    #region Private Fields
+
+    private string aNF_ARTField;
+
+    private string eNTFField;
+
+    private string lSA_NRField;
+
+    private string mP_NRField;
+
+    private string mP_TYPField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string WUL_NR_AB {
+    public string ANF_ART {
         get {
-            return this.wUL_NR_ABField;
+            return this.aNF_ARTField;
         }
         set {
-            this.wUL_NR_ABField = value;
+            this.aNF_ARTField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FRT_LFD_NR_AB {
+    public string ENTF {
         get {
-            return this.fRT_LFD_NR_ABField;
+            return this.eNTFField;
         }
         set {
-            this.fRT_LFD_NR_ABField = value;
+            this.eNTFField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE_AB {
+    public string LSA_NR {
         get {
-            return this.lINIE_ABField;
+            return this.lSA_NRField;
         }
         set {
-            this.lINIE_ABField = value;
+            this.lSA_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG_AB {
+    public string MP_NR {
         get {
-            return this.fWG_ABField;
+            return this.mP_NRField;
         }
         set {
-            this.fWG_ABField = value;
+            this.mP_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG_LFD_NR_AB {
+    public string MP_TYP {
         get {
-            return this.fWG_LFD_NR_ABField;
+            return this.mP_TYPField;
         }
         set {
-            this.fWG_LFD_NR_ABField = value;
+            this.mP_TYPField = value;
         }
     }
-    
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FAHR_UND_DIENSTPLANDATEN {
+    #region Private Fields
+
+    private ANSCHLUSSDEFINITIONEN aNSCHLUSSDEFINITIONENField;
+
+    private DIENSTE dIENSTEField;
+
+    private DIENSTPLAENE dIENSTPLAENEField;
+
+    private DIENSTSTUECKE dIENSTSTUECKEField;
+
+    private EINZELANSCHLUESSE eINZELANSCHLUESSEField;
+
+    private FAHRPLAENE fAHRPLAENEField;
+
+    private FAHRTEN fAHRTENField;
+
+    private FAHRTHALTEZEITEN fAHRTHALTEZEITENField;
+
+    private FAHRTVERLAUFSATTRIBUTE fAHRTVERLAUFSATTRIBUTEField;
+
+    private FAHRTZULEISTUNGSART fAHRTZULEISTUNGSARTField;
+
+    private FIRMENKALENDER fIRMENKALENDERField;
+
+    private LEISTUNGSARTEN lEISTUNGSARTENField;
+
+    private WAGENUMLAEUFE wAGENUMLAEUFEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    public ANSCHLUSSDEFINITIONEN ANSCHLUSSDEFINITIONEN {
+        get {
+            return this.aNSCHLUSSDEFINITIONENField;
+        }
+        set {
+            this.aNSCHLUSSDEFINITIONENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public DIENSTE DIENSTE {
+        get {
+            return this.dIENSTEField;
+        }
+        set {
+            this.dIENSTEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public DIENSTPLAENE DIENSTPLAENE {
+        get {
+            return this.dIENSTPLAENEField;
+        }
+        set {
+            this.dIENSTPLAENEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public DIENSTSTUECKE DIENSTSTUECKE {
+        get {
+            return this.dIENSTSTUECKEField;
+        }
+        set {
+            this.dIENSTSTUECKEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public EINZELANSCHLUESSE EINZELANSCHLUESSE {
+        get {
+            return this.eINZELANSCHLUESSEField;
+        }
+        set {
+            this.eINZELANSCHLUESSEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public FAHRPLAENE FAHRPLAENE {
+        get {
+            return this.fAHRPLAENEField;
+        }
+        set {
+            this.fAHRPLAENEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public FAHRTEN FAHRTEN {
+        get {
+            return this.fAHRTENField;
+        }
+        set {
+            this.fAHRTENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public FAHRTHALTEZEITEN FAHRTHALTEZEITEN {
+        get {
+            return this.fAHRTHALTEZEITENField;
+        }
+        set {
+            this.fAHRTHALTEZEITENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public FAHRTVERLAUFSATTRIBUTE FAHRTVERLAUFSATTRIBUTE {
+        get {
+            return this.fAHRTVERLAUFSATTRIBUTEField;
+        }
+        set {
+            this.fAHRTVERLAUFSATTRIBUTEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public FAHRTZULEISTUNGSART FAHRTZULEISTUNGSART {
+        get {
+            return this.fAHRTZULEISTUNGSARTField;
+        }
+        set {
+            this.fAHRTZULEISTUNGSARTField = value;
+        }
+    }
+
+    /// <remarks/>
+    public FIRMENKALENDER FIRMENKALENDER {
+        get {
+            return this.fIRMENKALENDERField;
+        }
+        set {
+            this.fIRMENKALENDERField = value;
+        }
+    }
+
+    /// <remarks/>
+    public LEISTUNGSARTEN LEISTUNGSARTEN {
+        get {
+            return this.lEISTUNGSARTENField;
+        }
+        set {
+            this.lEISTUNGSARTENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public WAGENUMLAEUFE WAGENUMLAEUFE {
+        get {
+            return this.wAGENUMLAEUFEField;
+        }
+        set {
+            this.wAGENUMLAEUFEField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FAHRPLAENE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private FPL[] fPLField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZEIT_AB {
+    public string COUNT {
         get {
-            return this.zEIT_ABField;
+            return this.cOUNTField;
         }
         set {
-            this.zEIT_ABField = value;
+            this.cOUNTField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("FPL")]
+    public FPL[] FPL {
+        get {
+            return this.fPLField;
+        }
+        set {
+            this.fPLField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FPL {
+    #region Private Fields
+
+    private string idField;
+
+    private string kBEZField;
+
+    private string lBEZField;
+
+    private string zBEZField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KURS_AB {
+    public string ID {
         get {
-            return this.kURS_ABField;
+            return this.idField;
         }
         set {
-            this.kURS_ABField = value;
+            this.idField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string UMS_MIN {
+    public string KBEZ {
         get {
-            return this.uMS_MINField;
+            return this.kBEZField;
         }
         set {
-            this.uMS_MINField = value;
+            this.kBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string WARTE_DAUER {
+    public string LBEZ {
         get {
-            return this.wARTE_DAUERField;
+            return this.lBEZField;
         }
         set {
-            this.wARTE_DAUERField = value;
+            this.lBEZField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZBEZ {
+        get {
+            return this.zBEZField;
+        }
+        set {
+            this.zBEZField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class DIENSTPLAENE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private DPL[] dPLField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("DPL")]
+    public DPL[] DPL {
+        get {
+            return this.dPLField;
+        }
+        set {
+            this.dPLField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class DPL {
+    #region Private Fields
+
+    private string fPL_IDField;
+
+    private string idField;
+
+    private string kBEZField;
+
+    private string lBEZField;
+
+    private string zBEZField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FPL_ID {
+        get {
+            return this.fPL_IDField;
+        }
+        set {
+            this.fPL_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ID {
+        get {
+            return this.idField;
+        }
+        set {
+            this.idField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KBEZ {
+        get {
+            return this.kBEZField;
+        }
+        set {
+            this.kBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LBEZ {
+        get {
+            return this.lBEZField;
+        }
+        set {
+            this.lBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZBEZ {
+        get {
+            return this.zBEZField;
+        }
+        set {
+            this.zBEZField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FIRMENKALENDER {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private FKAL[] fKALField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("FKAL")]
+    public FKAL[] FKAL {
+        get {
+            return this.fKALField;
+        }
+        set {
+            this.fKALField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FKAL {
+    #region Private Fields
+
+    private string dATUMField;
+
+    private string dPL_IDField;
+
+    private string fPL_IDField;
+
+    private string lBEZField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string DATUM {
+        get {
+            return this.dATUMField;
+        }
+        set {
+            this.dATUMField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string DPL_ID {
+        get {
+            return this.dPL_IDField;
+        }
+        set {
+            this.dPL_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FPL_ID {
+        get {
+            return this.fPL_IDField;
+        }
+        set {
+            this.fPL_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LBEZ {
+        get {
+            return this.lBEZField;
+        }
+        set {
+            this.lBEZField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class WAGENUMLAEUFE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private WUL[] wULField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("WUL")]
+    public WUL[] WUL {
+        get {
+            return this.wULField;
+        }
+        set {
+            this.wULField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class WUL {
+    #region Private Fields
+
+    private string fPL_IDField;
+
+    private string fZGT_NRField;
+
+    private string kBEZField;
+
+    private string nrField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FPL_ID {
+        get {
+            return this.fPL_IDField;
+        }
+        set {
+            this.fPL_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FZGT_NR {
+        get {
+            return this.fZGT_NRField;
+        }
+        set {
+            this.fZGT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KBEZ {
+        get {
+            return this.kBEZField;
+        }
+        set {
+            this.kBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FAHRTEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private FRT[] fRTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("FRT")]
+    public FRT[] FRT {
+        get {
+            return this.fRTField;
+        }
+        set {
+            this.fRTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FRT {
+    #region Private Fields
+
+    private string aUSSTIEG_ENDEField;
+
+    private string bEGINNField;
+
+    private string bIS_ORT_NRField;
+
+    private string bIS_ORT_TYPField;
+
+    private string bIS_VLField;
+
+    private string dAUERField;
+
+    private string eXT_IDField;
+
+    private string fGRField;
+
+    private string fPL_IDField;
+
+    private string fWGField;
+
+    private string fZGT_NRField;
+
+    private string kURS_NRField;
+
+    private string lFD_NRField;
+
+    private string lINIEField;
+
+    private string mERKMALEField;
+
+    private string nrField;
+
+    private string tYPField;
+
+    private string vON_ORT_NRField;
+
+    private string vON_ORT_TYPField;
+
+    private string vON_VLField;
+
+    private string vORG_FZNRField;
+
+    private string wUL_NRField;
+
+    private string zIELField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string AUSSTIEG_ENDE {
+        get {
+            return this.aUSSTIEG_ENDEField;
+        }
+        set {
+            this.aUSSTIEG_ENDEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string BEGINN {
+        get {
+            return this.bEGINNField;
+        }
+        set {
+            this.bEGINNField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string BIS_ORT_NR {
+        get {
+            return this.bIS_ORT_NRField;
+        }
+        set {
+            this.bIS_ORT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string BIS_ORT_TYP {
+        get {
+            return this.bIS_ORT_TYPField;
+        }
+        set {
+            this.bIS_ORT_TYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string BIS_VL {
+        get {
+            return this.bIS_VLField;
+        }
+        set {
+            this.bIS_VLField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string DAUER {
+        get {
+            return this.dAUERField;
+        }
+        set {
+            this.dAUERField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string EXT_ID {
+        get {
+            return this.eXT_IDField;
+        }
+        set {
+            this.eXT_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FGR {
+        get {
+            return this.fGRField;
+        }
+        set {
+            this.fGRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FPL_ID {
+        get {
+            return this.fPL_IDField;
+        }
+        set {
+            this.fPL_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG {
+        get {
+            return this.fWGField;
+        }
+        set {
+            this.fWGField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FZGT_NR {
+        get {
+            return this.fZGT_NRField;
+        }
+        set {
+            this.fZGT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KURS_NR {
+        get {
+            return this.kURS_NRField;
+        }
+        set {
+            this.kURS_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LFD_NR {
+        get {
+            return this.lFD_NRField;
+        }
+        set {
+            this.lFD_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE {
+        get {
+            return this.lINIEField;
+        }
+        set {
+            this.lINIEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string MERKMALE {
+        get {
+            return this.mERKMALEField;
+        }
+        set {
+            this.mERKMALEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string TYP {
@@ -7387,6 +7213,74 @@ public partial class EANS {
             this.tYPField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VON_ORT_NR {
+        get {
+            return this.vON_ORT_NRField;
+        }
+        set {
+            this.vON_ORT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VON_ORT_TYP {
+        get {
+            return this.vON_ORT_TYPField;
+        }
+        set {
+            this.vON_ORT_TYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VON_VL {
+        get {
+            return this.vON_VLField;
+        }
+        set {
+            this.vON_VLField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VORG_FZNR {
+        get {
+            return this.vORG_FZNRField;
+        }
+        set {
+            this.vORG_FZNRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string WUL_NR {
+        get {
+            return this.wUL_NRField;
+        }
+        set {
+            this.wUL_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZIEL {
+        get {
+            return this.zIELField;
+        }
+        set {
+            this.zIELField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -7396,23 +7290,17 @@ public partial class EANS {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ANSCHLUSSDEFINITIONEN {
-    
-    private ANSDEF[] aNSDEFField;
-    
+public partial class FAHRTHALTEZEITEN {
+    #region Private Fields
+
     private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("ANSDEF")]
-    public ANSDEF[] ANSDEF {
-        get {
-            return this.aNSDEFField;
-        }
-        set {
-            this.aNSDEFField = value;
-        }
-    }
-    
+
+    private FHZT[] fHZTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string COUNT {
@@ -7423,6 +7311,19 @@ public partial class ANSCHLUSSDEFINITIONEN {
             this.cOUNTField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("FHZT")]
+    public FHZT[] FHZT {
+        get {
+            return this.fHZTField;
+        }
+        set {
+            this.fHZTField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -7432,67 +7333,50 @@ public partial class ANSCHLUSSDEFINITIONEN {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ANSDEF {
-    
-    private string nrField;
-    
+public partial class FHZT {
+    #region Private Fields
+
+    private string dAUERField;
+
     private string fPL_IDField;
-    
-    private ANSDEFTYP tYPField;
-    
-    private string pRIOField;
-    
-    private string bEGINNField;
-    
-    private string eNDEField;
-    
-    private string lI_NR_ZUField;
-    
-    private string oRT_NR_ZUField;
-    
-    private string oRT_NR_VORLAUF_ZUField;
-    
-    private string lINIE_ABField;
-    
-    private string oRT_NR_ABField;
-    
-    private string oRT_NR_FOLGE_ABField;
-    
-    private string uMS_MINField;
-    
-    private string uMS_MAXField;
-    
-    private string mAX_VERZ_MANField;
-    
-    private string mAX_VERZ_AUTOField;
-    
-    private string sICHTKONTAKTField;
-    
-    private string aNSCHL_ARTField;
-    
-    private string lEITSTELLENKENNUNGField;
-    
-    private string lINIENIDField;
-    
-    private string rICHTUNGSIDField;
-    
-    private string aSBIDField;
-    
-    public ANSDEF() {
-        this.tYPField = ANSDEFTYP.A;
+
+    private string fRT_LFD_NRField;
+
+    private string fWGField;
+
+    private string fWG_LFD_NRField;
+
+    private string lINIEField;
+
+    private string oRT_NRField;
+
+    private string oRT_TYPField;
+
+    private string wUL_NRField;
+
+    #endregion Private Fields
+
+    #region Public Constructors
+
+    public FHZT() {
+        this.oRT_TYPField = "1";
     }
-    
+
+    #endregion Public Constructors
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
+    public string DAUER {
         get {
-            return this.nrField;
+            return this.dAUERField;
         }
         set {
-            this.nrField = value;
+            this.dAUERField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string FPL_ID {
@@ -7503,7 +7387,1100 @@ public partial class ANSDEF {
             this.fPL_IDField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FRT_LFD_NR {
+        get {
+            return this.fRT_LFD_NRField;
+        }
+        set {
+            this.fRT_LFD_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG {
+        get {
+            return this.fWGField;
+        }
+        set {
+            this.fWGField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG_LFD_NR {
+        get {
+            return this.fWG_LFD_NRField;
+        }
+        set {
+            this.fWG_LFD_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE {
+        get {
+            return this.lINIEField;
+        }
+        set {
+            this.lINIEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR {
+        get {
+            return this.oRT_NRField;
+        }
+        set {
+            this.oRT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_TYP {
+        get {
+            return this.oRT_TYPField;
+        }
+        set {
+            this.oRT_TYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string WUL_NR {
+        get {
+            return this.wUL_NRField;
+        }
+        set {
+            this.wUL_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FAHRTVERLAUFSATTRIBUTE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private FRTVL_ATTR[] fRTVL_ATTRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("FRTVL_ATTR")]
+    public FRTVL_ATTR[] FRTVL_ATTR {
+        get {
+            return this.fRTVL_ATTRField;
+        }
+        set {
+            this.fRTVL_ATTRField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FRTVL_ATTR {
+    #region Private Fields
+
+    private string aNSAGEField;
+
+    private string dURCHFAHRTField;
+
+    private string fPL_IDField;
+
+    private string fRT_LFD_NRField;
+
+    private string fWGField;
+
+    private string lINIEField;
+
+    private string oRT_NRField;
+
+    private string vL_LFD_NRField;
+
+    private string wUL_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ANSAGE {
+        get {
+            return this.aNSAGEField;
+        }
+        set {
+            this.aNSAGEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string DURCHFAHRT {
+        get {
+            return this.dURCHFAHRTField;
+        }
+        set {
+            this.dURCHFAHRTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FPL_ID {
+        get {
+            return this.fPL_IDField;
+        }
+        set {
+            this.fPL_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FRT_LFD_NR {
+        get {
+            return this.fRT_LFD_NRField;
+        }
+        set {
+            this.fRT_LFD_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG {
+        get {
+            return this.fWGField;
+        }
+        set {
+            this.fWGField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE {
+        get {
+            return this.lINIEField;
+        }
+        set {
+            this.lINIEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR {
+        get {
+            return this.oRT_NRField;
+        }
+        set {
+            this.oRT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VL_LFD_NR {
+        get {
+            return this.vL_LFD_NRField;
+        }
+        set {
+            this.vL_LFD_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string WUL_NR {
+        get {
+            return this.wUL_NRField;
+        }
+        set {
+            this.wUL_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class LEISTUNGSARTEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private LSTART[] lSTARTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("LSTART")]
+    public LSTART[] LSTART {
+        get {
+            return this.lSTARTField;
+        }
+        set {
+            this.lSTARTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class LSTART {
+    #region Private Fields
+
+    private string kBEZField;
+
+    private string lBEZField;
+
+    private string nrField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KBEZ {
+        get {
+            return this.kBEZField;
+        }
+        set {
+            this.kBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LBEZ {
+        get {
+            return this.lBEZField;
+        }
+        set {
+            this.lBEZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FAHRTZULEISTUNGSART {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private FRT_ZU_LSTART[] fRT_ZU_LSTARTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("FRT_ZU_LSTART")]
+    public FRT_ZU_LSTART[] FRT_ZU_LSTART {
+        get {
+            return this.fRT_ZU_LSTARTField;
+        }
+        set {
+            this.fRT_ZU_LSTARTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FRT_ZU_LSTART {
+    #region Private Fields
+
+    private string fPL_IDField;
+
+    private string fRT_LFD_NRField;
+
+    private string lST_NRField;
+
+    private string wUL_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FPL_ID {
+        get {
+            return this.fPL_IDField;
+        }
+        set {
+            this.fPL_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FRT_LFD_NR {
+        get {
+            return this.fRT_LFD_NRField;
+        }
+        set {
+            this.fRT_LFD_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LST_NR {
+        get {
+            return this.lST_NRField;
+        }
+        set {
+            this.lST_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string WUL_NR {
+        get {
+            return this.wUL_NRField;
+        }
+        set {
+            this.wUL_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class EINZELANSCHLUESSE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private EANS[] eANSField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("EANS")]
+    public EANS[] EANS {
+        get {
+            return this.eANSField;
+        }
+        set {
+            this.eANSField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class EANS {
+    #region Private Fields
+
+    private string fPL_ID_ABField;
+
+    private string fPL_ID_ZUField;
+
+    private string fRT_LFD_NR_ABField;
+
+    private string fRT_LFD_NR_ZUField;
+
+    private string fWG_ABField;
+
+    private string fWG_LFD_NR_ABField;
+
+    private string fWG_LFD_NR_ZUField;
+
+    private string fWG_ZUField;
+
+    private string kURS_ABField;
+
+    private string lINIE_ABField;
+
+    private string lINIE_ZUField;
+
+    private string nrField;
+
+    private string tYPField;
+
+    private string uMS_MINField;
+
+    private string wARTE_DAUERField;
+
+    private string wUL_NR_ABField;
+
+    private string wUL_NR_ZUField;
+
+    private string zEIT_ABField;
+
+    private string zEIT_ZUField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FPL_ID_AB {
+        get {
+            return this.fPL_ID_ABField;
+        }
+        set {
+            this.fPL_ID_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FPL_ID_ZU {
+        get {
+            return this.fPL_ID_ZUField;
+        }
+        set {
+            this.fPL_ID_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FRT_LFD_NR_AB {
+        get {
+            return this.fRT_LFD_NR_ABField;
+        }
+        set {
+            this.fRT_LFD_NR_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FRT_LFD_NR_ZU {
+        get {
+            return this.fRT_LFD_NR_ZUField;
+        }
+        set {
+            this.fRT_LFD_NR_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG_AB {
+        get {
+            return this.fWG_ABField;
+        }
+        set {
+            this.fWG_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG_LFD_NR_AB {
+        get {
+            return this.fWG_LFD_NR_ABField;
+        }
+        set {
+            this.fWG_LFD_NR_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG_LFD_NR_ZU {
+        get {
+            return this.fWG_LFD_NR_ZUField;
+        }
+        set {
+            this.fWG_LFD_NR_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG_ZU {
+        get {
+            return this.fWG_ZUField;
+        }
+        set {
+            this.fWG_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KURS_AB {
+        get {
+            return this.kURS_ABField;
+        }
+        set {
+            this.kURS_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE_AB {
+        get {
+            return this.lINIE_ABField;
+        }
+        set {
+            this.lINIE_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE_ZU {
+        get {
+            return this.lINIE_ZUField;
+        }
+        set {
+            this.lINIE_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TYP {
+        get {
+            return this.tYPField;
+        }
+        set {
+            this.tYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string UMS_MIN {
+        get {
+            return this.uMS_MINField;
+        }
+        set {
+            this.uMS_MINField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string WARTE_DAUER {
+        get {
+            return this.wARTE_DAUERField;
+        }
+        set {
+            this.wARTE_DAUERField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string WUL_NR_AB {
+        get {
+            return this.wUL_NR_ABField;
+        }
+        set {
+            this.wUL_NR_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string WUL_NR_ZU {
+        get {
+            return this.wUL_NR_ZUField;
+        }
+        set {
+            this.wUL_NR_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZEIT_AB {
+        get {
+            return this.zEIT_ABField;
+        }
+        set {
+            this.zEIT_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZEIT_ZU {
+        get {
+            return this.zEIT_ZUField;
+        }
+        set {
+            this.zEIT_ZUField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ANSCHLUSSDEFINITIONEN {
+    #region Private Fields
+
+    private ANSDEF[] aNSDEFField;
+
+    private string cOUNTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("ANSDEF")]
+    public ANSDEF[] ANSDEF {
+        get {
+            return this.aNSDEFField;
+        }
+        set {
+            this.aNSDEFField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ANSDEF {
+    #region Private Fields
+
+    private string aNSCHL_ARTField;
+
+    private string aSBIDField;
+
+    private string bEGINNField;
+
+    private string eNDEField;
+
+    private string fPL_IDField;
+
+    private string lEITSTELLENKENNUNGField;
+
+    private string lINIENIDField;
+
+    private string lINIE_ABField;
+
+    private string lI_NR_ZUField;
+
+    private string mAX_VERZ_AUTOField;
+
+    private string mAX_VERZ_MANField;
+
+    private string nrField;
+
+    private string oRT_NR_ABField;
+
+    private string oRT_NR_FOLGE_ABField;
+
+    private string oRT_NR_VORLAUF_ZUField;
+
+    private string oRT_NR_ZUField;
+
+    private string pRIOField;
+
+    private string rICHTUNGSIDField;
+
+    private string sICHTKONTAKTField;
+
+    private ANSDEFTYP tYPField;
+
+    private string uMS_MAXField;
+
+    private string uMS_MINField;
+
+    #endregion Private Fields
+
+    #region Public Constructors
+
+    public ANSDEF() {
+        this.tYPField = ANSDEFTYP.A;
+    }
+
+    #endregion Public Constructors
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ANSCHL_ART {
+        get {
+            return this.aNSCHL_ARTField;
+        }
+        set {
+            this.aNSCHL_ARTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ASBID {
+        get {
+            return this.aSBIDField;
+        }
+        set {
+            this.aSBIDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string BEGINN {
+        get {
+            return this.bEGINNField;
+        }
+        set {
+            this.bEGINNField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ENDE {
+        get {
+            return this.eNDEField;
+        }
+        set {
+            this.eNDEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FPL_ID {
+        get {
+            return this.fPL_IDField;
+        }
+        set {
+            this.fPL_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LEITSTELLENKENNUNG {
+        get {
+            return this.lEITSTELLENKENNUNGField;
+        }
+        set {
+            this.lEITSTELLENKENNUNGField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIENID {
+        get {
+            return this.lINIENIDField;
+        }
+        set {
+            this.lINIENIDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE_AB {
+        get {
+            return this.lINIE_ABField;
+        }
+        set {
+            this.lINIE_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LI_NR_ZU {
+        get {
+            return this.lI_NR_ZUField;
+        }
+        set {
+            this.lI_NR_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string MAX_VERZ_AUTO {
+        get {
+            return this.mAX_VERZ_AUTOField;
+        }
+        set {
+            this.mAX_VERZ_AUTOField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string MAX_VERZ_MAN {
+        get {
+            return this.mAX_VERZ_MANField;
+        }
+        set {
+            this.mAX_VERZ_MANField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR_AB {
+        get {
+            return this.oRT_NR_ABField;
+        }
+        set {
+            this.oRT_NR_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR_FOLGE_AB {
+        get {
+            return this.oRT_NR_FOLGE_ABField;
+        }
+        set {
+            this.oRT_NR_FOLGE_ABField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR_VORLAUF_ZU {
+        get {
+            return this.oRT_NR_VORLAUF_ZUField;
+        }
+        set {
+            this.oRT_NR_VORLAUF_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR_ZU {
+        get {
+            return this.oRT_NR_ZUField;
+        }
+        set {
+            this.oRT_NR_ZUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string PRIO {
+        get {
+            return this.pRIOField;
+        }
+        set {
+            this.pRIOField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string RICHTUNGSID {
+        get {
+            return this.rICHTUNGSIDField;
+        }
+        set {
+            this.rICHTUNGSIDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string SICHTKONTAKT {
+        get {
+            return this.sICHTKONTAKTField;
+        }
+        set {
+            this.sICHTKONTAKTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     [System.ComponentModel.DefaultValueAttribute(ANSDEFTYP.A)]
@@ -7515,117 +8492,7 @@ public partial class ANSDEF {
             this.tYPField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string PRIO {
-        get {
-            return this.pRIOField;
-        }
-        set {
-            this.pRIOField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BEGINN {
-        get {
-            return this.bEGINNField;
-        }
-        set {
-            this.bEGINNField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ENDE {
-        get {
-            return this.eNDEField;
-        }
-        set {
-            this.eNDEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LI_NR_ZU {
-        get {
-            return this.lI_NR_ZUField;
-        }
-        set {
-            this.lI_NR_ZUField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR_ZU {
-        get {
-            return this.oRT_NR_ZUField;
-        }
-        set {
-            this.oRT_NR_ZUField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR_VORLAUF_ZU {
-        get {
-            return this.oRT_NR_VORLAUF_ZUField;
-        }
-        set {
-            this.oRT_NR_VORLAUF_ZUField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE_AB {
-        get {
-            return this.lINIE_ABField;
-        }
-        set {
-            this.lINIE_ABField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR_AB {
-        get {
-            return this.oRT_NR_ABField;
-        }
-        set {
-            this.oRT_NR_ABField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR_FOLGE_AB {
-        get {
-            return this.oRT_NR_FOLGE_ABField;
-        }
-        set {
-            this.oRT_NR_FOLGE_ABField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string UMS_MIN {
-        get {
-            return this.uMS_MINField;
-        }
-        set {
-            this.uMS_MINField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string UMS_MAX {
@@ -7636,94 +8503,19 @@ public partial class ANSDEF {
             this.uMS_MAXField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MAX_VERZ_MAN {
+    public string UMS_MIN {
         get {
-            return this.mAX_VERZ_MANField;
+            return this.uMS_MINField;
         }
         set {
-            this.mAX_VERZ_MANField = value;
+            this.uMS_MINField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string MAX_VERZ_AUTO {
-        get {
-            return this.mAX_VERZ_AUTOField;
-        }
-        set {
-            this.mAX_VERZ_AUTOField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string SICHTKONTAKT {
-        get {
-            return this.sICHTKONTAKTField;
-        }
-        set {
-            this.sICHTKONTAKTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ANSCHL_ART {
-        get {
-            return this.aNSCHL_ARTField;
-        }
-        set {
-            this.aNSCHL_ARTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LEITSTELLENKENNUNG {
-        get {
-            return this.lEITSTELLENKENNUNGField;
-        }
-        set {
-            this.lEITSTELLENKENNUNGField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIENID {
-        get {
-            return this.lINIENIDField;
-        }
-        set {
-            this.lINIENIDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string RICHTUNGSID {
-        get {
-            return this.rICHTUNGSIDField;
-        }
-        set {
-            this.rICHTUNGSIDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ASBID {
-        get {
-            return this.aSBIDField;
-        }
-        set {
-            this.aSBIDField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -7731,34 +8523,34 @@ public partial class ANSDEF {
 [System.SerializableAttribute()]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 public enum ANSDEFTYP {
-    
+
     /// <remarks/>
     A,
-    
+
     /// <remarks/>
     G,
-    
+
     /// <remarks/>
     S,
-    
+
     /// <remarks/>
     L,
-    
+
     /// <remarks/>
     V,
-    
+
     /// <remarks/>
     K,
-    
+
     /// <remarks/>
     B,
-    
+
     /// <remarks/>
     a,
-    
+
     /// <remarks/>
     g,
-    
+
     /// <remarks/>
     b,
 }
@@ -7771,11 +8563,27 @@ public enum ANSDEFTYP {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class DIENSTE {
-    
-    private DST[] dSTField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private DST[] dSTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("DST")]
     public DST[] DST {
@@ -7786,17 +8594,8 @@ public partial class DIENSTE {
             this.dSTField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -7807,60 +8606,32 @@ public partial class DIENSTE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class DST {
-    
-    private string dPL_IDField;
-    
-    private string nrField;
-    
-    private string gETEILTField;
-    
-    private string bEGINNField;
-    
-    private string eNDEField;
-    
-    private string vORBField;
-    
+    #region Private Fields
+
     private string bEGINN2Field;
-    
+
+    private string bEGINNField;
+
+    private string dPL_IDField;
+
     private string eNDE2Field;
-    
-    private string vORB2Field;
-    
+
+    private string eNDEField;
+
+    private string gETEILTField;
+
     private string lBEZField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DPL_ID {
-        get {
-            return this.dPL_IDField;
-        }
-        set {
-            this.dPL_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GETEILT {
-        get {
-            return this.gETEILTField;
-        }
-        set {
-            this.gETEILTField = value;
-        }
-    }
-    
+
+    private string nrField;
+
+    private string vORB2Field;
+
+    private string vORBField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string BEGINN {
@@ -7871,29 +8642,7 @@ public partial class DST {
             this.bEGINNField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ENDE {
-        get {
-            return this.eNDEField;
-        }
-        set {
-            this.eNDEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VORB {
-        get {
-            return this.vORBField;
-        }
-        set {
-            this.vORBField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string BEGINN2 {
@@ -7904,126 +8653,7 @@ public partial class DST {
             this.bEGINN2Field = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ENDE2 {
-        get {
-            return this.eNDE2Field;
-        }
-        set {
-            this.eNDE2Field = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VORB2 {
-        get {
-            return this.vORB2Field;
-        }
-        set {
-            this.vORB2Field = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LBEZ {
-        get {
-            return this.lBEZField;
-        }
-        set {
-            this.lBEZField = value;
-        }
-    }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class DIENSTSTUECKE {
-    
-    private DSTK[] dSTKField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("DSTK")]
-    public DSTK[] DSTK {
-        get {
-            return this.dSTKField;
-        }
-        set {
-            this.dSTKField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class DSTK {
-    
-    private string dPL_IDField;
-    
-    private string dST_NRField;
-    
-    private string lFD_NRField;
-    
-    private string tYPField;
-    
-    private string bEGINNField;
-    
-    private string eNDEField;
-    
-    private string fPL_IDField;
-    
-    private string wUL_NRField;
-    
-    private string fRT_LFD_NR_ANFField;
-    
-    private string lINIE_ANFField;
-    
-    private string fWG_ANFField;
-    
-    private string fWG_LFD_NR_ANFField;
-    
-    private string oRT_NR_ANFField;
-    
-    private string oRT_TYP_ANFField;
-    
-    private string fRT_LFD_NR_ENDField;
-    
-    private string lINIE_ENDField;
-    
-    private string fWG_ENDField;
-    
-    private string fWG_LFD_NR_ENDField;
-    
-    private string oRT_NR_ENDField;
-    
-    private string oRT_TYP_ENDField;
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string DPL_ID {
@@ -8034,51 +8664,7 @@ public partial class DSTK {
             this.dPL_IDField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string DST_NR {
-        get {
-            return this.dST_NRField;
-        }
-        set {
-            this.dST_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LFD_NR {
-        get {
-            return this.lFD_NRField;
-        }
-        set {
-            this.lFD_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TYP {
-        get {
-            return this.tYPField;
-        }
-        set {
-            this.tYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BEGINN {
-        get {
-            return this.bEGINNField;
-        }
-        set {
-            this.bEGINNField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string ENDE {
@@ -8089,415 +8675,40 @@ public partial class DSTK {
             this.eNDEField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FPL_ID {
-        get {
-            return this.fPL_IDField;
-        }
-        set {
-            this.fPL_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string WUL_NR {
-        get {
-            return this.wUL_NRField;
-        }
-        set {
-            this.wUL_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FRT_LFD_NR_ANF {
-        get {
-            return this.fRT_LFD_NR_ANFField;
-        }
-        set {
-            this.fRT_LFD_NR_ANFField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE_ANF {
-        get {
-            return this.lINIE_ANFField;
-        }
-        set {
-            this.lINIE_ANFField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG_ANF {
-        get {
-            return this.fWG_ANFField;
-        }
-        set {
-            this.fWG_ANFField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG_LFD_NR_ANF {
-        get {
-            return this.fWG_LFD_NR_ANFField;
-        }
-        set {
-            this.fWG_LFD_NR_ANFField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR_ANF {
-        get {
-            return this.oRT_NR_ANFField;
-        }
-        set {
-            this.oRT_NR_ANFField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_TYP_ANF {
-        get {
-            return this.oRT_TYP_ANFField;
-        }
-        set {
-            this.oRT_TYP_ANFField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FRT_LFD_NR_END {
-        get {
-            return this.fRT_LFD_NR_ENDField;
-        }
-        set {
-            this.fRT_LFD_NR_ENDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE_END {
-        get {
-            return this.lINIE_ENDField;
-        }
-        set {
-            this.lINIE_ENDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG_END {
-        get {
-            return this.fWG_ENDField;
-        }
-        set {
-            this.fWG_ENDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FWG_LFD_NR_END {
-        get {
-            return this.fWG_LFD_NR_ENDField;
-        }
-        set {
-            this.fWG_LFD_NR_ENDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR_END {
-        get {
-            return this.oRT_NR_ENDField;
-        }
-        set {
-            this.oRT_NR_ENDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_TYP_END {
-        get {
-            return this.oRT_TYP_ENDField;
-        }
-        set {
-            this.oRT_TYP_ENDField = value;
-        }
-    }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class TARIFDATEN {
-    
-    private TARIFGEBIETE tARIFGEBIETEField;
-    
-    private TARIFPUNKTE tARIFPUNKTEField;
-    
-    private HALTEPUNKTZUORDNUNGEN hALTEPUNKTZUORDNUNGENField;
-    
-    private PREISSTUFEN pREISSTUFENField;
-    
-    private PREISSTUFENMATRIX pREISSTUFENMATRIXField;
-    
-    private UMFAHRTEN uMFAHRTENField;
-    
-    private FAHRAUSWEISARTEN fAHRAUSWEISARTENField;
-    
-    private PREISTABELLE pREISTABELLEField;
-    
-    private FAHRPREISE fAHRPREISEField;
-    
-    private FAHRPERSONAL fAHRPERSONALField;
-    
-    /// <remarks/>
-    public TARIFGEBIETE TARIFGEBIETE {
-        get {
-            return this.tARIFGEBIETEField;
-        }
-        set {
-            this.tARIFGEBIETEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public TARIFPUNKTE TARIFPUNKTE {
-        get {
-            return this.tARIFPUNKTEField;
-        }
-        set {
-            this.tARIFPUNKTEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public HALTEPUNKTZUORDNUNGEN HALTEPUNKTZUORDNUNGEN {
-        get {
-            return this.hALTEPUNKTZUORDNUNGENField;
-        }
-        set {
-            this.hALTEPUNKTZUORDNUNGENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public PREISSTUFEN PREISSTUFEN {
-        get {
-            return this.pREISSTUFENField;
-        }
-        set {
-            this.pREISSTUFENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public PREISSTUFENMATRIX PREISSTUFENMATRIX {
-        get {
-            return this.pREISSTUFENMATRIXField;
-        }
-        set {
-            this.pREISSTUFENMATRIXField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public UMFAHRTEN UMFAHRTEN {
-        get {
-            return this.uMFAHRTENField;
-        }
-        set {
-            this.uMFAHRTENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public FAHRAUSWEISARTEN FAHRAUSWEISARTEN {
-        get {
-            return this.fAHRAUSWEISARTENField;
-        }
-        set {
-            this.fAHRAUSWEISARTENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public PREISTABELLE PREISTABELLE {
-        get {
-            return this.pREISTABELLEField;
-        }
-        set {
-            this.pREISTABELLEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public FAHRPREISE FAHRPREISE {
-        get {
-            return this.fAHRPREISEField;
-        }
-        set {
-            this.fAHRPREISEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public FAHRPERSONAL FAHRPERSONAL {
-        get {
-            return this.fAHRPERSONALField;
-        }
-        set {
-            this.fAHRPERSONALField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class TARIFGEBIETE {
-    
-    private TARIFGEBIET[] tARIFGEBIETField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("TARIFGEBIET")]
-    public TARIFGEBIET[] TARIFGEBIET {
-        get {
-            return this.tARIFGEBIETField;
-        }
-        set {
-            this.tARIFGEBIETField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
+    public string ENDE2 {
         get {
-            return this.cOUNTField;
+            return this.eNDE2Field;
         }
         set {
-            this.cOUNTField = value;
+            this.eNDE2Field = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class TARIFGEBIET {
-    
-    private string tARIFGEBIET_NRField;
-    
-    private string tARIFGEBIET_TEXTField;
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TARIFGEBIET_NR {
+    public string GETEILT {
         get {
-            return this.tARIFGEBIET_NRField;
+            return this.gETEILTField;
         }
         set {
-            this.tARIFGEBIET_NRField = value;
+            this.gETEILTField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TARIFGEBIET_TEXT {
+    public string LBEZ {
         get {
-            return this.tARIFGEBIET_TEXTField;
+            return this.lBEZField;
         }
         set {
-            this.tARIFGEBIET_TEXTField = value;
+            this.lBEZField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class TARIFPUNKTE {
-    
-    private TP[] tpField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("TP")]
-    public TP[] TP {
-        get {
-            return this.tpField;
-        }
-        set {
-            this.tpField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class TP {
-    
-    private string nrField;
-    
-    private string hAUSTARIFField;
-    
-    private string zBEZField;
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string NR {
@@ -8508,7 +8719,638 @@ public partial class TP {
             this.nrField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VORB {
+        get {
+            return this.vORBField;
+        }
+        set {
+            this.vORBField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VORB2 {
+        get {
+            return this.vORB2Field;
+        }
+        set {
+            this.vORB2Field = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class DIENSTSTUECKE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private DSTK[] dSTKField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("DSTK")]
+    public DSTK[] DSTK {
+        get {
+            return this.dSTKField;
+        }
+        set {
+            this.dSTKField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class DSTK {
+    #region Private Fields
+
+    private string bEGINNField;
+
+    private string dPL_IDField;
+
+    private string dST_NRField;
+
+    private string eNDEField;
+
+    private string fPL_IDField;
+
+    private string fRT_LFD_NR_ANFField;
+
+    private string fRT_LFD_NR_ENDField;
+
+    private string fWG_ANFField;
+
+    private string fWG_ENDField;
+
+    private string fWG_LFD_NR_ANFField;
+
+    private string fWG_LFD_NR_ENDField;
+
+    private string lFD_NRField;
+
+    private string lINIE_ANFField;
+
+    private string lINIE_ENDField;
+
+    private string oRT_NR_ANFField;
+
+    private string oRT_NR_ENDField;
+
+    private string oRT_TYP_ANFField;
+
+    private string oRT_TYP_ENDField;
+
+    private string tYPField;
+
+    private string wUL_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string BEGINN {
+        get {
+            return this.bEGINNField;
+        }
+        set {
+            this.bEGINNField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string DPL_ID {
+        get {
+            return this.dPL_IDField;
+        }
+        set {
+            this.dPL_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string DST_NR {
+        get {
+            return this.dST_NRField;
+        }
+        set {
+            this.dST_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ENDE {
+        get {
+            return this.eNDEField;
+        }
+        set {
+            this.eNDEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FPL_ID {
+        get {
+            return this.fPL_IDField;
+        }
+        set {
+            this.fPL_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FRT_LFD_NR_ANF {
+        get {
+            return this.fRT_LFD_NR_ANFField;
+        }
+        set {
+            this.fRT_LFD_NR_ANFField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FRT_LFD_NR_END {
+        get {
+            return this.fRT_LFD_NR_ENDField;
+        }
+        set {
+            this.fRT_LFD_NR_ENDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG_ANF {
+        get {
+            return this.fWG_ANFField;
+        }
+        set {
+            this.fWG_ANFField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG_END {
+        get {
+            return this.fWG_ENDField;
+        }
+        set {
+            this.fWG_ENDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG_LFD_NR_ANF {
+        get {
+            return this.fWG_LFD_NR_ANFField;
+        }
+        set {
+            this.fWG_LFD_NR_ANFField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FWG_LFD_NR_END {
+        get {
+            return this.fWG_LFD_NR_ENDField;
+        }
+        set {
+            this.fWG_LFD_NR_ENDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LFD_NR {
+        get {
+            return this.lFD_NRField;
+        }
+        set {
+            this.lFD_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE_ANF {
+        get {
+            return this.lINIE_ANFField;
+        }
+        set {
+            this.lINIE_ANFField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE_END {
+        get {
+            return this.lINIE_ENDField;
+        }
+        set {
+            this.lINIE_ENDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR_ANF {
+        get {
+            return this.oRT_NR_ANFField;
+        }
+        set {
+            this.oRT_NR_ANFField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR_END {
+        get {
+            return this.oRT_NR_ENDField;
+        }
+        set {
+            this.oRT_NR_ENDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_TYP_ANF {
+        get {
+            return this.oRT_TYP_ANFField;
+        }
+        set {
+            this.oRT_TYP_ANFField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_TYP_END {
+        get {
+            return this.oRT_TYP_ENDField;
+        }
+        set {
+            this.oRT_TYP_ENDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TYP {
+        get {
+            return this.tYPField;
+        }
+        set {
+            this.tYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string WUL_NR {
+        get {
+            return this.wUL_NRField;
+        }
+        set {
+            this.wUL_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class TARIFDATEN {
+    #region Private Fields
+
+    private FAHRAUSWEISARTEN fAHRAUSWEISARTENField;
+
+    private FAHRPERSONAL fAHRPERSONALField;
+
+    private FAHRPREISE fAHRPREISEField;
+
+    private HALTEPUNKTZUORDNUNGEN hALTEPUNKTZUORDNUNGENField;
+
+    private PREISSTUFEN pREISSTUFENField;
+
+    private PREISSTUFENMATRIX pREISSTUFENMATRIXField;
+
+    private PREISTABELLE pREISTABELLEField;
+
+    private TARIFGEBIETE tARIFGEBIETEField;
+
+    private TARIFPUNKTE tARIFPUNKTEField;
+
+    private UMFAHRTEN uMFAHRTENField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    public FAHRAUSWEISARTEN FAHRAUSWEISARTEN {
+        get {
+            return this.fAHRAUSWEISARTENField;
+        }
+        set {
+            this.fAHRAUSWEISARTENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public FAHRPERSONAL FAHRPERSONAL {
+        get {
+            return this.fAHRPERSONALField;
+        }
+        set {
+            this.fAHRPERSONALField = value;
+        }
+    }
+
+    /// <remarks/>
+    public FAHRPREISE FAHRPREISE {
+        get {
+            return this.fAHRPREISEField;
+        }
+        set {
+            this.fAHRPREISEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public HALTEPUNKTZUORDNUNGEN HALTEPUNKTZUORDNUNGEN {
+        get {
+            return this.hALTEPUNKTZUORDNUNGENField;
+        }
+        set {
+            this.hALTEPUNKTZUORDNUNGENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public PREISSTUFEN PREISSTUFEN {
+        get {
+            return this.pREISSTUFENField;
+        }
+        set {
+            this.pREISSTUFENField = value;
+        }
+    }
+
+    /// <remarks/>
+    public PREISSTUFENMATRIX PREISSTUFENMATRIX {
+        get {
+            return this.pREISSTUFENMATRIXField;
+        }
+        set {
+            this.pREISSTUFENMATRIXField = value;
+        }
+    }
+
+    /// <remarks/>
+    public PREISTABELLE PREISTABELLE {
+        get {
+            return this.pREISTABELLEField;
+        }
+        set {
+            this.pREISTABELLEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public TARIFGEBIETE TARIFGEBIETE {
+        get {
+            return this.tARIFGEBIETEField;
+        }
+        set {
+            this.tARIFGEBIETEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public TARIFPUNKTE TARIFPUNKTE {
+        get {
+            return this.tARIFPUNKTEField;
+        }
+        set {
+            this.tARIFPUNKTEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public UMFAHRTEN UMFAHRTEN {
+        get {
+            return this.uMFAHRTENField;
+        }
+        set {
+            this.uMFAHRTENField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class TARIFGEBIETE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private TARIFGEBIET[] tARIFGEBIETField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("TARIFGEBIET")]
+    public TARIFGEBIET[] TARIFGEBIET {
+        get {
+            return this.tARIFGEBIETField;
+        }
+        set {
+            this.tARIFGEBIETField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class TARIFGEBIET {
+    #region Private Fields
+
+    private string tARIFGEBIET_NRField;
+
+    private string tARIFGEBIET_TEXTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TARIFGEBIET_NR {
+        get {
+            return this.tARIFGEBIET_NRField;
+        }
+        set {
+            this.tARIFGEBIET_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TARIFGEBIET_TEXT {
+        get {
+            return this.tARIFGEBIET_TEXTField;
+        }
+        set {
+            this.tARIFGEBIET_TEXTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class TARIFPUNKTE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private TP[] tpField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("TP")]
+    public TP[] TP {
+        get {
+            return this.tpField;
+        }
+        set {
+            this.tpField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class TP {
+    #region Private Fields
+
+    private string hAUSTARIFField;
+
+    private string nrField;
+
+    private string zBEZField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string HAUSTARIF {
@@ -8519,7 +9361,18 @@ public partial class TP {
             this.hAUSTARIFField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string ZBEZ {
@@ -8530,6 +9383,8 @@ public partial class TP {
             this.zBEZField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -8540,11 +9395,27 @@ public partial class TP {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class HALTEPUNKTZUORDNUNGEN {
-    
-    private HP_ZU_TP[] hP_ZU_TPField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private HP_ZU_TP[] hP_ZU_TPField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("HP_ZU_TP")]
     public HP_ZU_TP[] HP_ZU_TP {
@@ -8555,17 +9426,8 @@ public partial class HALTEPUNKTZUORDNUNGEN {
             this.hP_ZU_TPField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -8576,11 +9438,16 @@ public partial class HALTEPUNKTZUORDNUNGEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class HP_ZU_TP {
-    
+    #region Private Fields
+
     private string hpField;
-    
+
     private string tpField;
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string HP {
@@ -8591,7 +9458,7 @@ public partial class HP_ZU_TP {
             this.hpField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string TP {
@@ -8602,6 +9469,8 @@ public partial class HP_ZU_TP {
             this.tpField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -8612,11 +9481,27 @@ public partial class HP_ZU_TP {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class PREISSTUFEN {
-    
-    private PREISSTUFE[] pREISSTUFEField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private PREISSTUFE[] pREISSTUFEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("PREISSTUFE")]
     public PREISSTUFE[] PREISSTUFE {
@@ -8627,17 +9512,8 @@ public partial class PREISSTUFEN {
             this.pREISSTUFEField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -8648,17 +9524,22 @@ public partial class PREISSTUFEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class PREISSTUFE {
-    
+    #region Private Fields
+
     private string pREISSTUFE1Field;
-    
+
     private string tEXT1Field;
-    
+
     private string tEXT2Field;
-    
+
     private string tEXT3Field;
-    
+
     private string tEXT4Field;
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute("PREISSTUFE")]
     public string PREISSTUFE1 {
@@ -8669,7 +9550,7 @@ public partial class PREISSTUFE {
             this.pREISSTUFE1Field = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string TEXT1 {
@@ -8680,7 +9561,7 @@ public partial class PREISSTUFE {
             this.tEXT1Field = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string TEXT2 {
@@ -8691,7 +9572,7 @@ public partial class PREISSTUFE {
             this.tEXT2Field = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string TEXT3 {
@@ -8702,7 +9583,7 @@ public partial class PREISSTUFE {
             this.tEXT3Field = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string TEXT4 {
@@ -8713,6 +9594,8 @@ public partial class PREISSTUFE {
             this.tEXT4Field = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -8723,11 +9606,27 @@ public partial class PREISSTUFE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class PREISSTUFENMATRIX {
-    
-    private PSMATRIX[] pSMATRIXField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private PSMATRIX[] pSMATRIXField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("PSMATRIX")]
     public PSMATRIX[] PSMATRIX {
@@ -8738,17 +9637,8 @@ public partial class PREISSTUFENMATRIX {
             this.pSMATRIXField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -8759,87 +9649,26 @@ public partial class PREISSTUFENMATRIX {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class PSMATRIX {
-    
-    private string tARIFPKT_NR_EINField;
-    
-    private string tARIFPKT_NR_AUSField;
-    
-    private string tARIFGEBIET_NRField;
-    
-    private string pREISSTUFEField;
-    
-    private string rELATION_NRField;
-    
-    private string rELATION_TEXTField;
-    
+    #region Private Fields
+
     private string eNTFERNUNGField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TARIFPKT_NR_EIN {
-        get {
-            return this.tARIFPKT_NR_EINField;
-        }
-        set {
-            this.tARIFPKT_NR_EINField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TARIFPKT_NR_AUS {
-        get {
-            return this.tARIFPKT_NR_AUSField;
-        }
-        set {
-            this.tARIFPKT_NR_AUSField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TARIFGEBIET_NR {
-        get {
-            return this.tARIFGEBIET_NRField;
-        }
-        set {
-            this.tARIFGEBIET_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string PREISSTUFE {
-        get {
-            return this.pREISSTUFEField;
-        }
-        set {
-            this.pREISSTUFEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string RELATION_NR {
-        get {
-            return this.rELATION_NRField;
-        }
-        set {
-            this.rELATION_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string RELATION_TEXT {
-        get {
-            return this.rELATION_TEXTField;
-        }
-        set {
-            this.rELATION_TEXTField = value;
-        }
-    }
-    
+
+    private string pREISSTUFEField;
+
+    private string rELATION_NRField;
+
+    private string rELATION_TEXTField;
+
+    private string tARIFGEBIET_NRField;
+
+    private string tARIFPKT_NR_AUSField;
+
+    private string tARIFPKT_NR_EINField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string ENTFERNUNG {
@@ -8850,78 +9679,7 @@ public partial class PSMATRIX {
             this.eNTFERNUNGField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class UMFAHRTEN {
-    
-    private UMFAHRT[] uMFAHRTField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("UMFAHRT")]
-    public UMFAHRT[] UMFAHRT {
-        get {
-            return this.uMFAHRTField;
-        }
-        set {
-            this.uMFAHRTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class UMFAHRT {
-    
-    private string uMFAHRT_TEXTField;
-    
-    private string pREISSTUFEField;
-    
-    private string tARIFPKT_NR_EINField;
-    
-    private string tARIFPKT_NR_AUSField;
-    
-    private string tARIFGEBIET_NRField;
-    
-    private string uMFAHRT_TEXT_2Field;
-    
-    private string rELATION_NRField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string UMFAHRT_TEXT {
-        get {
-            return this.uMFAHRT_TEXTField;
-        }
-        set {
-            this.uMFAHRT_TEXTField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string PREISSTUFE {
@@ -8932,51 +9690,7 @@ public partial class UMFAHRT {
             this.pREISSTUFEField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TARIFPKT_NR_EIN {
-        get {
-            return this.tARIFPKT_NR_EINField;
-        }
-        set {
-            this.tARIFPKT_NR_EINField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TARIFPKT_NR_AUS {
-        get {
-            return this.tARIFPKT_NR_AUSField;
-        }
-        set {
-            this.tARIFPKT_NR_AUSField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TARIFGEBIET_NR {
-        get {
-            return this.tARIFGEBIET_NRField;
-        }
-        set {
-            this.tARIFGEBIET_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string UMFAHRT_TEXT_2 {
-        get {
-            return this.uMFAHRT_TEXT_2Field;
-        }
-        set {
-            this.uMFAHRT_TEXT_2Field = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string RELATION_NR {
@@ -8987,93 +9701,18 @@ public partial class UMFAHRT {
             this.rELATION_NRField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FAHRAUSWEISARTEN {
-    
-    private FAHRAUSWART[] fAHRAUSWARTField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("FAHRAUSWART")]
-    public FAHRAUSWART[] FAHRAUSWART {
-        get {
-            return this.fAHRAUSWARTField;
-        }
-        set {
-            this.fAHRAUSWARTField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
+    public string RELATION_TEXT {
         get {
-            return this.cOUNTField;
+            return this.rELATION_TEXTField;
         }
         set {
-            this.cOUNTField = value;
+            this.rELATION_TEXTField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class FAHRAUSWART {
-    
-    private string fAHRAUSWART_NRField;
-    
-    private string tARIFGEBIET_NRField;
-    
-    private string fAHRAUSWART_KBEZField;
-    
-    private string fAHRAUSWART_TEXTField;
-    
-    private FAHRAUSWARTFAHRAUSWART_TYP fAHRAUSWART_TYPField;
-    
-    private FAHRAUSWARTPREISBERECHNUNG pREISBERECHNUNGField;
-    
-    private string aNZ_FAHRAUSWField;
-    
-    private string aNZ_PERS_VONField;
-    
-    private string aNZ_PERS_BISField;
-    
-    private FAHRAUSWARTSUMMIERUNG sUMMIERUNGField;
-    
-    private FAHRAUSWARTMWST mWSTField;
-    
-    public FAHRAUSWART() {
-        this.fAHRAUSWART_TYPField = FAHRAUSWARTFAHRAUSWART_TYP.E;
-        this.pREISBERECHNUNGField = FAHRAUSWARTPREISBERECHNUNG.Item0;
-        this.sUMMIERUNGField = FAHRAUSWARTSUMMIERUNG.Item0;
-        this.mWSTField = FAHRAUSWARTMWST.Item0;
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FAHRAUSWART_NR {
-        get {
-            return this.fAHRAUSWART_NRField;
-        }
-        set {
-            this.fAHRAUSWART_NRField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string TARIFGEBIET_NR {
@@ -9084,7 +9723,306 @@ public partial class FAHRAUSWART {
             this.tARIFGEBIET_NRField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TARIFPKT_NR_AUS {
+        get {
+            return this.tARIFPKT_NR_AUSField;
+        }
+        set {
+            this.tARIFPKT_NR_AUSField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TARIFPKT_NR_EIN {
+        get {
+            return this.tARIFPKT_NR_EINField;
+        }
+        set {
+            this.tARIFPKT_NR_EINField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class UMFAHRTEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private UMFAHRT[] uMFAHRTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("UMFAHRT")]
+    public UMFAHRT[] UMFAHRT {
+        get {
+            return this.uMFAHRTField;
+        }
+        set {
+            this.uMFAHRTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class UMFAHRT {
+    #region Private Fields
+
+    private string pREISSTUFEField;
+
+    private string rELATION_NRField;
+
+    private string tARIFGEBIET_NRField;
+
+    private string tARIFPKT_NR_AUSField;
+
+    private string tARIFPKT_NR_EINField;
+
+    private string uMFAHRT_TEXTField;
+
+    private string uMFAHRT_TEXT_2Field;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string PREISSTUFE {
+        get {
+            return this.pREISSTUFEField;
+        }
+        set {
+            this.pREISSTUFEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string RELATION_NR {
+        get {
+            return this.rELATION_NRField;
+        }
+        set {
+            this.rELATION_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TARIFGEBIET_NR {
+        get {
+            return this.tARIFGEBIET_NRField;
+        }
+        set {
+            this.tARIFGEBIET_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TARIFPKT_NR_AUS {
+        get {
+            return this.tARIFPKT_NR_AUSField;
+        }
+        set {
+            this.tARIFPKT_NR_AUSField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TARIFPKT_NR_EIN {
+        get {
+            return this.tARIFPKT_NR_EINField;
+        }
+        set {
+            this.tARIFPKT_NR_EINField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string UMFAHRT_TEXT {
+        get {
+            return this.uMFAHRT_TEXTField;
+        }
+        set {
+            this.uMFAHRT_TEXTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string UMFAHRT_TEXT_2 {
+        get {
+            return this.uMFAHRT_TEXT_2Field;
+        }
+        set {
+            this.uMFAHRT_TEXT_2Field = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FAHRAUSWEISARTEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private FAHRAUSWART[] fAHRAUSWARTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("FAHRAUSWART")]
+    public FAHRAUSWART[] FAHRAUSWART {
+        get {
+            return this.fAHRAUSWARTField;
+        }
+        set {
+            this.fAHRAUSWARTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class FAHRAUSWART {
+    #region Private Fields
+
+    private string aNZ_FAHRAUSWField;
+
+    private string aNZ_PERS_BISField;
+
+    private string aNZ_PERS_VONField;
+
+    private string fAHRAUSWART_KBEZField;
+
+    private string fAHRAUSWART_NRField;
+
+    private string fAHRAUSWART_TEXTField;
+
+    private FAHRAUSWARTFAHRAUSWART_TYP fAHRAUSWART_TYPField;
+
+    private FAHRAUSWARTMWST mWSTField;
+
+    private FAHRAUSWARTPREISBERECHNUNG pREISBERECHNUNGField;
+
+    private FAHRAUSWARTSUMMIERUNG sUMMIERUNGField;
+
+    private string tARIFGEBIET_NRField;
+
+    #endregion Private Fields
+
+    #region Public Constructors
+
+    public FAHRAUSWART() {
+        this.fAHRAUSWART_TYPField = FAHRAUSWARTFAHRAUSWART_TYP.E;
+        this.pREISBERECHNUNGField = FAHRAUSWARTPREISBERECHNUNG.Item0;
+        this.sUMMIERUNGField = FAHRAUSWARTSUMMIERUNG.Item0;
+        this.mWSTField = FAHRAUSWARTMWST.Item0;
+    }
+
+    #endregion Public Constructors
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ANZ_FAHRAUSW {
+        get {
+            return this.aNZ_FAHRAUSWField;
+        }
+        set {
+            this.aNZ_FAHRAUSWField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ANZ_PERS_BIS {
+        get {
+            return this.aNZ_PERS_BISField;
+        }
+        set {
+            this.aNZ_PERS_BISField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ANZ_PERS_VON {
+        get {
+            return this.aNZ_PERS_VONField;
+        }
+        set {
+            this.aNZ_PERS_VONField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string FAHRAUSWART_KBEZ {
@@ -9095,7 +10033,18 @@ public partial class FAHRAUSWART {
             this.fAHRAUSWART_KBEZField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FAHRAUSWART_NR {
+        get {
+            return this.fAHRAUSWART_NRField;
+        }
+        set {
+            this.fAHRAUSWART_NRField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string FAHRAUSWART_TEXT {
@@ -9106,7 +10055,7 @@ public partial class FAHRAUSWART {
             this.fAHRAUSWART_TEXTField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     [System.ComponentModel.DefaultValueAttribute(FAHRAUSWARTFAHRAUSWART_TYP.E)]
@@ -9118,64 +10067,7 @@ public partial class FAHRAUSWART {
             this.fAHRAUSWART_TYPField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    [System.ComponentModel.DefaultValueAttribute(FAHRAUSWARTPREISBERECHNUNG.Item0)]
-    public FAHRAUSWARTPREISBERECHNUNG PREISBERECHNUNG {
-        get {
-            return this.pREISBERECHNUNGField;
-        }
-        set {
-            this.pREISBERECHNUNGField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ANZ_FAHRAUSW {
-        get {
-            return this.aNZ_FAHRAUSWField;
-        }
-        set {
-            this.aNZ_FAHRAUSWField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ANZ_PERS_VON {
-        get {
-            return this.aNZ_PERS_VONField;
-        }
-        set {
-            this.aNZ_PERS_VONField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ANZ_PERS_BIS {
-        get {
-            return this.aNZ_PERS_BISField;
-        }
-        set {
-            this.aNZ_PERS_BISField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    [System.ComponentModel.DefaultValueAttribute(FAHRAUSWARTSUMMIERUNG.Item0)]
-    public FAHRAUSWARTSUMMIERUNG SUMMIERUNG {
-        get {
-            return this.sUMMIERUNGField;
-        }
-        set {
-            this.sUMMIERUNGField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     [System.ComponentModel.DefaultValueAttribute(FAHRAUSWARTMWST.Item0)]
@@ -9187,6 +10079,43 @@ public partial class FAHRAUSWART {
             this.mWSTField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    [System.ComponentModel.DefaultValueAttribute(FAHRAUSWARTPREISBERECHNUNG.Item0)]
+    public FAHRAUSWARTPREISBERECHNUNG PREISBERECHNUNG {
+        get {
+            return this.pREISBERECHNUNGField;
+        }
+        set {
+            this.pREISBERECHNUNGField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    [System.ComponentModel.DefaultValueAttribute(FAHRAUSWARTSUMMIERUNG.Item0)]
+    public FAHRAUSWARTSUMMIERUNG SUMMIERUNG {
+        get {
+            return this.sUMMIERUNGField;
+        }
+        set {
+            this.sUMMIERUNGField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TARIFGEBIET_NR {
+        get {
+            return this.tARIFGEBIET_NRField;
+        }
+        set {
+            this.tARIFGEBIET_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -9194,73 +10123,73 @@ public partial class FAHRAUSWART {
 [System.SerializableAttribute()]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 public enum FAHRAUSWARTFAHRAUSWART_TYP {
-    
+
     /// <remarks/>
     E,
-    
+
     /// <remarks/>
     EU,
-    
+
     /// <remarks/>
     G,
-    
+
     /// <remarks/>
     KS,
-    
+
     /// <remarks/>
     ENTW,
-    
+
     /// <remarks/>
     GR,
-    
+
     /// <remarks/>
     GUT,
-    
+
     /// <remarks/>
     RESV,
-    
+
     /// <remarks/>
     JKJ,
-    
+
     /// <remarks/>
     JBEL,
-    
+
     /// <remarks/>
     JK12M,
-    
+
     /// <remarks/>
     MKM,
-    
+
     /// <remarks/>
     MBEL,
-    
+
     /// <remarks/>
     WKW,
-    
+
     /// <remarks/>
     WBEL,
-    
+
     /// <remarks/>
     MFFIX,
-    
+
     /// <remarks/>
     VAR,
-    
+
     /// <remarks/>
     Q,
-    
+
     /// <remarks/>
     KREDT,
-    
+
     /// <remarks/>
     EC,
-    
+
     /// <remarks/>
     PRDKT,
-    
+
     /// <remarks/>
     PKOPF,
-    
+
     /// <remarks/>
     PFUSS,
 }
@@ -9270,23 +10199,23 @@ public enum FAHRAUSWARTFAHRAUSWART_TYP {
 [System.SerializableAttribute()]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 public enum FAHRAUSWARTPREISBERECHNUNG {
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("0")]
     Item0,
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("1")]
     Item1,
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("2")]
     Item2,
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("3")]
     Item3,
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("4")]
     Item4,
@@ -9297,15 +10226,15 @@ public enum FAHRAUSWARTPREISBERECHNUNG {
 [System.SerializableAttribute()]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 public enum FAHRAUSWARTSUMMIERUNG {
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("0")]
     Item0,
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("1")]
     Item1,
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("2")]
     Item2,
@@ -9316,19 +10245,19 @@ public enum FAHRAUSWARTSUMMIERUNG {
 [System.SerializableAttribute()]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 public enum FAHRAUSWARTMWST {
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("0")]
     Item0,
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("1")]
     Item1,
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("2")]
     Item2,
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("3")]
     Item3,
@@ -9342,22 +10271,16 @@ public enum FAHRAUSWARTMWST {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class PREISTABELLE {
-    
-    private PREISTAB[] pREISTABField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("PREISTAB")]
-    public PREISTAB[] PREISTAB {
-        get {
-            return this.pREISTABField;
-        }
-        set {
-            this.pREISTABField = value;
-        }
-    }
-    
+
+    private PREISTAB[] pREISTABField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string COUNT {
@@ -9368,6 +10291,19 @@ public partial class PREISTABELLE {
             this.cOUNTField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("PREISTAB")]
+    public PREISTAB[] PREISTAB {
+        get {
+            return this.pREISTABField;
+        }
+        set {
+            this.pREISTABField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -9378,15 +10314,35 @@ public partial class PREISTABELLE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class PREISTAB {
-    
-    private PREISTABPREISTAB_NR pREISTAB_NRField;
-    
+    #region Private Fields
+
     private string gUELT_ABField;
-    
+
+    private PREISTABPREISTAB_NR pREISTAB_NRField;
+
+    #endregion Private Fields
+
+    #region Public Constructors
+
     public PREISTAB() {
         this.pREISTAB_NRField = PREISTABPREISTAB_NR.Item1;
     }
-    
+
+    #endregion Public Constructors
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GUELT_AB {
+        get {
+            return this.gUELT_ABField;
+        }
+        set {
+            this.gUELT_ABField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     [System.ComponentModel.DefaultValueAttribute(PREISTABPREISTAB_NR.Item1)]
@@ -9398,17 +10354,8 @@ public partial class PREISTAB {
             this.pREISTAB_NRField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GUELT_AB {
-        get {
-            return this.gUELT_ABField;
-        }
-        set {
-            this.gUELT_ABField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -9416,11 +10363,11 @@ public partial class PREISTAB {
 [System.SerializableAttribute()]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 public enum PREISTABPREISTAB_NR {
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("1")]
     Item1,
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("2")]
     Item2,
@@ -9434,22 +10381,16 @@ public enum PREISTABPREISTAB_NR {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FAHRPREISE {
-    
-    private FAHRPREIS[] fAHRPREISField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("FAHRPREIS")]
-    public FAHRPREIS[] FAHRPREIS {
-        get {
-            return this.fAHRPREISField;
-        }
-        set {
-            this.fAHRPREISField = value;
-        }
-    }
-    
+
+    private FAHRPREIS[] fAHRPREISField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string COUNT {
@@ -9460,6 +10401,19 @@ public partial class FAHRPREISE {
             this.cOUNTField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("FAHRPREIS")]
+    public FAHRPREIS[] FAHRPREIS {
+        get {
+            return this.fAHRPREISField;
+        }
+        set {
+            this.fAHRPREISField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -9470,21 +10424,30 @@ public partial class FAHRPREISE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FAHRPREIS {
-    
+    #region Private Fields
+
     private string fAHRAUSWART_NRField;
-    
-    private string tARIFGEBIET_NRField;
-    
-    private string pREISSTUFEField;
-    
-    private FAHRPREISPREISTAB_NR pREISTAB_NRField;
-    
+
     private string pREISField;
-    
+
+    private string pREISSTUFEField;
+
+    private FAHRPREISPREISTAB_NR pREISTAB_NRField;
+
+    private string tARIFGEBIET_NRField;
+
+    #endregion Private Fields
+
+    #region Public Constructors
+
     public FAHRPREIS() {
         this.pREISTAB_NRField = FAHRPREISPREISTAB_NR.Item1;
     }
-    
+
+    #endregion Public Constructors
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string FAHRAUSWART_NR {
@@ -9495,18 +10458,18 @@ public partial class FAHRPREIS {
             this.fAHRAUSWART_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TARIFGEBIET_NR {
+    public string PREIS {
         get {
-            return this.tARIFGEBIET_NRField;
+            return this.pREISField;
         }
         set {
-            this.tARIFGEBIET_NRField = value;
+            this.pREISField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string PREISSTUFE {
@@ -9517,7 +10480,7 @@ public partial class FAHRPREIS {
             this.pREISSTUFEField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     [System.ComponentModel.DefaultValueAttribute(FAHRPREISPREISTAB_NR.Item1)]
@@ -9529,17 +10492,19 @@ public partial class FAHRPREIS {
             this.pREISTAB_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string PREIS {
+    public string TARIFGEBIET_NR {
         get {
-            return this.pREISField;
+            return this.tARIFGEBIET_NRField;
         }
         set {
-            this.pREISField = value;
+            this.tARIFGEBIET_NRField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -9547,11 +10512,11 @@ public partial class FAHRPREIS {
 [System.SerializableAttribute()]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 public enum FAHRPREISPREISTAB_NR {
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("1")]
     Item1,
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlEnumAttribute("2")]
     Item2,
@@ -9565,11 +10530,27 @@ public enum FAHRPREISPREISTAB_NR {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FAHRPERSONAL {
-    
-    private FAHRER[] fAHRERField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private FAHRER[] fAHRERField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("FAHRER")]
     public FAHRER[] FAHRER {
@@ -9580,17 +10561,8 @@ public partial class FAHRPERSONAL {
             this.fAHRERField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -9601,70 +10573,42 @@ public partial class FAHRPERSONAL {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FAHRER {
-    
-    private string nrField;
-    
-    private string nAMEField;
-    
-    private string vNAMEField;
-    
+    #region Private Fields
+
     private string aRTField;
-    
+
     private string bGRField;
-    
-    private string pGRField;
-    
+
     private string bHOF_KBEZField;
-    
+
     private string bHOF_NRField;
-    
+
     private string kARTENNRField;
-    
-    private string sTRASSEField;
-    
-    private string pLZField;
-    
-    private string oRTField;
-    
+
     private string lANDField;
-    
-    private string tELField;
-    
+
+    private string nAMEField;
+
+    private string nrField;
+
+    private string oRTField;
+
     private string pERSONAL_NRField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NAME {
-        get {
-            return this.nAMEField;
-        }
-        set {
-            this.nAMEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VNAME {
-        get {
-            return this.vNAMEField;
-        }
-        set {
-            this.vNAMEField = value;
-        }
-    }
-    
+
+    private string pGRField;
+
+    private string pLZField;
+
+    private string sTRASSEField;
+
+    private string tELField;
+
+    private string vNAMEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string ART {
@@ -9675,7 +10619,7 @@ public partial class FAHRER {
             this.aRTField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string BGR {
@@ -9686,18 +10630,7 @@ public partial class FAHRER {
             this.bGRField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string PGR {
-        get {
-            return this.pGRField;
-        }
-        set {
-            this.pGRField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string BHOF_KBEZ {
@@ -9708,7 +10641,7 @@ public partial class FAHRER {
             this.bHOF_KBEZField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string BHOF_NR {
@@ -9719,7 +10652,7 @@ public partial class FAHRER {
             this.bHOF_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string KARTENNR {
@@ -9730,40 +10663,7 @@ public partial class FAHRER {
             this.kARTENNRField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string STRASSE {
-        get {
-            return this.sTRASSEField;
-        }
-        set {
-            this.sTRASSEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string PLZ {
-        get {
-            return this.pLZField;
-        }
-        set {
-            this.pLZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT {
-        get {
-            return this.oRTField;
-        }
-        set {
-            this.oRTField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string LAND {
@@ -9774,541 +10674,7 @@ public partial class FAHRER {
             this.lANDField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string TEL {
-        get {
-            return this.tELField;
-        }
-        set {
-            this.tELField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string PERSONAL_NR {
-        get {
-            return this.pERSONAL_NRField;
-        }
-        set {
-            this.pERSONAL_NRField = value;
-        }
-    }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GISDATEN {
-    
-    private GIS_PUNKTE gIS_PUNKTEField;
-    
-    private GIS_VERBINDUNGSPUNKTE gIS_VERBINDUNGSPUNKTEField;
-    
-    private GIS_LINIEN gIS_LINIENField;
-    
-    /// <remarks/>
-    public GIS_PUNKTE GIS_PUNKTE {
-        get {
-            return this.gIS_PUNKTEField;
-        }
-        set {
-            this.gIS_PUNKTEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public GIS_VERBINDUNGSPUNKTE GIS_VERBINDUNGSPUNKTE {
-        get {
-            return this.gIS_VERBINDUNGSPUNKTEField;
-        }
-        set {
-            this.gIS_VERBINDUNGSPUNKTEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public GIS_LINIEN GIS_LINIEN {
-        get {
-            return this.gIS_LINIENField;
-        }
-        set {
-            this.gIS_LINIENField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GIS_PUNKTE {
-    
-    private GIS_PKT[] gIS_PKTField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("GIS_PKT")]
-    public GIS_PKT[] GIS_PKT {
-        get {
-            return this.gIS_PKTField;
-        }
-        set {
-            this.gIS_PKTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GIS_PKT {
-    
-    private string oRT_NRField;
-    
-    private string oRT_TYPField;
-    
-    private string gIS_GPS_XField;
-    
-    private string gIS_GPS_YField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR {
-        get {
-            return this.oRT_NRField;
-        }
-        set {
-            this.oRT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_TYP {
-        get {
-            return this.oRT_TYPField;
-        }
-        set {
-            this.oRT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GIS_GPS_X {
-        get {
-            return this.gIS_GPS_XField;
-        }
-        set {
-            this.gIS_GPS_XField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GIS_GPS_Y {
-        get {
-            return this.gIS_GPS_YField;
-        }
-        set {
-            this.gIS_GPS_YField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GIS_VERBINDUNGSPUNKTE {
-    
-    private GIS_VBD_PKT[] gIS_VBD_PKTField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("GIS_VBD_PKT")]
-    public GIS_VBD_PKT[] GIS_VBD_PKT {
-        get {
-            return this.gIS_VBD_PKTField;
-        }
-        set {
-            this.gIS_VBD_PKTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GIS_VBD_PKT {
-    
-    private string vON_ORT_NRField;
-    
-    private string vON_ORT_TYPField;
-    
-    private string nACH_ORT_NRField;
-    
-    private string nACH_ORT_TYPField;
-    
-    private string lFD_NRField;
-    
-    private string gIS_GPS_XField;
-    
-    private string gIS_GPS_YField;
-    
-    private string pROMILLEField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VON_ORT_NR {
-        get {
-            return this.vON_ORT_NRField;
-        }
-        set {
-            this.vON_ORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VON_ORT_TYP {
-        get {
-            return this.vON_ORT_TYPField;
-        }
-        set {
-            this.vON_ORT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NACH_ORT_NR {
-        get {
-            return this.nACH_ORT_NRField;
-        }
-        set {
-            this.nACH_ORT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NACH_ORT_TYP {
-        get {
-            return this.nACH_ORT_TYPField;
-        }
-        set {
-            this.nACH_ORT_TYPField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LFD_NR {
-        get {
-            return this.lFD_NRField;
-        }
-        set {
-            this.lFD_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GIS_GPS_X {
-        get {
-            return this.gIS_GPS_XField;
-        }
-        set {
-            this.gIS_GPS_XField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GIS_GPS_Y {
-        get {
-            return this.gIS_GPS_YField;
-        }
-        set {
-            this.gIS_GPS_YField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string PROMILLE {
-        get {
-            return this.pROMILLEField;
-        }
-        set {
-            this.pROMILLEField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GIS_LINIEN {
-    
-    private GISLINIE[] gISLINIEField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("GISLINIE")]
-    public GISLINIE[] GISLINIE {
-        get {
-            return this.gISLINIEField;
-        }
-        set {
-            this.gISLINIEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GISLINIE {
-    
-    private string lINIEField;
-    
-    private string rOTField;
-    
-    private string gRUENField;
-    
-    private string bLAUField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LINIE {
-        get {
-            return this.lINIEField;
-        }
-        set {
-            this.lINIEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ROT {
-        get {
-            return this.rOTField;
-        }
-        set {
-            this.rOTField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GRUEN {
-        get {
-            return this.gRUENField;
-        }
-        set {
-            this.gRUENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BLAU {
-        get {
-            return this.bLAUField;
-        }
-        set {
-            this.bLAUField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZUGBETRIEBSDATEN {
-    
-    private ZUEGE zUEGEField;
-    
-    private ZUGVERBANDSTRECKE zUGVERBANDSTRECKEField;
-    
-    private ZUGVERBAND zUGVERBANDField;
-    
-    /// <remarks/>
-    public ZUEGE ZUEGE {
-        get {
-            return this.zUEGEField;
-        }
-        set {
-            this.zUEGEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public ZUGVERBANDSTRECKE ZUGVERBANDSTRECKE {
-        get {
-            return this.zUGVERBANDSTRECKEField;
-        }
-        set {
-            this.zUGVERBANDSTRECKEField = value;
-        }
-    }
-    
-    /// <remarks/>
-    public ZUGVERBAND ZUGVERBAND {
-        get {
-            return this.zUGVERBANDField;
-        }
-        set {
-            this.zUGVERBANDField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZUEGE {
-    
-    private ZUG[] zUGField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("ZUG")]
-    public ZUG[] ZUG {
-        get {
-            return this.zUGField;
-        }
-        set {
-            this.zUGField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
-}
-
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZUG {
-    
-    private string zUG_NRField;
-    
-    private string gELTUNGSBEREICHField;
-    
-    private string nAMEField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZUG_NR {
-        get {
-            return this.zUG_NRField;
-        }
-        set {
-            this.zUG_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string GELTUNGSBEREICH {
-        get {
-            return this.gELTUNGSBEREICHField;
-        }
-        set {
-            this.gELTUNGSBEREICHField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string NAME {
@@ -10319,6 +10685,96 @@ public partial class ZUG {
             this.nAMEField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT {
+        get {
+            return this.oRTField;
+        }
+        set {
+            this.oRTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string PERSONAL_NR {
+        get {
+            return this.pERSONAL_NRField;
+        }
+        set {
+            this.pERSONAL_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string PGR {
+        get {
+            return this.pGRField;
+        }
+        set {
+            this.pGRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string PLZ {
+        get {
+            return this.pLZField;
+        }
+        set {
+            this.pLZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string STRASSE {
+        get {
+            return this.sTRASSEField;
+        }
+        set {
+            this.sTRASSEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string TEL {
+        get {
+            return this.tELField;
+        }
+        set {
+            this.tELField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VNAME {
+        get {
+            return this.vNAMEField;
+        }
+        set {
+            this.vNAMEField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -10328,23 +10784,70 @@ public partial class ZUG {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZUGVERBANDSTRECKE {
-    
-    private ZVB_STRECKE[] zVB_STRECKEField;
-    
-    private string cOUNTField;
-    
+public partial class GISDATEN {
+    #region Private Fields
+
+    private GIS_LINIEN gIS_LINIENField;
+
+    private GIS_PUNKTE gIS_PUNKTEField;
+
+    private GIS_VERBINDUNGSPUNKTE gIS_VERBINDUNGSPUNKTEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("ZVB_STRECKE")]
-    public ZVB_STRECKE[] ZVB_STRECKE {
+    public GIS_LINIEN GIS_LINIEN {
         get {
-            return this.zVB_STRECKEField;
+            return this.gIS_LINIENField;
         }
         set {
-            this.zVB_STRECKEField = value;
+            this.gIS_LINIENField = value;
         }
     }
-    
+
+    /// <remarks/>
+    public GIS_PUNKTE GIS_PUNKTE {
+        get {
+            return this.gIS_PUNKTEField;
+        }
+        set {
+            this.gIS_PUNKTEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public GIS_VERBINDUNGSPUNKTE GIS_VERBINDUNGSPUNKTE {
+        get {
+            return this.gIS_VERBINDUNGSPUNKTEField;
+        }
+        set {
+            this.gIS_VERBINDUNGSPUNKTEField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class GIS_PUNKTE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private GIS_PKT[] gIS_PKTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string COUNT {
@@ -10355,6 +10858,19 @@ public partial class ZUGVERBANDSTRECKE {
             this.cOUNTField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("GIS_PKT")]
+    public GIS_PKT[] GIS_PKT {
+        get {
+            return this.gIS_PKTField;
+        }
+        set {
+            this.gIS_PKTField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -10364,72 +10880,66 @@ public partial class ZUGVERBANDSTRECKE {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZVB_STRECKE {
-    
-    private string zVB_STRECKE_NRField;
-    
-    private string oRT_NR_ANFField;
-    
-    private string oNR_TYP_NR_ANFField;
-    
-    private string oRT_NR_ENDEField;
-    
-    private string oNR_TYP_NR_ENDEField;
-    
+public partial class GIS_PKT {
+    #region Private Fields
+
+    private string gIS_GPS_XField;
+
+    private string gIS_GPS_YField;
+
+    private string oRT_NRField;
+
+    private string oRT_TYPField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZVB_STRECKE_NR {
+    public string GIS_GPS_X {
         get {
-            return this.zVB_STRECKE_NRField;
+            return this.gIS_GPS_XField;
         }
         set {
-            this.zVB_STRECKE_NRField = value;
+            this.gIS_GPS_XField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR_ANF {
+    public string GIS_GPS_Y {
         get {
-            return this.oRT_NR_ANFField;
+            return this.gIS_GPS_YField;
         }
         set {
-            this.oRT_NR_ANFField = value;
+            this.gIS_GPS_YField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ONR_TYP_NR_ANF {
+    public string ORT_NR {
         get {
-            return this.oNR_TYP_NR_ANFField;
+            return this.oRT_NRField;
         }
         set {
-            this.oNR_TYP_NR_ANFField = value;
+            this.oRT_NRField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ORT_NR_ENDE {
+    public string ORT_TYP {
         get {
-            return this.oRT_NR_ENDEField;
+            return this.oRT_TYPField;
         }
         set {
-            this.oRT_NR_ENDEField = value;
+            this.oRT_TYPField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ONR_TYP_NR_ENDE {
-        get {
-            return this.oNR_TYP_NR_ENDEField;
-        }
-        set {
-            this.oNR_TYP_NR_ENDEField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -10439,23 +10949,17 @@ public partial class ZVB_STRECKE {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZUGVERBAND {
-    
-    private ZVB[] zVBField;
-    
+public partial class GIS_VERBINDUNGSPUNKTE {
+    #region Private Fields
+
     private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("ZVB")]
-    public ZVB[] ZVB {
-        get {
-            return this.zVBField;
-        }
-        set {
-            this.zVBField = value;
-        }
-    }
-    
+
+    private GIS_VBD_PKT[] gIS_VBD_PKTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string COUNT {
@@ -10466,6 +10970,19 @@ public partial class ZUGVERBAND {
             this.cOUNTField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("GIS_VBD_PKT")]
+    public GIS_VBD_PKT[] GIS_VBD_PKT {
+        get {
+            return this.gIS_VBD_PKTField;
+        }
+        set {
+            this.gIS_VBD_PKTField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -10475,114 +10992,348 @@ public partial class ZUGVERBAND {
 [System.ComponentModel.DesignerCategoryAttribute("code")]
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class ZVB {
-    
-    private string zUG_NRField;
-    
-    private string zVB_NRField;
-    
-    private string pOSITIONField;
-    
-    private string sEQUENZField;
-    
-    private string fPL_IDField;
-    
-    private string wUL_NRField;
-    
-    private string fRT_LFD_NRField;
-    
-    private string zVB_STRECKE_NRField;
-    
+public partial class GIS_VBD_PKT {
+    #region Private Fields
+
+    private string gIS_GPS_XField;
+
+    private string gIS_GPS_YField;
+
+    private string lFD_NRField;
+
+    private string nACH_ORT_NRField;
+
+    private string nACH_ORT_TYPField;
+
+    private string pROMILLEField;
+
+    private string vON_ORT_NRField;
+
+    private string vON_ORT_TYPField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GIS_GPS_X {
+        get {
+            return this.gIS_GPS_XField;
+        }
+        set {
+            this.gIS_GPS_XField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GIS_GPS_Y {
+        get {
+            return this.gIS_GPS_YField;
+        }
+        set {
+            this.gIS_GPS_YField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LFD_NR {
+        get {
+            return this.lFD_NRField;
+        }
+        set {
+            this.lFD_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NACH_ORT_NR {
+        get {
+            return this.nACH_ORT_NRField;
+        }
+        set {
+            this.nACH_ORT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NACH_ORT_TYP {
+        get {
+            return this.nACH_ORT_TYPField;
+        }
+        set {
+            this.nACH_ORT_TYPField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string PROMILLE {
+        get {
+            return this.pROMILLEField;
+        }
+        set {
+            this.pROMILLEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VON_ORT_NR {
+        get {
+            return this.vON_ORT_NRField;
+        }
+        set {
+            this.vON_ORT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VON_ORT_TYP {
+        get {
+            return this.vON_ORT_TYPField;
+        }
+        set {
+            this.vON_ORT_TYPField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class GIS_LINIEN {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private GISLINIE[] gISLINIEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("GISLINIE")]
+    public GISLINIE[] GISLINIE {
+        get {
+            return this.gISLINIEField;
+        }
+        set {
+            this.gISLINIEField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class GISLINIE {
+    #region Private Fields
+
+    private string bLAUField;
+
+    private string gRUENField;
+
+    private string lINIEField;
+
+    private string rOTField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string BLAU {
+        get {
+            return this.bLAUField;
+        }
+        set {
+            this.bLAUField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GRUEN {
+        get {
+            return this.gRUENField;
+        }
+        set {
+            this.gRUENField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LINIE {
+        get {
+            return this.lINIEField;
+        }
+        set {
+            this.lINIEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ROT {
+        get {
+            return this.rOTField;
+        }
+        set {
+            this.rOTField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZUGBETRIEBSDATEN {
+    #region Private Fields
+
+    private ZUEGE zUEGEField;
+
+    private ZUGVERBAND zUGVERBANDField;
+
+    private ZUGVERBANDSTRECKE zUGVERBANDSTRECKEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    public ZUEGE ZUEGE {
+        get {
+            return this.zUEGEField;
+        }
+        set {
+            this.zUEGEField = value;
+        }
+    }
+
+    /// <remarks/>
+    public ZUGVERBAND ZUGVERBAND {
+        get {
+            return this.zUGVERBANDField;
+        }
+        set {
+            this.zUGVERBANDField = value;
+        }
+    }
+
+    /// <remarks/>
+    public ZUGVERBANDSTRECKE ZUGVERBANDSTRECKE {
+        get {
+            return this.zUGVERBANDSTRECKEField;
+        }
+        set {
+            this.zUGVERBANDSTRECKEField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZUEGE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private ZUG[] zUGField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("ZUG")]
+    public ZUG[] ZUG {
+        get {
+            return this.zUGField;
+        }
+        set {
+            this.zUGField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZUG {
+    #region Private Fields
+
     private string gELTUNGSBEREICHField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZUG_NR {
-        get {
-            return this.zUG_NRField;
-        }
-        set {
-            this.zUG_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZVB_NR {
-        get {
-            return this.zVB_NRField;
-        }
-        set {
-            this.zVB_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string POSITION {
-        get {
-            return this.pOSITIONField;
-        }
-        set {
-            this.pOSITIONField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string SEQUENZ {
-        get {
-            return this.sEQUENZField;
-        }
-        set {
-            this.sEQUENZField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FPL_ID {
-        get {
-            return this.fPL_IDField;
-        }
-        set {
-            this.fPL_IDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string WUL_NR {
-        get {
-            return this.wUL_NRField;
-        }
-        set {
-            this.wUL_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FRT_LFD_NR {
-        get {
-            return this.fRT_LFD_NRField;
-        }
-        set {
-            this.fRT_LFD_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string ZVB_STRECKE_NR {
-        get {
-            return this.zVB_STRECKE_NRField;
-        }
-        set {
-            this.zVB_STRECKE_NRField = value;
-        }
-    }
-    
+
+    private string nAMEField;
+
+    private string zUG_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string GELTUNGSBEREICH {
@@ -10593,6 +11344,332 @@ public partial class ZVB {
             this.gELTUNGSBEREICHField = value;
         }
     }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NAME {
+        get {
+            return this.nAMEField;
+        }
+        set {
+            this.nAMEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZUG_NR {
+        get {
+            return this.zUG_NRField;
+        }
+        set {
+            this.zUG_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZUGVERBANDSTRECKE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private ZVB_STRECKE[] zVB_STRECKEField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("ZVB_STRECKE")]
+    public ZVB_STRECKE[] ZVB_STRECKE {
+        get {
+            return this.zVB_STRECKEField;
+        }
+        set {
+            this.zVB_STRECKEField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZVB_STRECKE {
+    #region Private Fields
+
+    private string oNR_TYP_NR_ANFField;
+
+    private string oNR_TYP_NR_ENDEField;
+
+    private string oRT_NR_ANFField;
+
+    private string oRT_NR_ENDEField;
+
+    private string zVB_STRECKE_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ONR_TYP_NR_ANF {
+        get {
+            return this.oNR_TYP_NR_ANFField;
+        }
+        set {
+            this.oNR_TYP_NR_ANFField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ONR_TYP_NR_ENDE {
+        get {
+            return this.oNR_TYP_NR_ENDEField;
+        }
+        set {
+            this.oNR_TYP_NR_ENDEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR_ANF {
+        get {
+            return this.oRT_NR_ANFField;
+        }
+        set {
+            this.oRT_NR_ANFField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ORT_NR_ENDE {
+        get {
+            return this.oRT_NR_ENDEField;
+        }
+        set {
+            this.oRT_NR_ENDEField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZVB_STRECKE_NR {
+        get {
+            return this.zVB_STRECKE_NRField;
+        }
+        set {
+            this.zVB_STRECKE_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZUGVERBAND {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private ZVB[] zVBField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("ZVB")]
+    public ZVB[] ZVB {
+        get {
+            return this.zVBField;
+        }
+        set {
+            this.zVBField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class ZVB {
+    #region Private Fields
+
+    private string fPL_IDField;
+
+    private string fRT_LFD_NRField;
+
+    private string gELTUNGSBEREICHField;
+
+    private string pOSITIONField;
+
+    private string sEQUENZField;
+
+    private string wUL_NRField;
+
+    private string zUG_NRField;
+
+    private string zVB_NRField;
+
+    private string zVB_STRECKE_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FPL_ID {
+        get {
+            return this.fPL_IDField;
+        }
+        set {
+            this.fPL_IDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FRT_LFD_NR {
+        get {
+            return this.fRT_LFD_NRField;
+        }
+        set {
+            this.fRT_LFD_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string GELTUNGSBEREICH {
+        get {
+            return this.gELTUNGSBEREICHField;
+        }
+        set {
+            this.gELTUNGSBEREICHField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string POSITION {
+        get {
+            return this.pOSITIONField;
+        }
+        set {
+            this.pOSITIONField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string SEQUENZ {
+        get {
+            return this.sEQUENZField;
+        }
+        set {
+            this.sEQUENZField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string WUL_NR {
+        get {
+            return this.wUL_NRField;
+        }
+        set {
+            this.wUL_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZUG_NR {
+        get {
+            return this.zUG_NRField;
+        }
+        set {
+            this.zUG_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZVB_NR {
+        get {
+            return this.zVB_NRField;
+        }
+        set {
+            this.zVB_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string ZVB_STRECKE_NR {
+        get {
+            return this.zVB_STRECKE_NRField;
+        }
+        set {
+            this.zVB_STRECKE_NRField = value;
+        }
+    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -10603,11 +11680,16 @@ public partial class ZVB {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FAHRZEUGDATEN {
-    
+    #region Private Fields
+
     private FAHRZEUGE fAHRZEUGEField;
-    
+
     private GERAETE gERAETEField;
-    
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     public FAHRZEUGE FAHRZEUGE {
         get {
@@ -10617,7 +11699,7 @@ public partial class FAHRZEUGDATEN {
             this.fAHRZEUGEField = value;
         }
     }
-    
+
     /// <remarks/>
     public GERAETE GERAETE {
         get {
@@ -10627,6 +11709,8 @@ public partial class FAHRZEUGDATEN {
             this.gERAETEField = value;
         }
     }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -10637,11 +11721,27 @@ public partial class FAHRZEUGDATEN {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FAHRZEUGE {
-    
-    private FZ[] fzField;
-    
+    #region Private Fields
+
     private string cOUNTField;
-    
+
+    private FZ[] fzField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlElementAttribute("FZ")]
     public FZ[] FZ {
@@ -10652,17 +11752,8 @@ public partial class FAHRZEUGE {
             this.fzField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
-        get {
-            return this.cOUNTField;
-        }
-        set {
-            this.cOUNTField = value;
-        }
-    }
+
+    #endregion Public Properties
 }
 
 /// <remarks/>
@@ -10673,81 +11764,42 @@ public partial class FAHRZEUGE {
 [System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
 [System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
 public partial class FZ {
-    
-    private string nrField;
-    
-    private string bTBField;
-    
-    private string fZGT_NRField;
-    
-    private string bHOF_NRField;
-    
+    #region Private Fields
+
     private string aTBField;
-    
-    private string kENNZEICHENField;
-    
-    private string iBISIDField;
-    
-    private string bAUJAHRField;
-    
-    private string fAHRGSTNRField;
-    
-    private string wIFAKTORField;
-    
-    private string eXTFZNRField;
-    
-    private string lOWFLOORField;
-    
+
     private string aUSRUESTUNGField;
-    
+
+    private string bAUJAHRField;
+
+    private string bHOF_NRField;
+
+    private string bTBField;
+
+    private string eXTFZNRField;
+
+    private string fAHRGSTNRField;
+
+    private string fZGT_NRField;
+
+    private string iBISIDField;
+
+    private string kENNZEICHENField;
+
+    private string lOWFLOORField;
+
+    private string nrField;
+
     private string rUFNUMMERField;
-    
+
     private string vERFUEGBARField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string NR {
-        get {
-            return this.nrField;
-        }
-        set {
-            this.nrField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BTB {
-        get {
-            return this.bTBField;
-        }
-        set {
-            this.bTBField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FZGT_NR {
-        get {
-            return this.fZGT_NRField;
-        }
-        set {
-            this.fZGT_NRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BHOF_NR {
-        get {
-            return this.bHOF_NRField;
-        }
-        set {
-            this.bHOF_NRField = value;
-        }
-    }
-    
+
+    private string wIFAKTORField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string ATB {
@@ -10758,84 +11810,7 @@ public partial class FZ {
             this.aTBField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string KENNZEICHEN {
-        get {
-            return this.kENNZEICHENField;
-        }
-        set {
-            this.kENNZEICHENField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string IBISID {
-        get {
-            return this.iBISIDField;
-        }
-        set {
-            this.iBISIDField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string BAUJAHR {
-        get {
-            return this.bAUJAHRField;
-        }
-        set {
-            this.bAUJAHRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string FAHRGSTNR {
-        get {
-            return this.fAHRGSTNRField;
-        }
-        set {
-            this.fAHRGSTNRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string WIFAKTOR {
-        get {
-            return this.wIFAKTORField;
-        }
-        set {
-            this.wIFAKTORField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string EXTFZNR {
-        get {
-            return this.eXTFZNRField;
-        }
-        set {
-            this.eXTFZNRField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string LOWFLOOR {
-        get {
-            return this.lOWFLOORField;
-        }
-        set {
-            this.lOWFLOORField = value;
-        }
-    }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string AUSRUESTUNG {
@@ -10846,83 +11821,106 @@ public partial class FZ {
             this.aUSRUESTUNGField = value;
         }
     }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string RUFNUMMER {
-        get {
-            return this.rUFNUMMERField;
-        }
-        set {
-            this.rUFNUMMERField = value;
-        }
-    }
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string VERFUEGBAR {
-        get {
-            return this.vERFUEGBARField;
-        }
-        set {
-            this.vERFUEGBARField = value;
-        }
-    }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GERAETE {
-    
-    private GERAET[] gERAETField;
-    
-    private string cOUNTField;
-    
-    /// <remarks/>
-    [System.Xml.Serialization.XmlElementAttribute("GERAET")]
-    public GERAET[] GERAET {
-        get {
-            return this.gERAETField;
-        }
-        set {
-            this.gERAETField = value;
-        }
-    }
-    
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
-    public string COUNT {
+    public string BAUJAHR {
         get {
-            return this.cOUNTField;
+            return this.bAUJAHRField;
         }
         set {
-            this.cOUNTField = value;
+            this.bAUJAHRField = value;
         }
     }
-}
 
-/// <remarks/>
-[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
-[System.SerializableAttribute()]
-[System.Diagnostics.DebuggerStepThroughAttribute()]
-[System.ComponentModel.DesignerCategoryAttribute("code")]
-[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
-[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
-public partial class GERAET {
-    
-    private string nrField;
-    
-    private string gERAETE_TYPField;
-    
-    private string gERAETE_VARIANTEField;
-    
-    private string sERIEN_NRField;
-    
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string BHOF_NR {
+        get {
+            return this.bHOF_NRField;
+        }
+        set {
+            this.bHOF_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string BTB {
+        get {
+            return this.bTBField;
+        }
+        set {
+            this.bTBField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string EXTFZNR {
+        get {
+            return this.eXTFZNRField;
+        }
+        set {
+            this.eXTFZNRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FAHRGSTNR {
+        get {
+            return this.fAHRGSTNRField;
+        }
+        set {
+            this.fAHRGSTNRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string FZGT_NR {
+        get {
+            return this.fZGT_NRField;
+        }
+        set {
+            this.fZGT_NRField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string IBISID {
+        get {
+            return this.iBISIDField;
+        }
+        set {
+            this.iBISIDField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string KENNZEICHEN {
+        get {
+            return this.kENNZEICHENField;
+        }
+        set {
+            this.kENNZEICHENField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string LOWFLOOR {
+        get {
+            return this.lOWFLOORField;
+        }
+        set {
+            this.lOWFLOORField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string NR {
@@ -10933,7 +11931,108 @@ public partial class GERAET {
             this.nrField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string RUFNUMMER {
+        get {
+            return this.rUFNUMMERField;
+        }
+        set {
+            this.rUFNUMMERField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string VERFUEGBAR {
+        get {
+            return this.vERFUEGBARField;
+        }
+        set {
+            this.vERFUEGBARField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string WIFAKTOR {
+        get {
+            return this.wIFAKTORField;
+        }
+        set {
+            this.wIFAKTORField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class GERAETE {
+    #region Private Fields
+
+    private string cOUNTField;
+
+    private GERAET[] gERAETField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string COUNT {
+        get {
+            return this.cOUNTField;
+        }
+        set {
+            this.cOUNTField = value;
+        }
+    }
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlElementAttribute("GERAET")]
+    public GERAET[] GERAET {
+        get {
+            return this.gERAETField;
+        }
+        set {
+            this.gERAETField = value;
+        }
+    }
+
+    #endregion Public Properties
+}
+
+/// <remarks/>
+[System.CodeDom.Compiler.GeneratedCodeAttribute("xsd", "4.7.3081.0")]
+[System.SerializableAttribute()]
+[System.Diagnostics.DebuggerStepThroughAttribute()]
+[System.ComponentModel.DesignerCategoryAttribute("code")]
+[System.Xml.Serialization.XmlTypeAttribute(AnonymousType=true, Namespace="trans.dtd")]
+[System.Xml.Serialization.XmlRootAttribute(Namespace="trans.dtd", IsNullable=false)]
+public partial class GERAET {
+    #region Private Fields
+
+    private string gERAETE_TYPField;
+
+    private string gERAETE_VARIANTEField;
+
+    private string nrField;
+
+    private string sERIEN_NRField;
+
+    #endregion Private Fields
+
+    #region Public Properties
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string GERAETE_TYP {
@@ -10944,7 +12043,7 @@ public partial class GERAET {
             this.gERAETE_TYPField = value;
         }
     }
-    
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string GERAETE_VARIANTE {
@@ -10955,7 +12054,18 @@ public partial class GERAET {
             this.gERAETE_VARIANTEField = value;
         }
     }
-    
+
+    /// <remarks/>
+    [System.Xml.Serialization.XmlAttributeAttribute()]
+    public string NR {
+        get {
+            return this.nrField;
+        }
+        set {
+            this.nrField = value;
+        }
+    }
+
     /// <remarks/>
     [System.Xml.Serialization.XmlAttributeAttribute()]
     public string SERIEN_NR {
@@ -10966,4 +12076,6 @@ public partial class GERAET {
             this.sERIEN_NRField = value;
         }
     }
+
+    #endregion Public Properties
 }
