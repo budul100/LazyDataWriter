@@ -1,9 +1,9 @@
 using System;
 using System.Linq;
 using System.Xml.Linq;
-using LazyDataWriterTests.Models;
+using LazyDataWriter.Tests.Models;
 
-namespace LazyDataWriterTests.Commons;
+namespace LazyDataWriter.Tests.Commons;
 
 public abstract class Base
 {

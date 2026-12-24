@@ -1,12 +1,11 @@
 using System.Linq;
 using System.Xml.Linq;
 using IVUTrafficNetworkImportService;
-using LazyDataWriter;
-using LazyDataWriterTests.Commons;
-using LazyDataWriterTests.Models;
+using LazyDataWriter.Tests.Commons;
+using LazyDataWriter.Tests.Models;
 using Xunit;
 
-namespace LazyDataWriterTests;
+namespace LazyDataWriter.Tests;
 
 public class SoapWriterTests
     : Base

@@ -6,5 +6,5 @@
     <File Path="README.md" />
   </Folder>
   <Project Path="LazyDataWriter/LazyDataWriter.csproj" />
-  <Project Path="LazyDataWriterTests/LazyDataWriterTests.csproj" />
+  <Project Path="LazyDataWriter.Tests/LazyDataWriter.Tests.csproj" />
 </Solution>

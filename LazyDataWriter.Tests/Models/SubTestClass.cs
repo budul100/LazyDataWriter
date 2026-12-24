@@ -1,7 +1,7 @@
 using System;
 using System.Xml.Serialization;
 
-namespace LazyDataWriterTests.Models;
+namespace LazyDataWriter.Tests.Models;
 
 [XmlRoot(ElementName = "SubTestClass")]
 [XmlType(Namespace = "http://www.subtest.de")]
